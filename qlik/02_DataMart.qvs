@@ -1,0 +1,137 @@
+///$tab Main
+// ============================================================================
+// Gestão Contábil Multiempresa · camada 3 (DataMart)
+// Monta as dimensões e o fato com as chaves que o app usa.
+// Conexões: 2 - Transform -> dados\2-Transform · 3 - DataMart -> dados\3-DataMart
+// ============================================================================
+SET ThousandSep='.';
+SET DecimalSep=',';
+SET MoneyFormat='R$#.##0,00;-R$#.##0,00';
+SET DateFormat='DD/MM/YYYY';
+SET MonthNames='jan;fev;mar;abr;mai;jun;jul;ago;set;out;nov;dez';
+
+SET vTransform = 'lib://2 - Transform';
+SET vDataMart  = 'lib://3 - DataMart';
+
+SUB GeraQVD(pTabela, pPasta, pDropa)
+    STORE [$(pTabela)] INTO [$(vDataMart)/$(pPasta)/$(pTabela).qvd] (qvd);
+    IF $(pDropa) = 1 THEN
+        DROP TABLE [$(pTabela)];
+    END IF
+END SUB
+
+///$tab Dim DRE
+// Chave: Matriz-Empresa-Conta (liga o plano de contas ao balancete)
+DM_DRE:
+LOAD MatrizCod & '-' & EmpresaCod & '-' & CodContabil   AS %ChaveContabilDRE,
+     MatrizCod                                          AS SegmentoDRE,
+     EmpresaCod,
+     MatrizCod,
+     CodContabil,
+     Nivel1,
+     Nivel2,
+     Nivel3,
+     Nivel4,
+     Ordem,
+     Origem,
+     DREFormato,
+     DRECor,
+     DREVisivel,
+     DRENVisivel
+FROM [$(vTransform)/_DRE/TabDRE.qvd] (qvd);
+CALL GeraQVD('DM_DRE', 'Apresentacao', 1);
+
+///$tab Dim Balanço
+DM_Demonstrativo:
+LOAD MatrizCod & '-' & EmpresaCod & '-' & CodContabil   AS %ChaveContabilContaDemonstracao,
+     MatrizCod                                          AS DemonstrativoMatriz,
+     EmpresaCod                                         AS DemonstrativoEmpresa,
+     CodContabil,
+     Nivel1,
+     Nivel2,
+     Nivel3,
+     DemonstrativoFormato,
+     DemonstrativoSinal,
+     FlagContasCompensacao,
+     Ordem
+FROM [$(vTransform)/_Demonstrativo/TabDemonstracao.qvd] (qvd);
+CALL GeraQVD('DM_Demonstrativo', 'Apresentacao', 1);
+
+///$tab Fato Lançamentos
+// Balancete mensal + dados da empresa. BD = valor para relatório:
+//   contas de resultado: movimento do mês (receita +, custo/despesa -)
+//   contas patrimoniais: saldo do fim do mês (positivo na natureza da conta)
+Temp:
+LOAD Hash128(MatrizCod, EmpresaCod)  AS Chave,
+     MatrizCod,
+     EmpresaCod,
+     CodContabil,
+     Descricao,
+     TotalSI,
+     TotalDebito,
+     TotalCredito,
+     TotalSaldo,
+     Data,
+     BD,
+     Validacao
+FROM [$(vTransform)/_BasePlanilha/TabBasePlanilha.qvd] (qvd);
+
+INNER JOIN (Temp)
+LOAD Hash128(MatrizCod, EmpresaCod)  AS Chave,
+     Matriz,
+     Empresa,
+     Segmento,
+     Origem
+FROM [$(vTransform)/TabEmpresas.qvd] (qvd);
+
+DM_BaseLancamentosPlanilha:
+NoConcatenate
+LOAD MatrizCod & '-' & EmpresaCod & '-' & CodContabil   AS %ChaveContabilContaDemonstracao,
+     MatrizCod & '-' & EmpresaCod & '-' & CodContabil   AS %ChaveContabilDRE,
+     EmpresaCod,
+     MatrizCod,
+     CodContabil,
+     Descricao,
+     TotalSI,
+     TotalDebito,
+     TotalCredito,
+     TotalSaldo,
+     Data,
+     BD,
+     Matriz,
+     Empresa,
+     Segmento,
+     Origem,
+     Validacao
+RESIDENT Temp;
+DROP TABLE Temp;
+CALL GeraQVD('DM_BaseLancamentosPlanilha', 'Apresentacao', 1);
+
+///$tab RH
+DimFuncionario:
+LOAD * FROM [$(vTransform)/RH/TabFuncionario.qvd] (qvd);
+
+FatoFolha:
+LOAD * FROM [$(vTransform)/RH/TabMovEvento.qvd] (qvd);
+
+// Admissões e desligamentos por empresa e mês
+FatoResumoAdmtoDemto:
+LOAD IdEmp,
+     MesDemissao                                AS Mes,
+     AnoDemissao                                AS Ano,
+     Count(If(Len(DataDemissao) > 0, 1))        AS QtdeDesligados
+RESIDENT DimFuncionario
+WHERE Len(DataDemissao) > 0
+GROUP BY IdEmp, MesDemissao, AnoDemissao;
+
+OUTER JOIN (FatoResumoAdmtoDemto)
+LOAD IdEmp,
+     MesAdmissao                                AS Mes,
+     AnoAdmissao                                AS Ano,
+     Count(IdFuncionario)                       AS QtdeAdmitidos
+RESIDENT DimFuncionario
+GROUP BY IdEmp, MesAdmissao, AnoAdmissao;
+
+CALL GeraQVD('FatoResumoAdmtoDemto', 'RH', 1);
+CALL GeraQVD('DimFuncionario', 'RH', 1);
+CALL GeraQVD('FatoFolha', 'RH', 1);

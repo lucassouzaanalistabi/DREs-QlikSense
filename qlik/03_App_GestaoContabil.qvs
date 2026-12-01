@@ -1,0 +1,278 @@
+///$tab Main
+// ============================================================================
+// Gestão Contábil Multiempresa · app de apresentação
+// DRE gerencial configurável por planilha + balanço + indicadores financeiros.
+// Dados 100% fictícios (Grupo Exemplo). Conexões: 1 - Extract, 3 - DataMart.
+// ============================================================================
+SET ThousandSep='.';
+SET DecimalSep=',';
+SET MoneyThousandSep='.';
+SET MoneyDecimalSep=',';
+SET MoneyFormat='R$#.##0,00;-R$#.##0,00';
+SET DateFormat='DD/MM/YYYY';
+SET TimestampFormat='DD/MM/YYYY hh:mm:ss[.fff]';
+SET FirstWeekDay=6;
+SET FirstMonthOfYear=1;
+SET CollationLocale='pt-BR';
+SET MonthNames='jan;fev;mar;abr;mai;jun;jul;ago;set;out;nov;dez';
+SET LongMonthNames='janeiro;fevereiro;março;abril;maio;junho;julho;agosto;setembro;outubro;novembro;dezembro';
+SET DayNames='seg;ter;qua;qui;sex;sáb;dom';
+SET NumericalAbbreviation='3:mil;6:mi;9:bi';
+
+SET vClassif  = 'lib://1 - Extract/Arquivos/ClassificacaoDRE_Exemplo.xlsx';
+SET vDataMart = 'lib://3 - DataMart/Apresentacao';
+
+///$tab Layout DRE · contas
+// ----------------------------------------------------------------------------
+// O layout da DRE sai da planilha de classificação:
+//   DRE_PlanoContas        conta -> Nivel1 (linha), Nivel2 (grupo), Nivel3 (conta)
+//   Multiplicador          regras de sinal por nível (aceita "TODAS")
+//   Contas Personalisadas  linhas calculadas (soma de linhas) e percentuais
+//   Ordenação              ordem e cor das linhas
+//   EBITDA Ajustado        ajustes conta a conta
+// Cada conta aparece em várias linhas do layout (a linha dela e as calculadas
+// que a usam). O fato liga no layout por %LinkLayout = Matriz-Empresa-Conta.
+// ----------------------------------------------------------------------------
+ContasBase:
+LOAD Text(MatrizCod)              AS MatrizCod,
+     Text(EmpresaCod)             AS EmpresaCod,
+     Text(Trim(NumeroConta))      AS NumeroConta,
+     Upper(Trim(Nivel1))          AS N1,
+     Upper(Trim(Nivel2))          AS N2,
+     Upper(Trim(Nivel3))          AS N3,
+     Upper(Trim(Nivel4))          AS N4,
+     Upper(Trim(Nivel5))          AS N5,
+     FlagDespesaPessoal
+FROM [$(vClassif)] (ooxml, embedded labels, table is DRE_PlanoContas)
+WHERE Len(Trim(NumeroConta)) > 0;
+
+// Regras de sinal: expande as regras com "TODAS" para as combinações reais do plano
+RegrasMult:
+LOAD Text(MatrizCod)              AS MatrizCod,
+     Text(EmpresaCod)             AS EmpresaCod,
+     Upper(Trim([Nivel 1]))       AS N1,
+     Upper(Trim([Nivel 2]))       AS RN2,
+     Upper(Trim([Nivel 3]))       AS RN3,
+     Upper(Trim([Nivel 4]))       AS RN4,
+     Upper(Trim([Nivel 5]))       AS RN5,
+     Multiplicador                AS MultRegra
+FROM [$(vClassif)] (ooxml, embedded labels, table is Multiplicador);
+
+TmpComb:
+LOAD DISTINCT MatrizCod, EmpresaCod, N1, N2, N3, N4, N5 RESIDENT ContasBase;
+INNER JOIN (TmpComb)
+LOAD MatrizCod, EmpresaCod, N1, RN2, RN3, RN4, RN5, MultRegra RESIDENT RegrasMult;
+
+MapMultiplicador:
+MAPPING LOAD Hash128(MatrizCod, EmpresaCod, N1, N2, N3, N4, N5), MultRegra
+RESIDENT TmpComb
+WHERE (RN2 = 'TODAS' OR RN2 = N2 OR (Len(RN2) = 0 AND Len(N2) = 0))
+  AND (RN3 = 'TODAS' OR RN3 = N3 OR (Len(RN3) = 0 AND Len(N3) = 0))
+  AND (RN4 = 'TODAS' OR RN4 = N4 OR (Len(RN4) = 0 AND Len(N4) = 0))
+  AND (RN5 = 'TODAS' OR RN5 = N5 OR (Len(RN5) = 0 AND Len(N5) = 0));
+DROP TABLES TmpComb, RegrasMult;
+
+TmpLayout:
+LOAD MatrizCod, EmpresaCod, NumeroConta, N1, N2, N3, N4, N5, FlagDespesaPessoal,
+     1                                                                         AS FlagContaOriginal,
+     'SOMA'                                                                    AS TipoCalculo,
+     ApplyMap('MapMultiplicador', Hash128(MatrizCod, EmpresaCod, N1, N2, N3, N4, N5), 1) AS Multiplicador
+RESIDENT ContasBase;
+DROP TABLE ContasBase;
+
+///$tab Layout DRE · linhas calculadas
+// Linhas calculadas: cada linha soma as contas das linhas que a compõem.
+// A linha de origem desce um nível (vira Nivel2) e a conta continua embaixo.
+Composicao:
+LOAD Text(MatrizCod)                                  AS MatrizCod,
+     Text(EmpresaCod)                                 AS EmpresaCod,
+     Upper(Trim([Descricao do calculo Nivel 1]))      AS LinhaCalc,
+     Upper(Trim([Contas Nivel 1]))                    AS N1,
+     Multiplicador                                    AS MultComp
+FROM [$(vClassif)] (ooxml, embedded labels, header is 1 lines, table is [Contas Personalisadas])
+WHERE Len(Trim([Descricao do calculo Nivel 1])) > 0;
+
+INNER JOIN (Composicao)
+LOAD MatrizCod, EmpresaCod, N1, N2 AS C2, N3 AS C3, N4 AS C4, NumeroConta, Multiplicador AS MultConta, FlagDespesaPessoal
+RESIDENT TmpLayout
+WHERE FlagContaOriginal = 1;
+
+CONCATENATE (TmpLayout)
+LOAD MatrizCod, EmpresaCod, NumeroConta, FlagDespesaPessoal,
+     LinhaCalc                AS N1,
+     N1                       AS N2,
+     C2                       AS N3,
+     C3                       AS N4,
+     C4                       AS N5,
+     0                        AS FlagContaOriginal,
+     'SOMA'                   AS TipoCalculo,
+     MultComp * MultConta     AS Multiplicador
+RESIDENT Composicao;
+DROP TABLE Composicao;
+
+// Ajustes do EBITDA (conta a conta, com o sinal da própria planilha)
+CONCATENATE (TmpLayout)
+LOAD Text(MatrizCod)              AS MatrizCod,
+     Text(EmpresaCod)             AS EmpresaCod,
+     Text(Trim(NumeroConta))      AS NumeroConta,
+     Upper(Trim(Nivel1))          AS N1,
+     Upper(Trim(Nivel2))          AS N2,
+     Upper(Trim(Nivel3))          AS N3,
+     Upper(Trim(Nivel4))          AS N4,
+     0                            AS FlagContaOriginal,
+     TipoCalculo,
+     Multiplicador
+FROM [$(vClassif)] (ooxml, embedded labels, table is [EBITDA Ajustado]);
+
+///$tab Layout DRE · percentuais
+// Percentuais: numerador e denominador viram linhas que apontam para as contas
+// das linhas de origem. A medida divide Sum(Numerador) por Sum(Denominador).
+Percentuais:
+LOAD Text([Matriz %])                                 AS MatrizCod,
+     Text([Empresa %])                                AS EmpresaCod,
+     Upper(Trim([Descricao do calculo Nivel 11]))     AS LinhaPerc,
+     Upper(Trim(Numerador))                           AS Origem,
+     'Numerador'                                      AS TipoContaDivisão,
+     [Multiplicador Numerador]                        AS MultP
+FROM [$(vClassif)] (ooxml, embedded labels, header is 1 lines, table is [Contas Personalisadas])
+WHERE Len(Trim(Numerador)) > 0;
+
+CONCATENATE (Percentuais)
+LOAD Text([Matriz %])                                 AS MatrizCod,
+     Text([Empresa %])                                AS EmpresaCod,
+     Upper(Trim([Descricao do calculo Nivel 11]))     AS LinhaPerc,
+     Upper(Trim(Denominador))                         AS Origem,
+     'Denominador'                                    AS TipoContaDivisão,
+     [Multiplicador Denominador]                      AS MultP
+FROM [$(vClassif)] (ooxml, embedded labels, header is 1 lines, table is [Contas Personalisadas])
+WHERE Len(Trim(Denominador)) > 0;
+
+INNER JOIN (Percentuais)
+LOAD MatrizCod, EmpresaCod, N1 AS Origem, NumeroConta, Multiplicador AS MultConta
+RESIDENT TmpLayout;
+
+CONCATENATE (TmpLayout)
+LOAD MatrizCod, EmpresaCod, NumeroConta, TipoContaDivisão,
+     LinhaPerc                AS N1,
+     Origem                   AS N2,
+     0                        AS FlagContaOriginal,
+     'PERCENTUAL'             AS TipoCalculo,
+     MultP * MultConta        AS Multiplicador
+RESIDENT Percentuais;
+DROP TABLE Percentuais;
+
+///$tab Layout DRE · ordem e cor
+MapOrdenacaoNivel1:
+MAPPING LOAD Hash128(Text(MatrizOrdenacaoNivel1), Text(EmpresaOrdenacaoNivel1), Upper(Trim([Nivel 1]))), [Ordenacao 1]
+FROM [$(vClassif)] (ooxml, embedded labels, table is Ordenação)
+WHERE Len(Trim([Nivel 1])) > 0;
+
+MapCorNivel1:
+MAPPING LOAD Hash128(Text(MatrizOrdenacaoNivel1), Text(EmpresaOrdenacaoNivel1), Upper(Trim([Nivel 1]))), Cor
+FROM [$(vClassif)] (ooxml, embedded labels, table is Ordenação)
+WHERE Len(Trim(Cor)) > 0;
+
+MapOrdenacaoNivel2:
+MAPPING LOAD Hash128(Text(MatrizOrdenacaoNivel2), Text(EmpresaOrdenacaoNivel2), Upper(Trim([Nivel 2]))), [Ordenacao 2]
+FROM [$(vClassif)] (ooxml, embedded labels, table is Ordenação)
+WHERE Len(Trim([Nivel 2])) > 0;
+
+TabLayout:
+LOAD DISTINCT
+     MatrizCod & '-' & EmpresaCod & '-' & NumeroConta                                   AS %LinkLayout,
+     MatrizCod,
+     EmpresaCod,
+     NumeroConta,
+     FlagContaOriginal,
+     FlagDespesaPessoal,
+     TipoCalculo,
+     TipoContaDivisão,
+     Multiplicador,
+     ApplyMap('MapCorNivel1', Hash128(MatrizCod, EmpresaCod, N1), Null())               AS CorNivel1,
+     ApplyMap('MapOrdenacaoNivel1', Hash128(MatrizCod, EmpresaCod, N1), 99)             AS [Ordenacao 1],
+     ApplyMap('MapOrdenacaoNivel2', Hash128(MatrizCod, EmpresaCod, N2), 99)             AS [Ordenacao 2],
+     Dual(N1, ApplyMap('MapOrdenacaoNivel1', Hash128(MatrizCod, EmpresaCod, N1), 99))   AS DRENivel1,
+     // nas linhas calculadas o Nivel2 é uma linha da DRE: usa a ordem do Nivel1
+     Dual(N2, ApplyMap('MapOrdenacaoNivel2', Hash128(MatrizCod, EmpresaCod, N2),
+                       ApplyMap('MapOrdenacaoNivel1', Hash128(MatrizCod, EmpresaCod, N2), 99)))  AS DRENivel2,
+     N3                                                                                 AS DRENivel3,
+     N4                                                                                 AS DRENivel4,
+     N5                                                                                 AS DRENivel5
+RESIDENT TmpLayout;
+DROP TABLE TmpLayout;
+
+///$tab Balanço e lançamentos
+EstruturaDemonstracao:
+LOAD %ChaveContabilContaDemonstracao,
+     Nivel1,
+     Nivel2,
+     Nivel3,
+     FlagContasCompensacao,
+     DemonstrativoFormato,
+     DemonstrativoSinal,
+     Ordem
+FROM [$(vDataMart)/DM_Demonstrativo.qvd] (qvd);
+
+BaseLancamentosPlanilha:
+LOAD %ChaveContabilContaDemonstracao,
+     %ChaveContabilDRE              AS %LinkLayout,
+     CodContabil,
+     Descricao,
+     TotalSI,
+     TotalDebito,
+     TotalCredito,
+     TotalSaldo,
+     Data,
+     BD,
+     Matriz,
+     Empresa,
+     Origem                         AS OrigemDados,
+     Validacao
+FROM [$(vDataMart)/DM_BaseLancamentosPlanilha.qvd] (qvd);
+
+///$tab Calendário
+Datas:
+LOAD Min(Data) AS MinData, Max(Data) AS MaxData RESIDENT BaseLancamentosPlanilha;
+// Floor: MonthEnd devolve 23:59:59 e, com DecimalSep=',', o número com vírgula quebra o AUTOGENERATE
+LET vMinDate = Floor(MonthStart(Peek('MinData', 0, 'Datas')));
+LET vMaxDate = Floor(MonthEnd(Peek('MaxData', 0, 'Datas')));
+DROP TABLE Datas;
+
+Calendario:
+LOAD Data,
+     Num(Data)                              AS nData,
+     Month(Data)                            AS Mes,
+     Year(Data)                             AS Ano,
+     Date(MonthStart(Data), 'MMM YYYY')     AS MesAno,
+     'T' & Ceil(Month(Data) / 3)            AS Trimestre;
+LOAD Date($(vMinDate) + RecNo() - 1)        AS Data
+AUTOGENERATE $(vMaxDate) - $(vMinDate) + 1;
+
+// Mesmo mês nos últimos 3 anos (DRE comparativa) e janela dos últimos 3 meses
+TmpMeses:
+LOAD DISTINCT MonthStart(Data) AS MesInicio RESIDENT Calendario;
+
+SazonalAno:
+LOAD Date(MesInicio, 'MMM YYYY')                              AS Sazonal,
+     Date(AddYears(MesInicio, 1 - IterNo()), 'MMM YYYY')      AS MesAno
+RESIDENT TmpMeses
+WHILE IterNo() <= 3;
+
+TresUltimoMes:
+LOAD Date(MesInicio, 'MMM YYYY')                              AS TresUltimosMeses,
+     Date(AddMonths(MesInicio, 1 - IterNo()), 'MMM YYYY')     AS MesAno
+RESIDENT TmpMeses
+WHILE IterNo() <= 3;
+DROP TABLE TmpMeses;
+
+///$tab Variáveis
+// Valor de cada linha da DRE: soma com sinal, ou divisão quando a linha é percentual
+SET cValor = If(TipoCalculo = 'PERCENTUAL', Num(Sum({<TipoContaDivisão = {'Numerador'}>} BD * Multiplicador) / Alt(Sum({<TipoContaDivisão = {'Denominador'}>} BD * Multiplicador), 1), '#.##0,0%'), Num(Sum(BD * Multiplicador), '#.##0'));
+SET vReceitaBruta   = Sum(TOTAL <MesAno> {<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador);
+SET vReceitaLiquida = Sum(TOTAL <MesAno> {<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador);
+SET vAnoAtual       = =Max(Ano);
+SET vUltimos3Anos   = =Max(Ano) - 2;
+SET vMenorMesAno    = =Min(MesAno);
+SET vUltimaData     = =Date(Max(Data));
+SET vCorDestaque    = RGB(47, 91, 255);
+SET vCorTexto       = RGB(17, 24, 39);

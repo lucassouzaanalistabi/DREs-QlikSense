@@ -1,0 +1,392 @@
+{
+  "medidas": [
+    {
+      "nome": "Receita Bruta",
+      "expressao": "Sum({<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Receita bruta de vendas e serviços."
+    },
+    {
+      "nome": "Receita Bruta (1)",
+      "expressao": "Sum({<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Igual a Receita Bruta (mantida para compatibilidade com o layout)."
+    },
+    {
+      "nome": "Receita Líquida",
+      "expressao": "Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Receita operacional líquida (receita bruta menos deduções)."
+    },
+    {
+      "nome": "Imp. s/ Vendas",
+      "expressao": "-Sum({<DRENivel2 = {'IMPOSTOS INCIDENTES S/ VENDAS'}, FlagContaOriginal = {1}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Impostos incidentes sobre vendas (ICMS, PIS, COFINS, ISS)."
+    },
+    {
+      "nome": "Devolução de Vendas",
+      "expressao": "-Sum({<DRENivel2 = {'DEVOLUÇÕES E ABATIMENTOS'}, FlagContaOriginal = {1}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Devoluções e descontos incondicionais."
+    },
+    {
+      "nome": "CMV",
+      "expressao": "-Sum({<DRENivel1 = {'CUSTO (C.P.V. / C.M.V. / C.S.P)'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Custo das mercadorias, produtos ou serviços vendidos."
+    },
+    {
+      "nome": "_C.M.V",
+      "expressao": "Fabs(Sum({<DRENivel1 = {'CUSTO (C.P.V. / C.M.V. / C.S.P)'}>} BD * Multiplicador))",
+      "formato": "R$ #.##0",
+      "descricao": "Custo em valor absoluto (usado em mapas de árvore)."
+    },
+    {
+      "nome": "Lucro Bruto",
+      "expressao": "Sum({<DRENivel1 = {'LUCRO BRUTO'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Receita líquida menos o custo."
+    },
+    {
+      "nome": "Var. Venda",
+      "expressao": "-Sum({<DRENivel1 = {'VARIÁVEIS DE VENDA'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Variáveis de venda: fretes e comissões."
+    },
+    {
+      "nome": "Margem Contr.",
+      "expressao": "Sum({<DRENivel1 = {'MARGEM DE CONTRIBUIÇÃO'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Margem de contribuição."
+    },
+    {
+      "nome": "_MargemdeContribuicao",
+      "expressao": "Sum({<DRENivel1 = {'MARGEM DE CONTRIBUIÇÃO'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Margem de contribuição (apoio para gráficos)."
+    },
+    {
+      "nome": "Desp. Pessoal",
+      "expressao": "-Sum({<DRENivel2 = {'DESPESAS C/ PESSOAL'}, FlagContaOriginal = {1}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Despesas com pessoal administrativo (a mão de obra direta fica no custo)."
+    },
+    {
+      "nome": "Desp. Gerais",
+      "expressao": "-Sum({<DRENivel2 = {'DESPESAS ADMINISTRATIVAS', 'DESPESAS COMERCIAIS'}, FlagContaOriginal = {1}, FlagDespesaPessoal = {0}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Despesas administrativas e comerciais, sem pessoal."
+    },
+    {
+      "nome": "Outras Rec.",
+      "expressao": "Sum({<DRENivel2 = {'OUTRAS RECEITAS / DESPESAS OPERACIONAIS'}, FlagContaOriginal = {1}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Outras receitas e despesas operacionais (líquido)."
+    },
+    {
+      "nome": "_DESPESASOPERACIONAIS",
+      "expressao": "Fabs(Sum({<DRENivel1 = {'DESPESAS OPERACIONAIS'}>} BD * Multiplicador))",
+      "formato": "R$ #.##0",
+      "descricao": "Despesas operacionais em valor absoluto."
+    },
+    {
+      "nome": "EBITDA",
+      "expressao": "Sum({<DRENivel1 = {'EBITDA'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Lucro antes de juros, impostos, depreciação e amortização."
+    },
+    {
+      "nome": "EBITDA Ajustado",
+      "expressao": "Sum({<DRENivel1 = {'EBITDA AJUSTADO'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "EBITDA somando de volta pró-labore e despesas não recorrentes."
+    },
+    {
+      "nome": "Despesas Operacionais",
+      "expressao": "-Sum({<DRENivel1 = {'DESPESAS OPERACIONAIS'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Despesas operacionais (pessoal, administrativas, comerciais e outras)."
+    },
+    {
+      "nome": "Lucro / (Prejuízo) Operacional",
+      "expressao": "Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) OPERACIONAL'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Resultado depois da depreciação."
+    },
+    {
+      "nome": "Res. Líquido",
+      "expressao": "Sum({<DRENivel1 = {'RESULTADO FINANCEIRO LÍQUIDO'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Resultado financeiro líquido (receitas menos despesas financeiras)."
+    },
+    {
+      "nome": "Lucro/(Prejuízo) do Exercício",
+      "expressao": "Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Lucro líquido depois de IR e CSLL."
+    },
+    {
+      "nome": "Lucro/(Prej.) Exercício",
+      "expressao": "Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador)",
+      "formato": "R$ #.##0",
+      "descricao": "Lucro líquido (KPI do painel)."
+    },
+    {
+      "nome": "_LucroPrejuizoExecicio",
+      "expressao": "Fabs(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador))",
+      "formato": "R$ #.##0",
+      "descricao": "Lucro líquido em valor absoluto."
+    },
+    {
+      "nome": "%",
+      "expressao": "Sum(BD * Multiplicador) / $(vReceitaLiquida)",
+      "formato": "#.##0,0%",
+      "descricao": "Análise vertical: peso de cada linha sobre a receita líquida."
+    },
+    {
+      "nome": "% Rec. Bruta",
+      "expressao": "(-Sum({<DRENivel2 = {'IMPOSTOS INCIDENTES S/ VENDAS'}, FlagContaOriginal = {1}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Impostos sobre vendas em % da receita bruta."
+    },
+    {
+      "nome": "CMV x Rec. Líq.",
+      "expressao": "(-Sum({<DRENivel1 = {'CUSTO (C.P.V. / C.M.V. / C.S.P)'}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Custo em % da receita líquida."
+    },
+    {
+      "nome": "V.V x R. Líq.",
+      "expressao": "(-Sum({<DRENivel1 = {'VARIÁVEIS DE VENDA'}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Variáveis de venda em % da receita líquida."
+    },
+    {
+      "nome": "M.C x R. Líq.",
+      "expressao": "(Sum({<DRENivel1 = {'MARGEM DE CONTRIBUIÇÃO'}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Margem de contribuição em % da receita líquida."
+    },
+    {
+      "nome": "D.P. x Rec. Bruta",
+      "expressao": "(-Sum({<DRENivel2 = {'DESPESAS C/ PESSOAL'}, FlagContaOriginal = {1}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Despesa com pessoal em % da receita bruta."
+    },
+    {
+      "nome": "R.F.L. x R. Líq.",
+      "expressao": "(Sum({<DRENivel1 = {'RESULTADO FINANCEIRO LÍQUIDO'}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Resultado financeiro em % da receita líquida."
+    },
+    {
+      "nome": "Margem Bruta (%)",
+      "expressao": "(Sum({<DRENivel1 = {'LUCRO BRUTO'}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Lucro bruto sobre a receita líquida."
+    },
+    {
+      "nome": "Margem EBITDA (%)",
+      "expressao": "(Sum({<DRENivel1 = {'EBITDA'}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "EBITDA sobre a receita líquida."
+    },
+    {
+      "nome": "Margem Líquida (%)",
+      "expressao": "(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador)) / (Sum({<DRENivel1 = {'RECEITA OPERACIONAL LÍQUIDA'}>} BD * Multiplicador))",
+      "formato": "#.##0,0%",
+      "descricao": "Lucro líquido sobre a receita líquida."
+    },
+    {
+      "nome": "% Receita Bruta",
+      "expressao": "(Sum({<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador)) / Above(Sum({<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação da receita bruta contra o período anterior."
+    },
+    {
+      "nome": "% Impostos s/ Vendas",
+      "expressao": "(-Sum({<DRENivel2 = {'IMPOSTOS INCIDENTES S/ VENDAS'}, FlagContaOriginal = {1}>} BD * Multiplicador)) / Above(-Sum({<DRENivel2 = {'IMPOSTOS INCIDENTES S/ VENDAS'}, FlagContaOriginal = {1}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação dos impostos sobre vendas."
+    },
+    {
+      "nome": "% Devolução de Vendas",
+      "expressao": "(-Sum({<DRENivel2 = {'DEVOLUÇÕES E ABATIMENTOS'}, FlagContaOriginal = {1}>} BD * Multiplicador)) / Above(-Sum({<DRENivel2 = {'DEVOLUÇÕES E ABATIMENTOS'}, FlagContaOriginal = {1}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação das devoluções."
+    },
+    {
+      "nome": "% CMV",
+      "expressao": "(-Sum({<DRENivel1 = {'CUSTO (C.P.V. / C.M.V. / C.S.P)'}>} BD * Multiplicador)) / Above(-Sum({<DRENivel1 = {'CUSTO (C.P.V. / C.M.V. / C.S.P)'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação do custo."
+    },
+    {
+      "nome": "% Var. Venda",
+      "expressao": "(-Sum({<DRENivel1 = {'VARIÁVEIS DE VENDA'}>} BD * Multiplicador)) / Above(-Sum({<DRENivel1 = {'VARIÁVEIS DE VENDA'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação das variáveis de venda."
+    },
+    {
+      "nome": "% Var. Margem Contrib.",
+      "expressao": "(Sum({<DRENivel1 = {'MARGEM DE CONTRIBUIÇÃO'}>} BD * Multiplicador)) / Above(Sum({<DRENivel1 = {'MARGEM DE CONTRIBUIÇÃO'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação da margem de contribuição."
+    },
+    {
+      "nome": "% Var. Desp. Pessoal",
+      "expressao": "(-Sum({<DRENivel2 = {'DESPESAS C/ PESSOAL'}, FlagContaOriginal = {1}>} BD * Multiplicador)) / Above(-Sum({<DRENivel2 = {'DESPESAS C/ PESSOAL'}, FlagContaOriginal = {1}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação da despesa com pessoal."
+    },
+    {
+      "nome": "% Var. Desp. Gerais",
+      "expressao": "(-Sum({<DRENivel2 = {'DESPESAS ADMINISTRATIVAS', 'DESPESAS COMERCIAIS'}, FlagContaOriginal = {1}, FlagDespesaPessoal = {0}>} BD * Multiplicador)) / Above(-Sum({<DRENivel2 = {'DESPESAS ADMINISTRATIVAS', 'DESPESAS COMERCIAIS'}, FlagContaOriginal = {1}, FlagDespesaPessoal = {0}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação das despesas gerais."
+    },
+    {
+      "nome": "% Var. Outras Rec.",
+      "expressao": "(Sum({<DRENivel2 = {'OUTRAS RECEITAS / DESPESAS OPERACIONAIS'}, FlagContaOriginal = {1}>} BD * Multiplicador)) / Above(Sum({<DRENivel2 = {'OUTRAS RECEITAS / DESPESAS OPERACIONAIS'}, FlagContaOriginal = {1}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação de outras receitas e despesas."
+    },
+    {
+      "nome": "% Var. EBITDA",
+      "expressao": "(Sum({<DRENivel1 = {'EBITDA'}>} BD * Multiplicador)) / Above(Sum({<DRENivel1 = {'EBITDA'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação do EBITDA."
+    },
+    {
+      "nome": "% Var. Lucro/(Prejuízo) Operacional",
+      "expressao": "(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) OPERACIONAL'}>} BD * Multiplicador)) / Above(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) OPERACIONAL'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação do resultado operacional."
+    },
+    {
+      "nome": "% Var. Resultado Financeiro Líquido",
+      "expressao": "(Sum({<DRENivel1 = {'RESULTADO FINANCEIRO LÍQUIDO'}>} BD * Multiplicador)) / Above(Sum({<DRENivel1 = {'RESULTADO FINANCEIRO LÍQUIDO'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação do resultado financeiro."
+    },
+    {
+      "nome": "% Var. Lucro/(Prejuízo) do Exercício",
+      "expressao": "(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador)) / Above(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador)) - 1",
+      "formato": "#.##0,0%",
+      "descricao": "Variação do lucro líquido."
+    },
+    {
+      "nome": "_AtivoDemons",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel1 = {'Ativo'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "R$ #.##0",
+      "descricao": "Ativo total no último mês do período."
+    },
+    {
+      "nome": "_PassivoDemons",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel1 = {'Passivo'}, Nivel2 -= {'Patrimônio Líquido'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "R$ #.##0",
+      "descricao": "Passivo (sem o patrimônio líquido) no último mês."
+    },
+    {
+      "nome": "_Patrimonioliquido",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel2 = {'Patrimônio Líquido'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "R$ #.##0",
+      "descricao": "Patrimônio líquido no último mês."
+    },
+    {
+      "nome": "Liquidez Imediata (R$)",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel3 = {'Caixa e Equivalentes de Caixa'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) / FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "#.##0,00",
+      "descricao": "Caixa e equivalentes sobre o passivo circulante."
+    },
+    {
+      "nome": "Liquidez Corrente (R$)",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel2 = {'Ativo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) / FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "#.##0,00",
+      "descricao": "Ativo circulante sobre o passivo circulante."
+    },
+    {
+      "nome": "Liquidez Seca (R$)",
+      "expressao": "(FirstSortedValue(Aggr(Sum({<Nivel2 = {'Ativo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) - FirstSortedValue(Aggr(Sum({<Nivel3 = {'Estoques'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))) / FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "#.##0,00",
+      "descricao": "Ativo circulante sem estoques sobre o passivo circulante."
+    },
+    {
+      "nome": "Liquidez Geral (R$)",
+      "expressao": "(FirstSortedValue(Aggr(Sum({<Nivel2 = {'Ativo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) + FirstSortedValue(Aggr(Sum({<Nivel2 = {'Realizável a Longo Prazo'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))) / (FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) + FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Não Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)))",
+      "formato": "#.##0,00",
+      "descricao": "Ativo circulante e longo prazo sobre todas as dívidas."
+    },
+    {
+      "nome": "Participação de Capital de Terceiros (R$)",
+      "expressao": "(FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) + FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Não Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))) / FirstSortedValue(Aggr(Sum({<Nivel2 = {'Patrimônio Líquido'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "#.##0,00",
+      "descricao": "Quanto de dívida existe para cada R$ 1 de patrimônio."
+    },
+    {
+      "nome": "Composição de Endividamento (%)",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) / (FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) + FirstSortedValue(Aggr(Sum({<Nivel2 = {'Passivo Não Circulante'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)))",
+      "formato": "#.##0,0%",
+      "descricao": "Parte da dívida que vence no curto prazo."
+    },
+    {
+      "nome": "Giro dos Estoques (dias)",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel3 = {'Estoques'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) / Avg(Aggr(-Sum({<DRENivel1 = {'CUSTO (C.P.V. / C.M.V. / C.S.P)'}>} BD * Multiplicador), MesAno)) * 30",
+      "formato": "#.##0",
+      "descricao": "Dias de custo que o estoque cobre."
+    },
+    {
+      "nome": "Prazo Médio de Recebimento (dias)",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel3 = {'Contas a Receber de Clientes'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) / Avg(Aggr(Sum({<DRENivel1 = {'RECEITA BRUTA'}>} BD * Multiplicador), MesAno)) * 30",
+      "formato": "#.##0",
+      "descricao": "Dias de venda em contas a receber."
+    },
+    {
+      "nome": "Prazo Médio de Pagamento (dias)",
+      "expressao": "FirstSortedValue(Aggr(Sum({<Nivel3 = {'Fornecedores'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno)) / Avg(Aggr(-Sum({<DRENivel1 = {'CUSTO (C.P.V. / C.M.V. / C.S.P)'}>} BD * Multiplicador), MesAno)) * 30",
+      "formato": "#.##0",
+      "descricao": "Dias de compra em fornecedores."
+    },
+    {
+      "nome": "Retorno Operacional dos Ativos (%)",
+      "expressao": "(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) OPERACIONAL'}>} BD * Multiplicador)) / FirstSortedValue(Aggr(Sum({<Nivel1 = {'Ativo'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "#.##0,0%",
+      "descricao": "Resultado operacional do período sobre o ativo total."
+    },
+    {
+      "nome": "Retorno Sobre Investimento (%)",
+      "expressao": "(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador)) / FirstSortedValue(Aggr(Sum({<Nivel1 = {'Ativo'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "#.##0,0%",
+      "descricao": "Lucro líquido do período sobre o ativo total."
+    },
+    {
+      "nome": "Retorno sobre o Patrimônio Líquido (%)",
+      "expressao": "(Sum({<DRENivel1 = {'LUCRO/(PREJUÍZO) DO EXERCÍCIO'}>} BD * Multiplicador)) / FirstSortedValue(Aggr(Sum({<Nivel2 = {'Patrimônio Líquido'}>} BD), MesAno), -Aggr(Max(MesAno), MesAno))",
+      "formato": "#.##0,0%",
+      "descricao": "Lucro líquido do período sobre o patrimônio líquido."
+    }
+  ],
+  "dimensoes": [
+    {
+      "nome": "Cód. Contábil / Nome",
+      "campo": "=CodContabil & ' - ' & Descricao",
+      "descricao": "Conta contábil com a descrição."
+    },
+    {
+      "nome": "Ano",
+      "campo": "Ano",
+      "descricao": "Ano do lançamento."
+    },
+    {
+      "nome": "Mês",
+      "campo": "Mes",
+      "descricao": "Mês do lançamento."
+    },
+    {
+      "nome": "NovoAnoTRI",
+      "campo": "Ano|Trimestre|Mes",
+      "descricao": "Hierarquia ano > trimestre > mês (dimensão de detalhamento)."
+    }
+  ]
+}

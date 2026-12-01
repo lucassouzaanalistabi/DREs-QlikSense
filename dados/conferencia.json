@@ -1,0 +1,218 @@
+{
+  "Exemplo 1 Matriz": {
+    "2023": {
+      "receita_bruta": 82742627.69,
+      "receita_liquida": 66361118.33,
+      "ebitda": 5876965.07,
+      "lucro_liquido": 2261033.6,
+      "ebitda_ajustado": 6461189.52
+    },
+    "2024": {
+      "receita_bruta": 88274834.81,
+      "receita_liquida": 70738507.96,
+      "ebitda": 5929610.56,
+      "lucro_liquido": 2428124.82,
+      "ebitda_ajustado": 6592035.93
+    },
+    "2025": {
+      "receita_bruta": 97170987.12,
+      "receita_liquida": 77900522.19,
+      "ebitda": 7875734.74,
+      "lucro_liquido": 3789948.72,
+      "ebitda_ajustado": 8545794.55
+    },
+    "2026": {
+      "receita_bruta": 94648526.59,
+      "receita_liquida": 75985301.21,
+      "ebitda": 7954854.27,
+      "lucro_liquido": 4056886.94,
+      "ebitda_ajustado": 8617988.91
+    },
+    "saldo_nov_2026": {
+      "ativo_total": 33700855.7,
+      "patrimonio_liquido": 20814477.73,
+      "liquidez_corrente": 2.49,
+      "validacao": "OK"
+    }
+  },
+  "Exemplo 1 Filial 1": {
+    "2023": {
+      "receita_bruta": 38956468.64,
+      "receita_liquida": 31275853.58,
+      "ebitda": 2575110.0,
+      "lucro_liquido": 908154.82,
+      "ebitda_ajustado": 2849907.15
+    },
+    "2024": {
+      "receita_bruta": 42756656.27,
+      "receita_liquida": 34233719.88,
+      "ebitda": 2862577.22,
+      "lucro_liquido": 1153388.91,
+      "ebitda_ajustado": 3131144.37
+    },
+    "2025": {
+      "receita_bruta": 45733835.82,
+      "receita_liquida": 36685841.06,
+      "ebitda": 3042495.72,
+      "lucro_liquido": 1302904.45,
+      "ebitda_ajustado": 3332533.47
+    },
+    "2026": {
+      "receita_bruta": 44693207.03,
+      "receita_liquida": 35816263.75,
+      "ebitda": 2998831.36,
+      "lucro_liquido": 1361069.59,
+      "ebitda_ajustado": 3280067.14
+    },
+    "saldo_nov_2026": {
+      "ativo_total": 16483816.04,
+      "patrimonio_liquido": 9197763.89,
+      "liquidez_corrente": 2.17,
+      "validacao": "OK"
+    }
+  },
+  "Exemplo 1 Filial 2": {
+    "2023": {
+      "receita_bruta": 24382697.89,
+      "receita_liquida": 19525890.66,
+      "ebitda": 1677866.23,
+      "lucro_liquido": 610534.43,
+      "ebitda_ajustado": 1823945.02
+    },
+    "2024": {
+      "receita_bruta": 26074590.13,
+      "receita_liquida": 20899363.41,
+      "ebitda": 1812991.56,
+      "lucro_liquido": 730804.32,
+      "ebitda_ajustado": 1969159.43
+    },
+    "2025": {
+      "receita_bruta": 28661247.83,
+      "receita_liquida": 22958497.75,
+      "ebitda": 1877669.5,
+      "lucro_liquido": 796300.92,
+      "ebitda_ajustado": 2030742.45
+    },
+    "2026": {
+      "receita_bruta": 27211345.48,
+      "receita_liquida": 21809703.49,
+      "ebitda": 1603298.59,
+      "lucro_liquido": 654473.34,
+      "ebitda_ajustado": 1754157.13
+    },
+    "saldo_nov_2026": {
+      "ativo_total": 9548315.57,
+      "patrimonio_liquido": 5347433.8,
+      "liquidez_corrente": 2.29,
+      "validacao": "OK"
+    }
+  },
+  "Exemplo 2 Matriz": {
+    "2023": {
+      "receita_bruta": 15219395.98,
+      "receita_liquida": 13828841.3,
+      "ebitda": 2372313.45,
+      "lucro_liquido": 1508218.16,
+      "ebitda_ajustado": 2488239.06
+    },
+    "2024": {
+      "receita_bruta": 16839960.41,
+      "receita_liquida": 15292402.91,
+      "ebitda": 2723831.56,
+      "lucro_liquido": 1786526.06,
+      "ebitda_ajustado": 2843167.43
+    },
+    "2025": {
+      "receita_bruta": 19222423.25,
+      "receita_liquida": 17458235.48,
+      "ebitda": 3715840.64,
+      "lucro_liquido": 2458180.32,
+      "ebitda_ajustado": 3844061.71
+    },
+    "2026": {
+      "receita_bruta": 19629911.09,
+      "receita_liquida": 17834486.9,
+      "ebitda": 4376331.35,
+      "lucro_liquido": 2921783.7,
+      "ebitda_ajustado": 4499300.38
+    },
+    "saldo_nov_2026": {
+      "ativo_total": 7257868.01,
+      "patrimonio_liquido": 5446217.6,
+      "liquidez_corrente": 3.55,
+      "validacao": "OK"
+    }
+  },
+  "Exemplo 3 Matriz": {
+    "2023": {
+      "receita_bruta": 78008944.58,
+      "receita_liquida": 62376868.26,
+      "ebitda": 9267754.21,
+      "lucro_liquido": 2725443.57,
+      "ebitda_ajustado": 9900992.19
+    },
+    "2024": {
+      "receita_bruta": 79637597.99,
+      "receita_liquida": 63427726.29,
+      "ebitda": 8486138.61,
+      "lucro_liquido": 2543985.94,
+      "ebitda_ajustado": 9130753.1
+    },
+    "2025": {
+      "receita_bruta": 87855616.65,
+      "receita_liquida": 70121391.11,
+      "ebitda": 10758177.84,
+      "lucro_liquido": 4198044.28,
+      "ebitda_ajustado": 11435489.37
+    },
+    "2026": {
+      "receita_bruta": 84916251.76,
+      "receita_liquida": 67920612.37,
+      "ebitda": 10634218.1,
+      "lucro_liquido": 4574226.29,
+      "ebitda_ajustado": 11292739.53
+    },
+    "saldo_nov_2026": {
+      "ativo_total": 45621544.72,
+      "patrimonio_liquido": 35425302.58,
+      "liquidez_corrente": 3.1,
+      "validacao": "OK"
+    }
+  },
+  "Exemplo 3 Filial 1": {
+    "2023": {
+      "receita_bruta": 36513690.34,
+      "receita_liquida": 29166097.24,
+      "ebitda": 4832451.99,
+      "lucro_liquido": 1665176.27,
+      "ebitda_ajustado": 5055412.48
+    },
+    "2024": {
+      "receita_bruta": 36421871.43,
+      "receita_liquida": 29116417.44,
+      "ebitda": 4473848.53,
+      "lucro_liquido": 1609322.34,
+      "ebitda_ajustado": 4718938.58
+    },
+    "2025": {
+      "receita_bruta": 40308476.18,
+      "receita_liquida": 32100215.13,
+      "ebitda": 5430635.85,
+      "lucro_liquido": 2314571.82,
+      "ebitda_ajustado": 5693299.77
+    },
+    "2026": {
+      "receita_bruta": 38598147.82,
+      "receita_liquida": 30747861.63,
+      "ebitda": 5156301.38,
+      "lucro_liquido": 2338764.4,
+      "ebitda_ajustado": 5409628.75
+    },
+    "saldo_nov_2026": {
+      "ativo_total": 20458751.3,
+      "patrimonio_liquido": 16674546.54,
+      "liquidez_corrente": 3.76,
+      "validacao": "OK"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+﻿idevento,nmevento,cdchamada,sttipo,stunidade,nmcomplemento
+1,Salário,001,P,Valor,
+2,Horas extras 50%,002,P,Valor,
+3,Férias + 1/3,003,P,Valor,
+4,13º salário,004,P,Valor,
+5,Verbas rescisórias,005,P,Valor,
+101,INSS,101,D,Valor,
+102,IRRF,102,D,Valor,
+103,Vale-transporte,103,D,Valor,
+201,FGTS,201,I,Valor,
+202,INSS patronal,202,I,Valor,
+203,Benefícios (refeição e saúde),203,I,Valor,

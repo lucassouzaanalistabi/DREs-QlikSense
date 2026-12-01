@@ -1,0 +1,760 @@
+﻿ID_EMP,idfuncionario,cdchamada,nmfuncionario,nmcidade,cduf,nrcep,dtnascimento,tpestadocivil,tpsexo,nmnacionalidade,dtadmissao,dtdemissao,tpcausademissao,nrcpf,tpcategoria,tpadmissao,tpvinculo,iddepartamento,nmdepartamento,idfuncao,nmfuncao,vlsalariobase
+101,1001,00001,Henrique Castro Vieira,Goiânia,GO,00000-000,1971-11-24,Solteiro(a),M,Brasileira,2022-02-01,2024-08-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,6340.0
+101,1002,00002,Daniel Silva Teixeira,Goiânia,GO,00000-000,1999-07-08,Casado(a),M,Brasileira,2015-04-17,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Conferente,3050.0
+101,1003,00003,Mariana Santos Ferreira,Goiânia,GO,00000-000,1967-12-15,Divorciado(a),F,Brasileira,2017-02-03,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Motorista,3140.0
+101,1004,00004,Fernanda Martins Martins,Goiânia,GO,00000-000,1978-11-09,Solteiro(a),F,Brasileira,2015-02-13,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,5640.0
+101,1005,00005,Natália Ferreira Cardoso,Goiânia,GO,00000-000,1978-10-23,Divorciado(a),F,Brasileira,2012-04-27,2024-09-17,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4130.0
+101,1006,00006,Elaine Rocha Moreira,Goiânia,GO,00000-000,2002-07-12,Casado(a),F,Brasileira,2016-03-08,2023-06-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,4040.0
+101,1007,00007,Aline Cardoso Melo,Goiânia,GO,00000-000,1989-10-15,Solteiro(a),F,Brasileira,2014-11-06,2023-06-17,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Coordenador financeiro,5760.0
+101,1008,00008,Eduardo Martins Araújo,Goiânia,GO,00000-000,1975-09-25,Solteiro(a),M,Brasileira,2013-11-10,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Analista financeiro,9000.0
+101,1009,00009,Bruno Fernandes Rocha,Goiânia,GO,00000-000,1970-02-24,Solteiro(a),M,Brasileira,2013-06-27,2025-03-17,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Assistente financeiro,5920.0
+101,1010,00010,Daniela Fernandes Fernandes,Goiânia,GO,00000-000,1969-06-01,Casado(a),F,Brasileira,2022-11-12,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Auxiliar de logística,3200.0
+101,1011,00011,Patrícia Dias Carvalho,Goiânia,GO,00000-000,1971-11-14,Divorciado(a),F,Brasileira,2021-10-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4680.0
+101,1012,00012,Paulo Ribeiro Carvalho,Goiânia,GO,00000-000,1968-11-18,Solteiro(a),M,Brasileira,2016-08-08,2023-05-07,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Assistente financeiro,6700.0
+101,1013,00013,Juliana Moreira Teixeira,Goiânia,GO,00000-000,2000-11-23,Casado(a),F,Brasileira,2018-01-13,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor interno,5000.0
+101,1014,00014,Wesley Cardoso Souza,Goiânia,GO,00000-000,1980-07-04,Casado(a),M,Brasileira,2012-09-03,2023-12-03,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Coordenador financeiro,7840.0
+101,1015,00015,Renata Lima Araújo,Goiânia,GO,00000-000,1969-01-15,Solteiro(a),F,Brasileira,2017-04-09,2024-09-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Conferente,2890.0
+101,1016,00016,Aline Silva Pereira,Goiânia,GO,00000-000,1965-11-27,Solteiro(a),F,Brasileira,2016-03-15,2025-07-01,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Analista financeiro,6500.0
+101,1017,00017,Daniel Lima Dias,Goiânia,GO,00000-000,1981-09-16,Solteiro(a),M,Brasileira,2020-03-09,2024-07-09,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,4000.0
+101,1018,00018,Vanessa Almeida Carvalho,Goiânia,GO,00000-000,1969-12-05,Casado(a),F,Brasileira,2016-03-24,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,3150.0
+101,1019,00019,Marcelo Dias Souza,Goiânia,GO,00000-000,1980-11-04,Divorciado(a),M,Brasileira,2016-06-26,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,1,Analista de suporte,7470.0
+101,1020,00020,Patrícia Souza Vieira,Goiânia,GO,00000-000,1980-05-06,Solteiro(a),F,Brasileira,2018-01-06,2024-12-21,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,5860.0
+101,1021,00021,Henrique Almeida Souza,Goiânia,GO,00000-000,1977-07-11,Solteiro(a),M,Brasileira,2015-08-12,2024-05-26,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,2470.0
+101,1022,00022,Aline Pereira Carvalho,Goiânia,GO,00000-000,1989-10-07,Divorciado(a),F,Brasileira,2018-06-24,2026-08-27,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Coordenador financeiro,5790.0
+101,1023,00023,Gustavo Moreira Souza,Goiânia,GO,00000-000,1989-11-24,Casado(a),M,Brasileira,2018-06-13,2023-07-07,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,6080.0
+101,1024,00024,Samuel Oliveira Vieira,Goiânia,GO,00000-000,1975-11-03,Casado(a),M,Brasileira,2017-08-15,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Conferente,2900.0
+101,1025,00025,Paulo Moreira Silva,Goiânia,GO,00000-000,2001-04-23,Divorciado(a),M,Brasileira,2015-08-20,2024-06-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Assistente financeiro,6740.0
+101,1026,00026,Flávia Nunes Santos,Goiânia,GO,00000-000,1997-07-27,Divorciado(a),F,Brasileira,2013-08-05,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Coordenador financeiro,8850.0
+101,1027,00027,Camila Teixeira Gomes,Goiânia,GO,00000-000,1980-05-11,Solteiro(a),F,Brasileira,2020-08-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor interno,4610.0
+101,1028,00028,Beatriz Dias Moreira,Goiânia,GO,00000-000,1989-10-23,Divorciado(a),F,Brasileira,2018-07-11,2024-03-24,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,2160.0
+101,1029,00029,Patrícia Oliveira Almeida,Goiânia,GO,00000-000,1989-06-22,Divorciado(a),F,Brasileira,2020-10-08,2023-10-13,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2810.0
+101,1030,00030,Larissa Dias Nunes,Goiânia,GO,00000-000,1985-06-25,Casado(a),F,Brasileira,2014-08-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,6390.0
+101,1031,00031,Gustavo Almeida Santos,Goiânia,GO,00000-000,1974-04-05,Solteiro(a),M,Brasileira,2013-11-02,2024-11-02,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,4860.0
+101,1032,00032,João Rocha Souza,Goiânia,GO,00000-000,1989-07-23,Casado(a),M,Brasileira,2013-03-10,2024-03-21,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,3670.0
+101,1033,00033,Débora Castro Moreira,Goiânia,GO,00000-000,1976-12-17,Casado(a),F,Brasileira,2019-02-14,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,2,Analista de sistemas,11070.0
+101,1034,00034,Larissa Ferreira Santos,Goiânia,GO,00000-000,1982-09-01,Casado(a),F,Brasileira,2017-03-16,2026-03-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor interno,4830.0
+101,1035,00035,Helena Melo Teixeira,Goiânia,GO,00000-000,1980-05-22,Divorciado(a),F,Brasileira,2019-08-26,2023-02-12,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,4250.0
+101,1036,00036,Leonardo Carvalho Vieira,Goiânia,GO,00000-000,1999-12-06,Divorciado(a),M,Brasileira,2016-05-09,2026-03-05,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4060.0
+101,1037,00037,Thiago Gomes Teixeira,Goiânia,GO,00000-000,1973-11-28,Solteiro(a),M,Brasileira,2020-03-09,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,5820.0
+101,1038,00038,Sabrina Cardoso Rocha,Goiânia,GO,00000-000,1968-03-05,Casado(a),F,Brasileira,2016-08-04,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Assistente financeiro,8130.0
+101,1039,00039,Juliana Rocha Santos,Goiânia,GO,00000-000,1968-10-24,Casado(a),F,Brasileira,2019-08-10,2023-06-06,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Assistente financeiro,4340.0
+101,1040,00040,Camila Souza Fernandes,Goiânia,GO,00000-000,1981-11-19,Casado(a),F,Brasileira,2016-12-10,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,6010.0
+101,1041,00041,Bruno Costa Gomes,Goiânia,GO,00000-000,2003-12-27,Casado(a),M,Brasileira,2022-03-09,2025-08-05,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Assistente financeiro,6560.0
+101,1042,00042,Gabriel Souza Ferreira,Goiânia,GO,00000-000,2001-01-25,Divorciado(a),M,Brasileira,2013-04-22,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Coordenador financeiro,7830.0
+101,1043,00043,Felipe Lima Moreira,Goiânia,GO,00000-000,1996-05-22,Solteiro(a),M,Brasileira,2019-06-14,2026-04-07,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,3580.0
+101,1044,00044,Patrícia Barbosa Dias,Goiânia,GO,00000-000,1998-06-20,Divorciado(a),F,Brasileira,2020-01-22,2024-09-21,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Assistente financeiro,7030.0
+101,1045,00045,Thiago Moreira Cardoso,Goiânia,GO,00000-000,1979-02-15,Casado(a),M,Brasileira,2015-12-06,2025-12-22,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,3580.0
+101,1046,00046,João Vieira Gomes,Goiânia,GO,00000-000,2002-10-22,Casado(a),M,Brasileira,2018-06-26,2024-12-09,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Líder de expedição,2770.0
+101,1047,00047,Gabriel Moreira Barbosa,Goiânia,GO,00000-000,1985-12-16,Divorciado(a),M,Brasileira,2015-12-08,2026-09-23,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Conferente,3330.0
+101,1048,00048,Paulo Carvalho Pereira,Goiânia,GO,00000-000,1994-01-24,Casado(a),M,Brasileira,2014-09-19,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Líder de expedição,2760.0
+101,1049,00049,Bruna Teixeira Araújo,Goiânia,GO,00000-000,1996-09-02,Casado(a),F,Brasileira,2017-11-28,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Conferente,3220.0
+101,1050,00050,Paulo Costa Teixeira,Goiânia,GO,00000-000,1984-01-02,Solteiro(a),M,Brasileira,2018-02-25,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,2940.0
+101,1051,00051,Aline Souza Fernandes,Goiânia,GO,00000-000,1996-10-05,Casado(a),F,Brasileira,2022-03-06,2025-12-16,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,4180.0
+101,1052,00052,Paulo Martins Rocha,Goiânia,GO,00000-000,1984-11-14,Divorciado(a),M,Brasileira,2019-05-22,2025-09-28,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Conferente,3140.0
+101,1053,00053,Isabela Almeida Rocha,Goiânia,GO,00000-000,1968-10-24,Casado(a),F,Brasileira,2021-05-23,2024-11-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,4520.0
+101,1054,00054,Alex Carvalho Silva,Goiânia,GO,00000-000,1967-05-26,Casado(a),M,Brasileira,2022-04-20,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,4900.0
+101,1055,00055,Fernanda Ferreira Oliveira,Goiânia,GO,00000-000,1983-12-28,Solteiro(a),F,Brasileira,2020-06-17,2023-11-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,2510.0
+101,1056,00056,Camila Melo Almeida,Goiânia,GO,00000-000,1981-09-04,Casado(a),F,Brasileira,2022-12-22,2025-06-23,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,6,TI,2,Analista de sistemas,7450.0
+101,1057,00057,Daniela Carvalho Fernandes,Goiânia,GO,00000-000,1999-03-13,Divorciado(a),F,Brasileira,2014-01-02,2023-08-12,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2610.0
+101,1058,00058,Beatriz Teixeira Martins,Goiânia,GO,00000-000,1978-08-15,Casado(a),F,Brasileira,2019-10-14,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,1,Analista de sistemas,10860.0
+101,1059,00059,Vinícius Dias Fernandes,Goiânia,GO,00000-000,1986-03-26,Solteiro(a),M,Brasileira,2014-10-07,2025-06-16,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor interno,6160.0
+101,1060,00060,Beatriz Castro Vieira,Goiânia,GO,00000-000,1991-09-04,Divorciado(a),F,Brasileira,2015-10-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,5800.0
+101,1061,00061,Rafael Teixeira Nunes,Goiânia,GO,00000-000,1969-02-11,Solteiro(a),M,Brasileira,2012-08-28,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Motorista,3210.0
+101,1062,00062,Helena Moreira Lima,Goiânia,GO,00000-000,1994-07-14,Casado(a),F,Brasileira,2020-12-28,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,5730.0
+101,1063,00063,Eduarda Ribeiro Barbosa,Goiânia,GO,00000-000,2002-09-18,Solteiro(a),F,Brasileira,2013-02-03,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,2950.0
+101,1064,00064,Caio Oliveira Fernandes,Goiânia,GO,00000-000,1971-06-28,Solteiro(a),M,Brasileira,2017-02-19,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Conferente,3160.0
+101,1065,00065,Vinícius Souza Melo,Goiânia,GO,00000-000,1969-03-24,Solteiro(a),M,Brasileira,2016-06-12,2024-09-16,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,4870.0
+101,1066,00066,Juliana Vieira Lima,Goiânia,GO,00000-000,2001-10-03,Casado(a),F,Brasileira,2018-07-15,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Auxiliar de logística,3610.0
+101,1067,00067,Patrícia Ferreira Dias,Goiânia,GO,00000-000,1997-02-12,Casado(a),F,Brasileira,2016-08-22,2024-01-09,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,2580.0
+101,1068,00068,Gabriela Araújo Castro,Goiânia,GO,00000-000,1981-05-11,Divorciado(a),F,Brasileira,2018-10-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,4060.0
+101,1069,00069,Camila Melo Vieira,Goiânia,GO,00000-000,1967-07-01,Solteiro(a),F,Brasileira,2018-09-23,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4940.0
+101,1070,00070,Otávio Rocha Melo,Goiânia,GO,00000-000,1998-02-13,Casado(a),M,Brasileira,2017-02-14,2024-11-21,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Analista financeiro,7680.0
+101,1071,00071,Bruno Lima Gomes,Goiânia,GO,00000-000,1997-07-27,Casado(a),M,Brasileira,2023-02-07,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,5150.0
+101,1072,00072,Gabriel Martins Pereira,Goiânia,GO,00000-000,2000-02-11,Solteiro(a),M,Brasileira,2023-03-12,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,2,Analista de sistemas,7070.0
+101,1073,00073,Helena Vieira Rocha,Goiânia,GO,00000-000,1985-10-20,Casado(a),F,Brasileira,2023-05-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Motorista,3420.0
+101,1074,00074,Beatriz Carvalho Moreira,Goiânia,GO,00000-000,1979-02-11,Divorciado(a),F,Brasileira,2023-06-03,2024-03-03,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Auxiliar de logística,2590.0
+101,1075,00075,Camila Araújo Santos,Goiânia,GO,00000-000,1983-04-23,Casado(a),F,Brasileira,2023-06-13,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2520.0
+101,1076,00076,Daniela Almeida Cardoso,Goiânia,GO,00000-000,1987-09-03,Casado(a),F,Brasileira,2023-06-06,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,3030.0
+101,1077,00077,Sabrina Costa Cardoso,Goiânia,GO,00000-000,2001-01-26,Casado(a),F,Brasileira,2023-07-16,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Motorista,3230.0
+101,1078,00078,Vanessa Araújo Barbosa,Goiânia,GO,00000-000,1993-09-07,Solteiro(a),F,Brasileira,2023-07-19,2026-07-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,6920.0
+101,1079,00079,João Cardoso Pereira,Goiânia,GO,00000-000,1978-03-18,Solteiro(a),M,Brasileira,2023-08-20,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4390.0
+101,1080,00080,Gabriela Carvalho Almeida,Goiânia,GO,00000-000,1978-03-21,Solteiro(a),F,Brasileira,2023-10-10,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Assistente financeiro,5600.0
+101,1081,00081,Marcelo Melo Martins,Goiânia,GO,00000-000,1976-08-02,Divorciado(a),M,Brasileira,2023-10-21,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Conferente,2740.0
+101,1082,00082,Vinícius Teixeira Rocha,Goiânia,GO,00000-000,1977-06-24,Divorciado(a),M,Brasileira,2023-11-13,2025-10-28,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,3010.0
+101,1083,00083,Caio Lima Pereira,Goiânia,GO,00000-000,1998-12-23,Divorciado(a),M,Brasileira,2023-12-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,5100.0
+101,1084,00084,Nicolas Barbosa Moreira,Goiânia,GO,00000-000,1982-09-09,Casado(a),M,Brasileira,2024-01-06,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,4220.0
+101,1085,00085,Eduarda Nunes Pereira,Goiânia,GO,00000-000,1997-02-13,Solteiro(a),F,Brasileira,2024-02-19,2025-06-15,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,4600.0
+101,1086,00086,Alex Oliveira Nunes,Goiânia,GO,00000-000,1965-04-28,Casado(a),M,Brasileira,2024-03-20,2026-07-02,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor interno,5210.0
+101,1087,00087,Flávia Melo Martins,Goiânia,GO,00000-000,1990-07-19,Solteiro(a),F,Brasileira,2024-03-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,4080.0
+101,1088,00088,Mariana Ferreira Fernandes,Goiânia,GO,00000-000,2003-04-15,Solteiro(a),F,Brasileira,2024-03-18,2026-03-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor interno,6010.0
+101,1089,00089,Gabriela Pereira Souza,Goiânia,GO,00000-000,1996-09-05,Casado(a),F,Brasileira,2024-05-03,2026-01-05,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista administrativo,5250.0
+101,1090,00090,Henrique Santos Castro,Goiânia,GO,00000-000,1983-01-11,Solteiro(a),M,Brasileira,2024-06-03,2026-11-07,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,5040.0
+101,1091,00091,Gustavo Ribeiro Pereira,Goiânia,GO,00000-000,1981-09-16,Casado(a),M,Brasileira,2024-06-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,4840.0
+101,1092,00092,Carlos Carvalho Teixeira,Goiânia,GO,00000-000,1993-11-12,Divorciado(a),M,Brasileira,2024-07-06,2024-08-02,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,3440.0
+101,1093,00093,Renata Barbosa Carvalho,Goiânia,GO,00000-000,1998-11-24,Casado(a),F,Brasileira,2024-08-20,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Assistente financeiro,5370.0
+101,1094,00094,Flávia Nunes Souza,Goiânia,GO,00000-000,1972-05-05,Solteiro(a),F,Brasileira,2024-08-07,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,3770.0
+101,1095,00095,Vanessa Araújo Almeida,Goiânia,GO,00000-000,1995-08-17,Casado(a),F,Brasileira,2024-09-10,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,3280.0
+101,1096,00096,Beatriz Silva Oliveira,Goiânia,GO,00000-000,2002-03-19,Casado(a),F,Brasileira,2024-09-10,2025-03-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,3300.0
+101,1097,00097,Isabela Castro Santos,Goiânia,GO,00000-000,1982-05-28,Solteiro(a),F,Brasileira,2024-09-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Conferente,2580.0
+101,1098,00098,Leonardo Cardoso Castro,Goiânia,GO,00000-000,2003-03-27,Divorciado(a),M,Brasileira,2024-09-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor interno,4520.0
+101,1099,00099,Flávia Carvalho Barbosa,Goiânia,GO,00000-000,1975-08-13,Divorciado(a),F,Brasileira,2024-09-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,4470.0
+101,1100,00100,Elaine Araújo Rocha,Goiânia,GO,00000-000,1978-12-25,Casado(a),F,Brasileira,2024-11-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,3940.0
+101,1101,00101,Rafael Teixeira Ribeiro,Goiânia,GO,00000-000,1999-05-15,Solteiro(a),M,Brasileira,2024-11-15,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2890.0
+101,1102,00102,Camila Carvalho Costa,Goiânia,GO,00000-000,1982-02-23,Casado(a),F,Brasileira,2024-11-13,,,000.000.000-00,Empregado,Admissão,CLT,5,RH,1,Analista de RH,4170.0
+101,1103,00103,Eduarda Almeida Castro,Goiânia,GO,00000-000,1998-05-12,Divorciado(a),F,Brasileira,2024-12-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor interno,5320.0
+101,1104,00104,Thiago Santos Teixeira,Goiânia,GO,00000-000,1998-09-23,Solteiro(a),M,Brasileira,2024-12-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Líder de expedição,2830.0
+101,1105,00105,Gabriel Silva Lima,Goiânia,GO,00000-000,1989-02-14,Casado(a),M,Brasileira,2025-01-12,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,2660.0
+101,1106,00106,Leonardo Castro Almeida,Goiânia,GO,00000-000,1970-08-27,Divorciado(a),M,Brasileira,2025-03-12,2026-02-28,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,2840.0
+101,1107,00107,Fábio Cardoso Ribeiro,Goiânia,GO,00000-000,2003-07-03,Casado(a),M,Brasileira,2025-03-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor externo,4290.0
+101,1108,00108,Diego Ribeiro Fernandes,Goiânia,GO,00000-000,1996-05-11,Solteiro(a),M,Brasileira,2025-04-11,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Conferente,3090.0
+101,1109,00109,Fernanda Ribeiro Dias,Goiânia,GO,00000-000,2001-11-22,Casado(a),F,Brasileira,2025-06-09,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Conferente,2730.0
+101,1110,00110,Samuel Vieira Ferreira,Goiânia,GO,00000-000,1977-11-01,Casado(a),M,Brasileira,2025-06-05,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,6260.0
+101,1111,00111,Leonardo Moreira Moreira,Goiânia,GO,00000-000,1982-02-22,Divorciado(a),M,Brasileira,2025-06-14,2025-08-04,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,4480.0
+101,1112,00112,Bruna Rocha Silva,Goiânia,GO,00000-000,1967-04-08,Divorciado(a),F,Brasileira,2025-07-16,2025-12-22,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2930.0
+101,1113,00113,Sabrina Nunes Cardoso,Goiânia,GO,00000-000,1970-09-22,Divorciado(a),F,Brasileira,2025-08-11,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,4090.0
+101,1114,00114,Felipe Gomes Carvalho,Goiânia,GO,00000-000,1999-12-13,Solteiro(a),M,Brasileira,2025-08-06,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Analista financeiro,4630.0
+101,1115,00115,Alex Pereira Silva,Goiânia,GO,00000-000,1971-07-23,Solteiro(a),M,Brasileira,2025-08-18,2026-10-14,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,3900.0
+101,1116,00116,Débora Gomes Pereira,Goiânia,GO,00000-000,1999-11-13,Divorciado(a),F,Brasileira,2025-09-06,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Assistente financeiro,5960.0
+101,1117,00117,Juliana Souza Costa,Goiânia,GO,00000-000,1966-09-13,Divorciado(a),F,Brasileira,2025-10-06,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Analista financeiro,5160.0
+101,1118,00118,Caio Pereira Teixeira,Goiânia,GO,00000-000,1974-11-05,Casado(a),M,Brasileira,2025-11-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,3520.0
+101,1119,00119,Daniela Carvalho Souza,Goiânia,GO,00000-000,1965-11-18,Casado(a),F,Brasileira,2025-12-16,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,2910.0
+101,1120,00120,Diego Castro Silva,Goiânia,GO,00000-000,2003-02-02,Casado(a),M,Brasileira,2025-12-07,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2710.0
+101,1121,00121,Elaine Oliveira Araújo,Goiânia,GO,00000-000,1977-09-24,Casado(a),F,Brasileira,2025-12-18,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2360.0
+101,1122,00122,Tatiane Rocha Araújo,Goiânia,GO,00000-000,1979-12-03,Solteiro(a),F,Brasileira,2026-01-03,2026-09-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Auxiliar de logística,2440.0
+101,1123,00123,Nicolas Lima Cardoso,Goiânia,GO,00000-000,1985-06-20,Divorciado(a),M,Brasileira,2026-02-13,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,4640.0
+101,1124,00124,Carlos Oliveira Martins,Goiânia,GO,00000-000,1978-07-04,Solteiro(a),M,Brasileira,2026-03-09,,,000.000.000-00,Empregado,Admissão,CLT,5,RH,2,Analista de RH,4650.0
+101,1125,00125,Leonardo Martins Oliveira,Goiânia,GO,00000-000,2004-10-18,Casado(a),M,Brasileira,2026-03-20,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Assistente financeiro,3600.0
+101,1126,00126,Gustavo Martins Carvalho,Goiânia,GO,00000-000,1978-01-11,Solteiro(a),M,Brasileira,2026-03-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,3510.0
+101,1127,00127,Elaine Oliveira Moreira,Goiânia,GO,00000-000,1997-07-07,Casado(a),F,Brasileira,2026-03-18,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista administrativo,4110.0
+101,1128,00128,Natália Melo Carvalho,Goiânia,GO,00000-000,1979-12-27,Casado(a),F,Brasileira,2026-04-04,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor interno,5430.0
+101,1129,00129,Samuel Cardoso Fernandes,Goiânia,GO,00000-000,1978-06-19,Divorciado(a),M,Brasileira,2026-07-03,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Líder de expedição,2400.0
+101,1130,00130,Larissa Moreira Silva,Goiânia,GO,00000-000,1988-08-10,Casado(a),F,Brasileira,2026-07-01,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Auxiliar de logística,2610.0
+101,1131,00131,Leonardo Pereira Teixeira,Goiânia,GO,00000-000,1997-10-23,Casado(a),M,Brasileira,2026-07-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,3760.0
+101,1132,00132,Vanessa Oliveira Gomes,Goiânia,GO,00000-000,1971-04-04,Casado(a),F,Brasileira,2026-08-21,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Líder de expedição,3080.0
+101,1133,00133,Marcelo Silva Almeida,Goiânia,GO,00000-000,1977-05-10,Divorciado(a),M,Brasileira,2026-09-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,4920.0
+101,1134,00134,Vinícius Castro Carvalho,Goiânia,GO,00000-000,1978-05-06,Solteiro(a),M,Brasileira,2026-09-21,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,3920.0
+101,1135,00135,Gabriel Pereira Carvalho,Goiânia,GO,00000-000,1991-07-25,Divorciado(a),M,Brasileira,2026-10-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,3620.0
+101,1136,00136,Flávia Castro Martins,Goiânia,GO,00000-000,1994-07-06,Casado(a),F,Brasileira,2026-10-02,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,1,Analista de suporte,6360.0
+101,1137,00137,Eduardo Santos Rocha,Goiânia,GO,00000-000,1975-10-12,Divorciado(a),M,Brasileira,2026-11-15,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,4590.0
+102,1138,00138,Renata Teixeira Ferreira,Anápolis,GO,00000-000,2001-05-20,Casado(a),F,Brasileira,2016-06-10,2025-01-01,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,3580.0
+102,1139,00139,Débora Costa Rocha,Anápolis,GO,00000-000,1984-08-23,Casado(a),F,Brasileira,2017-10-12,2024-08-16,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,4790.0
+102,1140,00140,Sabrina Santos Costa,Anápolis,GO,00000-000,1987-11-05,Casado(a),F,Brasileira,2021-01-09,2023-09-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Líder de expedição,2710.0
+102,1141,00141,Yasmin Silva Almeida,Anápolis,GO,00000-000,1998-04-24,Solteiro(a),F,Brasileira,2013-11-07,2023-05-27,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,2280.0
+102,1142,00142,Daniel Silva Fernandes,Anápolis,GO,00000-000,1979-12-23,Solteiro(a),M,Brasileira,2020-04-08,2026-11-27,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,4930.0
+102,1143,00143,Vinícius Araújo Rocha,Anápolis,GO,00000-000,1995-08-04,Solteiro(a),M,Brasileira,2020-05-02,2025-08-11,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4870.0
+102,1144,00144,Diego Ribeiro Rocha,Anápolis,GO,00000-000,1978-10-16,Solteiro(a),M,Brasileira,2019-02-15,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,4550.0
+102,1145,00145,Isabela Ribeiro Fernandes,Anápolis,GO,00000-000,1986-05-22,Casado(a),F,Brasileira,2017-09-16,2023-02-07,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,2550.0
+102,1146,00146,Daniela Nunes Lima,Anápolis,GO,00000-000,1999-03-07,Casado(a),F,Brasileira,2014-03-03,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,6480.0
+102,1147,00147,Fernanda Dias Araújo,Anápolis,GO,00000-000,1990-03-28,Casado(a),F,Brasileira,2021-04-19,2026-03-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista administrativo,4300.0
+102,1148,00148,Yasmin Melo Araújo,Anápolis,GO,00000-000,1991-01-25,Solteiro(a),F,Brasileira,2017-12-11,2023-05-23,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,3020.0
+102,1149,00149,Gustavo Souza Teixeira,Anápolis,GO,00000-000,1981-05-27,Casado(a),M,Brasileira,2019-05-01,2025-05-22,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Analista financeiro,5550.0
+102,1150,00150,Beatriz Araújo Souza,Anápolis,GO,00000-000,1989-12-23,Casado(a),F,Brasileira,2014-06-24,2023-03-20,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,2490.0
+102,1151,00151,Juliana Carvalho Oliveira,Anápolis,GO,00000-000,1973-12-03,Divorciado(a),F,Brasileira,2022-06-09,2025-08-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Conferente,2790.0
+102,1152,00152,Vanessa Pereira Gomes,Anápolis,GO,00000-000,1966-03-25,Casado(a),F,Brasileira,2015-06-19,2024-07-07,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Líder de expedição,3070.0
+102,1153,00153,Larissa Dias Souza,Anápolis,GO,00000-000,1981-05-20,Solteiro(a),F,Brasileira,2014-06-15,2024-11-01,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor interno,5220.0
+102,1154,00154,Beatriz Pereira Lima,Anápolis,GO,00000-000,1999-08-10,Solteiro(a),F,Brasileira,2020-01-17,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Auxiliar de logística,3180.0
+102,1155,00155,Vinícius Nunes Santos,Anápolis,GO,00000-000,1977-02-25,Casado(a),M,Brasileira,2020-03-26,2024-01-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Líder de expedição,2820.0
+102,1156,00156,Renata Pereira Araújo,Anápolis,GO,00000-000,1992-01-13,Solteiro(a),F,Brasileira,2022-06-03,2025-04-15,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,4720.0
+102,1157,00157,Vinícius Souza Araújo,Anápolis,GO,00000-000,1985-09-15,Casado(a),M,Brasileira,2015-06-14,2026-06-28,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,5490.0
+102,1158,00158,Camila Lima Lima,Anápolis,GO,00000-000,1979-11-07,Casado(a),F,Brasileira,2021-01-25,2024-05-15,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,3680.0
+102,1159,00159,Daniela Melo Almeida,Anápolis,GO,00000-000,1993-12-28,Divorciado(a),F,Brasileira,2017-01-05,2025-03-20,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Analista financeiro,6940.0
+102,1160,00160,Felipe Araújo Dias,Anápolis,GO,00000-000,1972-08-24,Casado(a),M,Brasileira,2013-02-06,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Conferente,3210.0
+102,1161,00161,Paulo Almeida Almeida,Anápolis,GO,00000-000,1989-07-13,Solteiro(a),M,Brasileira,2020-06-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,6950.0
+102,1162,00162,Alex Silva Melo,Anápolis,GO,00000-000,1995-01-09,Casado(a),M,Brasileira,2018-11-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor interno,5730.0
+102,1163,00163,Daniel Oliveira Araújo,Anápolis,GO,00000-000,1967-01-20,Casado(a),M,Brasileira,2021-01-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Líder de expedição,3460.0
+102,1164,00164,Felipe Almeida Oliveira,Anápolis,GO,00000-000,1978-05-13,Casado(a),M,Brasileira,2022-03-12,2024-06-05,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Analista financeiro,6450.0
+102,1165,00165,Otávio Barbosa Ribeiro,Anápolis,GO,00000-000,1989-10-24,Casado(a),M,Brasileira,2017-01-16,2024-10-17,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor interno,4590.0
+102,1166,00166,Renata Moreira Ribeiro,Anápolis,GO,00000-000,1993-03-28,Solteiro(a),F,Brasileira,2013-07-03,2026-07-21,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,5330.0
+102,1167,00167,Elaine Rocha Dias,Anápolis,GO,00000-000,1973-04-17,Casado(a),F,Brasileira,2021-11-23,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,4090.0
+102,1168,00168,Flávia Castro Lima,Anápolis,GO,00000-000,1992-06-22,Solteiro(a),F,Brasileira,2022-10-17,2023-01-23,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,2230.0
+102,1169,00169,Felipe Melo Lima,Anápolis,GO,00000-000,1965-10-16,Casado(a),M,Brasileira,2012-03-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,5000.0
+102,1170,00170,Larissa Costa Ferreira,Anápolis,GO,00000-000,1986-08-25,Solteiro(a),F,Brasileira,2020-08-04,2025-06-06,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista administrativo,5340.0
+102,1171,00171,Eduarda Martins Gomes,Anápolis,GO,00000-000,1993-07-18,Solteiro(a),F,Brasileira,2015-08-27,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,7220.0
+102,1172,00172,Thiago Martins Ribeiro,Anápolis,GO,00000-000,1979-12-17,Casado(a),M,Brasileira,2020-10-25,2023-12-26,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,3600.0
+102,1173,00173,Ana Cardoso Ferreira,Anápolis,GO,00000-000,2000-11-10,Solteiro(a),F,Brasileira,2019-08-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor externo,4330.0
+102,1174,00174,Nicolas Costa Silva,Anápolis,GO,00000-000,1991-07-19,Casado(a),M,Brasileira,2019-03-25,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,1,Analista de suporte,6880.0
+102,1175,00175,Gustavo Nunes Castro,Anápolis,GO,00000-000,1982-06-01,Casado(a),M,Brasileira,2018-02-24,2023-07-19,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,5040.0
+102,1176,00176,Aline Pereira Souza,Anápolis,GO,00000-000,1989-01-20,Solteiro(a),F,Brasileira,2023-01-18,2023-11-01,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Auxiliar de logística,2310.0
+102,1177,00177,Henrique Fernandes Nunes,Anápolis,GO,00000-000,1978-03-01,Solteiro(a),M,Brasileira,2023-02-01,2023-08-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Líder de expedição,2480.0
+102,1178,00178,Isabela Oliveira Cardoso,Anápolis,GO,00000-000,1976-05-13,Casado(a),F,Brasileira,2023-03-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,4300.0
+102,1179,00179,Bruno Melo Costa,Anápolis,GO,00000-000,1970-12-26,Divorciado(a),M,Brasileira,2023-05-16,2023-11-09,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,3280.0
+102,1180,00180,Fernanda Martins Nunes,Anápolis,GO,00000-000,1977-11-02,Casado(a),F,Brasileira,2023-05-11,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Coordenador financeiro,6250.0
+102,1181,00181,Carla Vieira Nunes,Anápolis,GO,00000-000,1966-08-03,Casado(a),F,Brasileira,2023-05-06,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Conferente,3530.0
+102,1182,00182,Bruno Silva Fernandes,Anápolis,GO,00000-000,1984-05-15,Casado(a),M,Brasileira,2023-07-01,2026-08-03,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Motorista,3800.0
+102,1183,00183,Camila Souza Araújo,Anápolis,GO,00000-000,1993-01-24,Casado(a),F,Brasileira,2023-08-02,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Auxiliar de logística,3120.0
+102,1184,00184,Tatiane Carvalho Melo,Anápolis,GO,00000-000,1974-10-11,Divorciado(a),F,Brasileira,2023-09-16,,,000.000.000-00,Empregado,Admissão,CLT,5,RH,2,Assistente de departamento pessoal,4180.0
+102,1185,00185,Elaine Martins Cardoso,Anápolis,GO,00000-000,1982-07-21,Solteiro(a),F,Brasileira,2023-11-07,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,3670.0
+102,1186,00186,Fernanda Almeida Carvalho,Anápolis,GO,00000-000,1970-12-08,Casado(a),F,Brasileira,2023-11-01,,,000.000.000-00,Empregado,Admissão,CLT,5,RH,2,Analista de RH,5100.0
+102,1187,00187,Renata Moreira Costa,Anápolis,GO,00000-000,1965-10-02,Casado(a),F,Brasileira,2023-11-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,5200.0
+102,1188,00188,Gustavo Costa Araújo,Anápolis,GO,00000-000,1969-02-09,Solteiro(a),M,Brasileira,2023-12-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,4660.0
+102,1189,00189,Carlos Cardoso Ferreira,Anápolis,GO,00000-000,1987-08-13,Casado(a),M,Brasileira,2024-01-18,2026-10-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,5220.0
+102,1190,00190,Gabriela Araújo Almeida,Anápolis,GO,00000-000,1978-07-25,Casado(a),F,Brasileira,2024-05-12,2026-08-06,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,5150.0
+102,1191,00191,Sabrina Ferreira Rocha,Anápolis,GO,00000-000,2000-09-27,Casado(a),F,Brasileira,2024-06-11,2026-07-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Motorista,3040.0
+102,1192,00192,Sabrina Ferreira Lima,Anápolis,GO,00000-000,1997-05-16,Divorciado(a),F,Brasileira,2024-06-08,2024-10-04,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Coordenador financeiro,7770.0
+102,1193,00193,Daniel Castro Barbosa,Anápolis,GO,00000-000,1970-01-19,Casado(a),M,Brasileira,2024-07-07,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Vendedor externo,5720.0
+102,1194,00194,Henrique Nunes Fernandes,Anápolis,GO,00000-000,1990-01-14,Solteiro(a),M,Brasileira,2024-08-01,2024-09-11,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Líder de expedição,2110.0
+102,1195,00195,Wesley Pereira Ribeiro,Anápolis,GO,00000-000,1972-10-05,Casado(a),M,Brasileira,2024-09-03,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,4460.0
+102,1196,00196,Caio Fernandes Castro,Anápolis,GO,00000-000,1967-04-08,Solteiro(a),M,Brasileira,2024-10-05,2025-12-23,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Conferente,2880.0
+102,1197,00197,Otávio Carvalho Lima,Anápolis,GO,00000-000,1978-08-05,Solteiro(a),M,Brasileira,2024-10-04,2026-06-22,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Analista financeiro,4800.0
+102,1198,00198,Vanessa Vieira Cardoso,Anápolis,GO,00000-000,1971-11-18,Casado(a),F,Brasileira,2024-11-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,4400.0
+102,1199,00199,Bruno Santos Barbosa,Anápolis,GO,00000-000,1965-11-09,Divorciado(a),M,Brasileira,2025-01-17,2026-10-04,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,3250.0
+102,1200,00200,Otávio Castro Ferreira,Anápolis,GO,00000-000,1997-04-11,Solteiro(a),M,Brasileira,2025-01-13,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,2670.0
+102,1201,00201,Elaine Barbosa Martins,Anápolis,GO,00000-000,1966-06-08,Divorciado(a),F,Brasileira,2025-03-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,4500.0
+102,1202,00202,Felipe Araújo Fernandes,Anápolis,GO,00000-000,1983-03-25,Divorciado(a),M,Brasileira,2025-04-06,,,000.000.000-00,Empregado,Admissão,CLT,5,RH,1,Assistente de departamento pessoal,6670.0
+102,1203,00203,Natália Costa Barbosa,Anápolis,GO,00000-000,1993-03-24,Divorciado(a),F,Brasileira,2025-05-15,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Conferente,2700.0
+102,1204,00204,Rafael Teixeira Rocha,Anápolis,GO,00000-000,1999-12-21,Solteiro(a),M,Brasileira,2025-06-19,2026-10-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista administrativo,4500.0
+102,1205,00205,Carla Pereira Almeida,Anápolis,GO,00000-000,1990-11-06,Casado(a),F,Brasileira,2025-07-02,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Assistente financeiro,6330.0
+102,1206,00206,Flávia Cardoso Barbosa,Anápolis,GO,00000-000,1987-03-15,Solteiro(a),F,Brasileira,2025-08-21,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Coordenador financeiro,5300.0
+102,1207,00207,Igor Martins Castro,Anápolis,GO,00000-000,1980-09-17,Casado(a),M,Brasileira,2025-08-05,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,4820.0
+102,1208,00208,Renata Rocha Souza,Anápolis,GO,00000-000,1987-06-10,Casado(a),F,Brasileira,2025-12-10,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Motorista,2570.0
+102,1209,00209,Thiago Costa Barbosa,Anápolis,GO,00000-000,1966-05-18,Divorciado(a),M,Brasileira,2026-02-17,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Líder de expedição,2230.0
+102,1210,00210,Rafael Vieira Moreira,Anápolis,GO,00000-000,1965-06-06,Solteiro(a),M,Brasileira,2026-03-14,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,6100.0
+102,1211,00211,Gabriel Teixeira Santos,Anápolis,GO,00000-000,1968-05-11,Casado(a),M,Brasileira,2026-06-14,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,2,Analista de suporte,6430.0
+102,1212,00212,Débora Ferreira Costa,Anápolis,GO,00000-000,1982-03-07,Casado(a),F,Brasileira,2026-06-02,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Analista financeiro,6680.0
+102,1213,00213,Aline Cardoso Martins,Anápolis,GO,00000-000,1966-06-26,Casado(a),F,Brasileira,2026-07-17,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,2,Analista de sistemas,6800.0
+102,1214,00214,Renata Silva Pereira,Anápolis,GO,00000-000,2001-09-27,Divorciado(a),F,Brasileira,2026-07-14,2026-08-16,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,5,RH,1,Assistente de departamento pessoal,5460.0
+102,1215,00215,Vanessa Teixeira Lima,Anápolis,GO,00000-000,1983-04-26,Divorciado(a),F,Brasileira,2026-08-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4410.0
+102,1216,00216,Rafael Dias Gomes,Anápolis,GO,00000-000,1999-02-07,Solteiro(a),M,Brasileira,2026-08-03,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,1,Analista de sistemas,8330.0
+102,1217,00217,Helena Souza Costa,Anápolis,GO,00000-000,1969-08-10,Casado(a),F,Brasileira,2026-08-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,2290.0
+102,1218,00218,Otávio Pereira Barbosa,Anápolis,GO,00000-000,1990-05-18,Divorciado(a),M,Brasileira,2026-08-11,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Assistente financeiro,5170.0
+102,1219,00219,Beatriz Fernandes Fernandes,Anápolis,GO,00000-000,1991-11-26,Solteiro(a),F,Brasileira,2026-10-14,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,2910.0
+102,1220,00220,André Nunes Carvalho,Anápolis,GO,00000-000,1970-06-27,Solteiro(a),M,Brasileira,2026-10-15,,,000.000.000-00,Empregado,Admissão,CLT,5,RH,1,Analista de RH,3770.0
+102,1221,00221,Daniela Araújo Carvalho,Anápolis,GO,00000-000,1997-07-07,Casado(a),F,Brasileira,2026-10-12,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Motorista,2530.0
+102,1222,00222,Nicolas Fernandes Teixeira,Anápolis,GO,00000-000,1990-03-03,Divorciado(a),M,Brasileira,2026-11-13,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,2560.0
+103,1223,00223,Marcelo Vieira Ferreira,Brasília,DF,00000-000,1988-08-25,Casado(a),M,Brasileira,2017-11-17,2026-03-11,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Motorista,3190.0
+103,1224,00224,Isabela Melo Melo,Brasília,DF,00000-000,2003-09-13,Solteiro(a),F,Brasileira,2015-06-08,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Conferente,3820.0
+103,1225,00225,Thiago Teixeira Almeida,Brasília,DF,00000-000,2001-06-27,Casado(a),M,Brasileira,2013-03-11,2026-07-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,6740.0
+103,1226,00226,Yasmin Melo Melo,Brasília,DF,00000-000,1984-08-06,Casado(a),F,Brasileira,2018-10-05,2023-11-26,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Líder de expedição,2320.0
+103,1227,00227,Igor Costa Melo,Brasília,DF,00000-000,1972-05-02,Casado(a),M,Brasileira,2015-06-25,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,8240.0
+103,1228,00228,Helena Souza Araújo,Brasília,DF,00000-000,1994-04-04,Solteiro(a),F,Brasileira,2015-12-26,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,6950.0
+103,1229,00229,Elaine Costa Moreira,Brasília,DF,00000-000,1997-08-09,Divorciado(a),F,Brasileira,2017-03-07,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Auxiliar de logística,2890.0
+103,1230,00230,Daniel Pereira Moreira,Brasília,DF,00000-000,1986-12-27,Divorciado(a),M,Brasileira,2022-03-28,2025-09-08,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista administrativo,4270.0
+103,1231,00231,Eduarda Nunes Ribeiro,Brasília,DF,00000-000,1969-01-12,Solteiro(a),F,Brasileira,2016-01-21,2023-03-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Assistente financeiro,4860.0
+103,1232,00232,Diego Moreira Almeida,Brasília,DF,00000-000,2003-05-08,Solteiro(a),M,Brasileira,2016-03-11,2024-01-27,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Líder de expedição,3270.0
+103,1233,00233,Vinícius Vieira Silva,Brasília,DF,00000-000,1996-04-12,Casado(a),M,Brasileira,2018-03-24,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,4080.0
+103,1234,00234,Marcelo Fernandes Castro,Brasília,DF,00000-000,1979-07-14,Casado(a),M,Brasileira,2019-12-23,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Analista financeiro,5030.0
+103,1235,00235,Nicolas Santos Oliveira,Brasília,DF,00000-000,1972-09-26,Casado(a),M,Brasileira,2012-09-15,2023-08-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor interno,3570.0
+103,1236,00236,Bruna Ribeiro Fernandes,Brasília,DF,00000-000,2000-11-18,Casado(a),F,Brasileira,2019-02-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Líder de expedição,3230.0
+103,1237,00237,Daniel Pereira Almeida,Brasília,DF,00000-000,1971-10-10,Casado(a),M,Brasileira,2015-12-05,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Supervisor de vendas,4450.0
+103,1238,00238,Nicolas Fernandes Silva,Brasília,DF,00000-000,1995-04-03,Solteiro(a),M,Brasileira,2021-06-07,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Motorista,3570.0
+103,1239,00239,Fernanda Melo Souza,Brasília,DF,00000-000,1968-09-26,Divorciado(a),F,Brasileira,2014-01-22,2026-05-14,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,1,Supervisor de vendas,4290.0
+103,1240,00240,Yasmin Cardoso Costa,Brasília,DF,00000-000,1969-06-03,Casado(a),F,Brasileira,2016-08-02,2025-05-01,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,1,Auxiliar de logística,2720.0
+103,1241,00241,Rafael Almeida Castro,Brasília,DF,00000-000,1966-05-06,Casado(a),M,Brasileira,2020-08-12,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Assistente financeiro,6400.0
+103,1242,00242,Aline Melo Nunes,Brasília,DF,00000-000,1999-10-21,Solteiro(a),F,Brasileira,2015-10-08,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,5370.0
+103,1243,00243,Eduardo Nunes Silva,Brasília,DF,00000-000,1989-11-25,Casado(a),M,Brasileira,2018-08-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Supervisor de vendas,3630.0
+103,1244,00244,Diego Santos Cardoso,Brasília,DF,00000-000,1989-06-10,Casado(a),M,Brasileira,2022-10-23,2023-08-26,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,3960.0
+103,1245,00245,Ana Araújo Martins,Brasília,DF,00000-000,1996-07-09,Divorciado(a),F,Brasileira,2012-03-04,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Líder de expedição,3990.0
+103,1246,00246,Camila Moreira Dias,Brasília,DF,00000-000,1989-06-14,Solteiro(a),F,Brasileira,2021-08-19,2026-07-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Motorista,3310.0
+103,1247,00247,Fernanda Souza Vieira,Brasília,DF,00000-000,1973-01-28,Casado(a),F,Brasileira,2023-03-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,4440.0
+103,1248,00248,Mariana Ribeiro Cardoso,Brasília,DF,00000-000,1974-10-05,Casado(a),F,Brasileira,2023-07-01,2024-08-15,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Conferente,2180.0
+103,1249,00249,Leonardo Pereira Lima,Brasília,DF,00000-000,1989-11-13,Divorciado(a),M,Brasileira,2023-08-21,2024-06-16,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Auxiliar de logística,2470.0
+103,1250,00250,Daniel Moreira Castro,Brasília,DF,00000-000,1976-02-07,Casado(a),M,Brasileira,2023-08-06,2024-06-05,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,3630.0
+103,1251,00251,Juliana Araújo Rocha,Brasília,DF,00000-000,1999-01-09,Solteiro(a),F,Brasileira,2023-11-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,4290.0
+103,1252,00252,Sabrina Costa Moreira,Brasília,DF,00000-000,1982-09-21,Casado(a),F,Brasileira,2024-01-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor externo,4900.0
+103,1253,00253,Tatiane Vieira Santos,Brasília,DF,00000-000,1990-10-08,Casado(a),F,Brasileira,2024-05-15,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,4100.0
+103,1254,00254,Bruna Ferreira Souza,Brasília,DF,00000-000,1982-08-04,Casado(a),F,Brasileira,2024-06-17,2026-10-12,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,3,Analista financeiro,6080.0
+103,1255,00255,Otávio Oliveira Melo,Brasília,DF,00000-000,1981-12-25,Solteiro(a),M,Brasileira,2024-06-19,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Conferente,3210.0
+103,1256,00256,Paulo Dias Santos,Brasília,DF,00000-000,1994-02-07,Solteiro(a),M,Brasileira,2024-08-19,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,2,Analista de suporte,8310.0
+103,1257,00257,Aline Araújo Barbosa,Brasília,DF,00000-000,1979-08-04,Solteiro(a),F,Brasileira,2025-04-01,2026-07-25,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Logística,4,Auxiliar de logística,3390.0
+103,1258,00258,Tatiane Cardoso Fernandes,Brasília,DF,00000-000,1966-01-10,Divorciado(a),F,Brasileira,2025-05-05,2026-09-08,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,3,Vendedor interno,5910.0
+103,1259,00259,João Araújo Rocha,Brasília,DF,00000-000,1992-01-05,Divorciado(a),M,Brasileira,2025-09-13,,,000.000.000-00,Empregado,Admissão,CLT,1,Comercial,2,Vendedor externo,5230.0
+103,1260,00260,Igor Santos Gomes,Brasília,DF,00000-000,1976-10-02,Divorciado(a),M,Brasileira,2026-02-14,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,1,Analista financeiro,6970.0
+103,1261,00261,Thiago Araújo Nunes,Brasília,DF,00000-000,1987-07-09,Divorciado(a),M,Brasileira,2026-03-13,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Analista administrativo,6030.0
+103,1262,00262,Renata Almeida Melo,Brasília,DF,00000-000,2003-03-03,Divorciado(a),F,Brasileira,2026-05-12,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,4990.0
+103,1263,00263,Isabela Pereira Araújo,Brasília,DF,00000-000,1970-12-18,Casado(a),F,Brasileira,2026-07-12,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,3,Auxiliar de logística,2810.0
+103,1264,00264,Sabrina Fernandes Pereira,Brasília,DF,00000-000,1988-05-23,Casado(a),F,Brasileira,2026-07-04,,,000.000.000-00,Empregado,Admissão,CLT,2,Logística,2,Conferente,2430.0
+103,1265,00265,Juliana Rocha Cardoso,Brasília,DF,00000-000,1973-06-19,Divorciado(a),F,Brasileira,2026-07-20,,,000.000.000-00,Empregado,Admissão,CLT,6,TI,1,Analista de suporte,5910.0
+103,1266,00266,André Barbosa Oliveira,Brasília,DF,00000-000,1996-08-07,Solteiro(a),M,Brasileira,2026-09-11,,,000.000.000-00,Empregado,Admissão,CLT,4,Financeiro,2,Analista financeiro,5850.0
+103,1267,00267,Alex Oliveira Oliveira,Brasília,DF,00000-000,1965-01-10,Casado(a),M,Brasileira,2026-10-04,,,000.000.000-00,Empregado,Admissão,CLT,5,RH,1,Assistente de departamento pessoal,3200.0
+201,1268,00268,Fernanda Fernandes Lima,São Paulo,SP,00000-000,2001-07-01,Solteiro(a),F,Brasileira,2019-07-14,2023-01-11,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,5290.0
+201,1269,00269,Helena Moreira Almeida,São Paulo,SP,00000-000,1988-01-05,Solteiro(a),F,Brasileira,2012-07-08,2024-04-02,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,7140.0
+201,1270,00270,André Santos Ferreira,São Paulo,SP,00000-000,1986-03-23,Divorciado(a),M,Brasileira,2015-11-01,2026-03-12,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Líder técnico,5570.0
+201,1271,00271,Mariana Oliveira Gomes,São Paulo,SP,00000-000,1985-05-26,Casado(a),F,Brasileira,2020-07-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Consultor,6200.0
+201,1272,00272,João Gomes Araújo,São Paulo,SP,00000-000,1986-07-13,Casado(a),M,Brasileira,2018-06-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Desenvolvedor,5670.0
+201,1273,00273,Daniela Moreira Castro,São Paulo,SP,00000-000,1984-09-14,Solteiro(a),F,Brasileira,2018-07-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Líder técnico,4710.0
+201,1274,00274,Camila Martins Pereira,São Paulo,SP,00000-000,1988-01-03,Casado(a),F,Brasileira,2018-07-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Analista de dados,6600.0
+201,1275,00275,Sabrina Carvalho Lima,São Paulo,SP,00000-000,1992-01-12,Solteiro(a),F,Brasileira,2022-12-21,,,000.000.000-00,Empregado,Admissão,CLT,5,TI,2,Analista de infraestrutura,8740.0
+201,1276,00276,Daniel Melo Ferreira,São Paulo,SP,00000-000,1988-04-04,Casado(a),M,Brasileira,2017-05-15,2023-09-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Analista de dados,6880.0
+201,1277,00277,Leonardo Teixeira Santos,São Paulo,SP,00000-000,1996-05-21,Divorciado(a),M,Brasileira,2017-07-04,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Analista de dados,8030.0
+201,1278,00278,Wesley Martins Moreira,São Paulo,SP,00000-000,1996-04-07,Casado(a),M,Brasileira,2022-02-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Desenvolvedor,5820.0
+201,1279,00279,Beatriz Costa Ribeiro,São Paulo,SP,00000-000,1973-06-08,Divorciado(a),F,Brasileira,2015-10-28,2025-05-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Líder técnico,7710.0
+201,1280,00280,Bruno Castro Fernandes,São Paulo,SP,00000-000,1976-01-19,Solteiro(a),M,Brasileira,2015-12-18,2024-06-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,RH,1,Recrutador,4270.0
+201,1281,00281,Gustavo Gomes Oliveira,São Paulo,SP,00000-000,1969-10-19,Solteiro(a),M,Brasileira,2015-03-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,7270.0
+201,1282,00282,Beatriz Nunes Lima,São Paulo,SP,00000-000,1992-10-23,Solteiro(a),F,Brasileira,2017-05-23,2024-10-20,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Desenvolvedor,6910.0
+201,1283,00283,Helena Dias Souza,São Paulo,SP,00000-000,1974-03-25,Casado(a),F,Brasileira,2012-12-27,2024-01-03,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,7290.0
+201,1284,00284,Juliana Vieira Oliveira,São Paulo,SP,00000-000,1966-08-01,Casado(a),F,Brasileira,2020-12-02,,,000.000.000-00,Empregado,Admissão,CLT,5,TI,1,Analista de infraestrutura,7440.0
+201,1285,00285,Eduarda Silva Gomes,São Paulo,SP,00000-000,1970-12-27,Divorciado(a),F,Brasileira,2017-10-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Analista de dados,4790.0
+201,1286,00286,Otávio Nunes Moreira,São Paulo,SP,00000-000,1973-06-19,Divorciado(a),M,Brasileira,2018-08-26,2023-05-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,5660.0
+201,1287,00287,Bruna Melo Ferreira,São Paulo,SP,00000-000,1991-12-03,Divorciado(a),F,Brasileira,2018-04-26,2025-07-19,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Consultor,5910.0
+201,1288,00288,Elaine Rocha Ribeiro,São Paulo,SP,00000-000,1982-10-26,Divorciado(a),F,Brasileira,2021-12-25,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Consultor,5150.0
+201,1289,00289,Eduardo Moreira Araújo,São Paulo,SP,00000-000,1992-05-07,Casado(a),M,Brasileira,2016-10-23,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista financeiro,4360.0
+201,1290,00290,Caio Carvalho Lima,São Paulo,SP,00000-000,2004-05-18,Casado(a),M,Brasileira,2013-03-23,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Analista de dados,10080.0
+201,1291,00291,Elaine Pereira Teixeira,São Paulo,SP,00000-000,1996-02-28,Casado(a),F,Brasileira,2022-03-11,2026-02-07,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Desenvolvedor,6840.0
+201,1292,00292,Daniel Vieira Ferreira,São Paulo,SP,00000-000,2001-11-12,Divorciado(a),M,Brasileira,2012-07-23,2023-03-13,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Líder técnico,5420.0
+201,1293,00293,Vinícius Castro Moreira,São Paulo,SP,00000-000,1970-07-13,Solteiro(a),M,Brasileira,2015-07-26,2023-05-02,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,4460.0
+201,1294,00294,Larissa Lima Araújo,São Paulo,SP,00000-000,1987-08-12,Casado(a),F,Brasileira,2016-06-16,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,2,Pré-vendas,5310.0
+201,1295,00295,Tatiane Castro Gomes,São Paulo,SP,00000-000,1968-06-03,Casado(a),F,Brasileira,2019-06-17,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista financeiro,5120.0
+201,1296,00296,Gabriel Pereira Rocha,São Paulo,SP,00000-000,2004-08-10,Casado(a),M,Brasileira,2014-05-28,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,4260.0
+201,1297,00297,Otávio Dias Barbosa,São Paulo,SP,00000-000,2004-05-26,Casado(a),M,Brasileira,2012-12-03,2024-09-09,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,9090.0
+201,1298,00298,André Santos Araújo,São Paulo,SP,00000-000,1982-12-03,Solteiro(a),M,Brasileira,2012-12-11,2026-06-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,4630.0
+201,1299,00299,Gustavo Martins Melo,São Paulo,SP,00000-000,2004-05-17,Casado(a),M,Brasileira,2016-06-05,2023-11-20,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Líder técnico,3800.0
+201,1300,00300,Bruna Silva Fernandes,São Paulo,SP,00000-000,2001-05-22,Casado(a),F,Brasileira,2016-09-01,2023-04-27,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Desenvolvedor,3670.0
+201,1301,00301,Henrique Cardoso Martins,São Paulo,SP,00000-000,1998-10-25,Casado(a),M,Brasileira,2016-03-21,,,000.000.000-00,Empregado,Admissão,CLT,4,RH,1,Recrutador,4930.0
+201,1302,00302,Renata Martins Santos,São Paulo,SP,00000-000,1988-02-22,Divorciado(a),F,Brasileira,2019-11-15,2023-07-04,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Desenvolvedor,5400.0
+201,1303,00303,Bruna Pereira Melo,São Paulo,SP,00000-000,1997-05-04,Casado(a),F,Brasileira,2020-09-25,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,5540.0
+201,1304,00304,Juliana Pereira Dias,São Paulo,SP,00000-000,1971-08-07,Divorciado(a),F,Brasileira,2021-05-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Desenvolvedor,8180.0
+201,1305,00305,Samuel Araújo Cardoso,São Paulo,SP,00000-000,1994-09-17,Casado(a),M,Brasileira,2022-11-22,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,5610.0
+201,1306,00306,Daniela Nunes Santos,São Paulo,SP,00000-000,1997-10-01,Casado(a),F,Brasileira,2019-12-05,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,10870.0
+201,1307,00307,Camila Silva Nunes,São Paulo,SP,00000-000,1991-08-11,Solteiro(a),F,Brasileira,2016-08-15,2024-06-25,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Pré-vendas,5430.0
+201,1308,00308,Leonardo Oliveira Santos,São Paulo,SP,00000-000,1968-09-19,Divorciado(a),M,Brasileira,2019-09-03,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,6320.0
+201,1309,00309,Gabriela Pereira Almeida,São Paulo,SP,00000-000,1974-01-22,Solteiro(a),F,Brasileira,2020-05-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Desenvolvedor,7060.0
+201,1310,00310,Elaine Cardoso Ribeiro,São Paulo,SP,00000-000,1999-02-05,Divorciado(a),F,Brasileira,2022-10-01,2023-04-21,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,6990.0
+201,1311,00311,Henrique Ferreira Teixeira,São Paulo,SP,00000-000,1997-11-28,Casado(a),M,Brasileira,2014-10-18,2025-04-23,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Analista de dados,6160.0
+201,1312,00312,Fábio Carvalho Araújo,São Paulo,SP,00000-000,1975-11-07,Casado(a),M,Brasileira,2019-01-26,2025-03-28,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Analista de dados,4780.0
+201,1313,00313,Samuel Ferreira Teixeira,São Paulo,SP,00000-000,1982-05-02,Casado(a),M,Brasileira,2013-09-16,2024-04-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,5150.0
+201,1314,00314,Gabriel Castro Fernandes,São Paulo,SP,00000-000,1985-01-07,Divorciado(a),M,Brasileira,2016-08-02,2023-02-09,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Pré-vendas,5090.0
+201,1315,00315,Vanessa Barbosa Castro,São Paulo,SP,00000-000,1979-11-10,Casado(a),F,Brasileira,2022-08-28,2023-12-24,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Líder técnico,7560.0
+201,1316,00316,Elaine Moreira Gomes,São Paulo,SP,00000-000,1966-02-14,Casado(a),F,Brasileira,2016-01-25,2024-09-06,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,5,TI,2,Analista de segurança,6710.0
+201,1317,00317,Wesley Teixeira Souza,São Paulo,SP,00000-000,1974-11-15,Divorciado(a),M,Brasileira,2019-06-15,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,5810.0
+201,1318,00318,Elaine Martins Cardoso,São Paulo,SP,00000-000,2000-06-21,Casado(a),F,Brasileira,2015-04-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Líder técnico,8430.0
+201,1319,00319,Marcelo Vieira Silva,São Paulo,SP,00000-000,2001-06-18,Solteiro(a),M,Brasileira,2019-12-09,2025-02-10,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,5610.0
+201,1320,00320,Alex Gomes Carvalho,São Paulo,SP,00000-000,1979-05-27,Divorciado(a),M,Brasileira,2020-11-04,2025-07-01,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Analista de dados,5880.0
+201,1321,00321,Juliana Souza Silva,São Paulo,SP,00000-000,1980-04-25,Casado(a),F,Brasileira,2021-12-28,2026-05-02,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,9570.0
+201,1322,00322,Diego Ribeiro Dias,São Paulo,SP,00000-000,1991-07-15,Divorciado(a),M,Brasileira,2021-12-21,2025-02-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,2,Pré-vendas,5820.0
+201,1323,00323,Natália Ferreira Cardoso,São Paulo,SP,00000-000,1984-10-02,Casado(a),F,Brasileira,2023-01-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Desenvolvedor,4660.0
+201,1324,00324,Igor Souza Rocha,São Paulo,SP,00000-000,2000-11-21,Divorciado(a),M,Brasileira,2023-02-16,2024-09-28,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Pré-vendas,5550.0
+201,1325,00325,Gabriela Oliveira Souza,São Paulo,SP,00000-000,1991-08-22,Casado(a),F,Brasileira,2023-03-08,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Consultor,8840.0
+201,1326,00326,Vanessa Cardoso Carvalho,São Paulo,SP,00000-000,1990-01-10,Solteiro(a),F,Brasileira,2023-03-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Analista de dados,7520.0
+201,1327,00327,Felipe Costa Ribeiro,São Paulo,SP,00000-000,1974-05-01,Divorciado(a),M,Brasileira,2023-04-08,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Desenvolvedor,7320.0
+201,1328,00328,Beatriz Almeida Ferreira,São Paulo,SP,00000-000,1970-01-24,Casado(a),F,Brasileira,2023-04-12,,,000.000.000-00,Empregado,Admissão,CLT,5,TI,2,Analista de infraestrutura,9910.0
+201,1329,00329,Bruno Ferreira Almeida,São Paulo,SP,00000-000,1973-10-14,Solteiro(a),M,Brasileira,2023-05-05,2024-01-03,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Desenvolvedor,5690.0
+201,1330,00330,Otávio Nunes Ribeiro,São Paulo,SP,00000-000,1976-02-12,Casado(a),M,Brasileira,2023-05-05,2024-10-08,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Líder técnico,7280.0
+201,1331,00331,Mariana Fernandes Fernandes,São Paulo,SP,00000-000,1996-06-22,Divorciado(a),F,Brasileira,2023-06-06,2026-01-16,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,5,TI,2,Analista de segurança,7330.0
+201,1332,00332,Rafael Gomes Nunes,São Paulo,SP,00000-000,1985-06-17,Solteiro(a),M,Brasileira,2023-07-09,2023-09-20,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Analista de dados,3970.0
+201,1333,00333,Aline Pereira Gomes,São Paulo,SP,00000-000,1973-02-18,Solteiro(a),F,Brasileira,2023-09-16,,,000.000.000-00,Empregado,Admissão,CLT,5,TI,2,Analista de infraestrutura,8520.0
+201,1334,00334,Nicolas Oliveira Moreira,São Paulo,SP,00000-000,1995-12-28,Divorciado(a),M,Brasileira,2023-09-12,2026-08-23,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,2,Pré-vendas,5010.0
+201,1335,00335,Vinícius Costa Costa,São Paulo,SP,00000-000,1992-07-14,Solteiro(a),M,Brasileira,2023-09-15,2025-04-02,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,5,TI,1,Analista de segurança,7130.0
+201,1336,00336,Camila Souza Gomes,São Paulo,SP,00000-000,1974-01-05,Casado(a),F,Brasileira,2023-11-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,6240.0
+201,1337,00337,Paulo Almeida Pereira,São Paulo,SP,00000-000,1988-02-25,Solteiro(a),M,Brasileira,2023-12-11,2024-11-03,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Consultor,4590.0
+201,1338,00338,Natália Carvalho Santos,São Paulo,SP,00000-000,1976-08-14,Casado(a),F,Brasileira,2023-12-20,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Líder técnico,6770.0
+201,1339,00339,Carlos Oliveira Santos,São Paulo,SP,00000-000,1998-06-09,Solteiro(a),M,Brasileira,2024-01-04,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,5280.0
+201,1340,00340,Tatiane Fernandes Lima,São Paulo,SP,00000-000,1991-04-22,Solteiro(a),F,Brasileira,2024-01-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,7240.0
+201,1341,00341,Gabriel Castro Nunes,São Paulo,SP,00000-000,2000-10-13,Solteiro(a),M,Brasileira,2024-03-03,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Analista de dados,7250.0
+201,1342,00342,Isabela Oliveira Souza,São Paulo,SP,00000-000,1980-10-18,Casado(a),F,Brasileira,2024-04-10,,,000.000.000-00,Empregado,Admissão,CLT,4,RH,1,Recrutador,5380.0
+201,1343,00343,Juliana Nunes Fernandes,São Paulo,SP,00000-000,1978-09-19,Casado(a),F,Brasileira,2024-04-13,2024-05-19,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,7380.0
+201,1344,00344,Sabrina Castro Araújo,São Paulo,SP,00000-000,1973-09-21,Casado(a),F,Brasileira,2024-05-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,6130.0
+201,1345,00345,Samuel Teixeira Santos,São Paulo,SP,00000-000,1996-05-18,Casado(a),M,Brasileira,2024-06-11,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,6650.0
+201,1346,00346,Igor Santos Moreira,São Paulo,SP,00000-000,1987-06-03,Divorciado(a),M,Brasileira,2024-06-14,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Analista de dados,7740.0
+201,1347,00347,Marcelo Vieira Pereira,São Paulo,SP,00000-000,1976-01-27,Casado(a),M,Brasileira,2024-06-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Analista de dados,4840.0
+201,1348,00348,João Barbosa Araújo,São Paulo,SP,00000-000,1970-03-18,Solteiro(a),M,Brasileira,2024-09-01,,,000.000.000-00,Empregado,Admissão,CLT,4,RH,2,Recrutador,4710.0
+201,1349,00349,Bruno Martins Moreira,São Paulo,SP,00000-000,1997-08-02,Casado(a),M,Brasileira,2024-09-16,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,7530.0
+201,1350,00350,Gabriel Ribeiro Nunes,São Paulo,SP,00000-000,1990-08-15,Divorciado(a),M,Brasileira,2024-09-13,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Analista de dados,8430.0
+201,1351,00351,Carla Silva Souza,São Paulo,SP,00000-000,1979-02-21,Casado(a),F,Brasileira,2024-09-19,2026-04-09,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,5260.0
+201,1352,00352,Wesley Teixeira Lima,São Paulo,SP,00000-000,2000-07-14,Casado(a),M,Brasileira,2024-10-16,2025-12-01,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Líder técnico,8470.0
+201,1353,00353,Rafael Souza Rocha,São Paulo,SP,00000-000,1990-05-10,Solteiro(a),M,Brasileira,2024-10-14,2026-07-08,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Desenvolvedor,4860.0
+201,1354,00354,Daniel Ferreira Silva,São Paulo,SP,00000-000,1968-02-22,Divorciado(a),M,Brasileira,2024-11-02,2025-07-07,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,5190.0
+201,1355,00355,Igor Moreira Fernandes,São Paulo,SP,00000-000,1966-07-04,Casado(a),M,Brasileira,2024-12-17,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Pré-vendas,6790.0
+201,1356,00356,Ana Santos Fernandes,São Paulo,SP,00000-000,1980-10-04,Divorciado(a),F,Brasileira,2025-02-20,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,2,Executivo de contas,6650.0
+201,1357,00357,Sabrina Melo Fernandes,São Paulo,SP,00000-000,1970-11-27,Solteiro(a),F,Brasileira,2025-02-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,4290.0
+201,1358,00358,Eduardo Cardoso Fernandes,São Paulo,SP,00000-000,1965-01-22,Casado(a),M,Brasileira,2025-03-20,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Pré-vendas,6760.0
+201,1359,00359,Eduarda Dias Souza,São Paulo,SP,00000-000,1978-02-02,Casado(a),F,Brasileira,2025-03-18,,,000.000.000-00,Empregado,Admissão,CLT,4,RH,1,Recrutador,4750.0
+201,1360,00360,Vanessa Martins Castro,São Paulo,SP,00000-000,1976-01-16,Solteiro(a),F,Brasileira,2025-04-12,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,3940.0
+201,1361,00361,Rafael Santos Teixeira,São Paulo,SP,00000-000,1992-04-21,Solteiro(a),M,Brasileira,2025-04-14,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Pré-vendas,5640.0
+201,1362,00362,André Pereira Dias,São Paulo,SP,00000-000,1982-08-14,Solteiro(a),M,Brasileira,2025-05-20,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,1,Assistente administrativo,5290.0
+201,1363,00363,Ana Nunes Vieira,São Paulo,SP,00000-000,1990-02-05,Casado(a),F,Brasileira,2025-06-01,,,000.000.000-00,Empregado,Admissão,CLT,4,RH,1,Analista de RH,4280.0
+201,1364,00364,Sabrina Rocha Martins,São Paulo,SP,00000-000,1969-03-15,Casado(a),F,Brasileira,2025-07-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Desenvolvedor,6420.0
+201,1365,00365,Marcelo Souza Souza,São Paulo,SP,00000-000,1982-02-27,Solteiro(a),M,Brasileira,2025-07-18,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Executivo de contas,5360.0
+201,1366,00366,Sabrina Carvalho Martins,São Paulo,SP,00000-000,1975-01-16,Solteiro(a),F,Brasileira,2025-07-01,,,000.000.000-00,Empregado,Admissão,CLT,2,Comercial,1,Pré-vendas,5540.0
+201,1367,00367,Elaine Oliveira Ribeiro,São Paulo,SP,00000-000,1989-03-14,Casado(a),F,Brasileira,2025-09-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,8710.0
+201,1368,00368,Nicolas Pereira Fernandes,São Paulo,SP,00000-000,1999-06-22,Solteiro(a),M,Brasileira,2025-12-15,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Analista financeiro,5350.0
+201,1369,00369,Gustavo Moreira Teixeira,São Paulo,SP,00000-000,1981-01-08,Casado(a),M,Brasileira,2025-12-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Desenvolvedor,5290.0
+201,1370,00370,André Dias Souza,São Paulo,SP,00000-000,1995-01-27,Solteiro(a),M,Brasileira,2026-01-04,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,5240.0
+201,1371,00371,Samuel Ribeiro Dias,São Paulo,SP,00000-000,2001-01-08,Divorciado(a),M,Brasileira,2026-02-07,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Desenvolvedor,6520.0
+201,1372,00372,Leonardo Gomes Moreira,São Paulo,SP,00000-000,2004-05-13,Casado(a),M,Brasileira,2026-03-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Desenvolvedor,5810.0
+201,1373,00373,Otávio Cardoso Costa,São Paulo,SP,00000-000,1976-02-26,Casado(a),M,Brasileira,2026-03-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,4,Consultor,5500.0
+201,1374,00374,Daniel Nunes Ferreira,São Paulo,SP,00000-000,1986-07-14,Casado(a),M,Brasileira,2026-04-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Analista de dados,6480.0
+201,1375,00375,Fernanda Almeida Ferreira,São Paulo,SP,00000-000,1993-07-16,Divorciado(a),F,Brasileira,2026-05-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,1,Desenvolvedor,5840.0
+201,1376,00376,Fernanda Cardoso Santos,São Paulo,SP,00000-000,1980-08-19,Solteiro(a),F,Brasileira,2026-06-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,6890.0
+201,1377,00377,Camila Dias Araújo,São Paulo,SP,00000-000,1984-02-16,Solteiro(a),F,Brasileira,2026-06-07,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,3,Desenvolvedor,4950.0
+201,1378,00378,Daniela Barbosa Vieira,São Paulo,SP,00000-000,1974-07-12,Divorciado(a),F,Brasileira,2026-07-09,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,4350.0
+201,1379,00379,Ana Almeida Gomes,São Paulo,SP,00000-000,1973-04-03,Casado(a),F,Brasileira,2026-08-18,2026-11-16,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,5,TI,1,Analista de segurança,7590.0
+201,1380,00380,João Dias Cardoso,São Paulo,SP,00000-000,1995-02-12,Divorciado(a),M,Brasileira,2026-09-14,,,000.000.000-00,Empregado,Admissão,CLT,3,Administrativo,2,Assistente administrativo,5580.0
+201,1381,00381,André Rocha Ribeiro,São Paulo,SP,00000-000,1983-02-13,Casado(a),M,Brasileira,2026-11-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Operações,2,Líder técnico,6980.0
+301,1382,00382,Juliana Moreira Almeida,Campinas,SP,00000-000,1996-08-07,Casado(a),F,Brasileira,2021-06-14,2024-03-27,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Motorista,2890.0
+301,1383,00383,Rafael Martins Carvalho,Campinas,SP,00000-000,1992-08-24,Divorciado(a),M,Brasileira,2022-10-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3100.0
+301,1384,00384,Aline Santos Souza,Campinas,SP,00000-000,1986-11-18,Casado(a),F,Brasileira,2016-08-15,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Eletricista industrial,4430.0
+301,1385,00385,Isabela Moreira Silva,Campinas,SP,00000-000,2001-02-05,Divorciado(a),F,Brasileira,2013-10-07,2023-04-07,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,2620.0
+301,1386,00386,Gabriel Ribeiro Oliveira,Campinas,SP,00000-000,2000-04-02,Divorciado(a),M,Brasileira,2022-01-07,2025-08-20,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,4220.0
+301,1387,00387,Débora Costa Barbosa,Campinas,SP,00000-000,1973-10-22,Divorciado(a),F,Brasileira,2015-06-27,2025-02-21,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,2800.0
+301,1388,00388,João Vieira Martins,Campinas,SP,00000-000,1972-08-08,Casado(a),M,Brasileira,2013-03-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3500.0
+301,1389,00389,Larissa Almeida Fernandes,Campinas,SP,00000-000,2001-11-09,Divorciado(a),F,Brasileira,2013-08-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,3690.0
+301,1390,00390,Eduardo Souza Gomes,Campinas,SP,00000-000,1978-05-21,Casado(a),M,Brasileira,2021-02-15,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3160.0
+301,1391,00391,Renata Silva Martins,Campinas,SP,00000-000,1991-03-20,Casado(a),F,Brasileira,2015-07-19,2023-10-02,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Auxiliar de logística,2550.0
+301,1392,00392,Isabela Carvalho Barbosa,Campinas,SP,00000-000,1969-01-10,Divorciado(a),F,Brasileira,2016-04-25,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,4880.0
+301,1393,00393,André Carvalho Pereira,Campinas,SP,00000-000,1969-09-18,Divorciado(a),M,Brasileira,2017-05-27,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,6020.0
+301,1394,00394,Beatriz Silva Cardoso,Campinas,SP,00000-000,1991-05-27,Casado(a),F,Brasileira,2012-04-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,4300.0
+301,1395,00395,Natália Santos Teixeira,Campinas,SP,00000-000,1975-03-22,Casado(a),F,Brasileira,2014-02-27,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3070.0
+301,1396,00396,Isabela Oliveira Souza,Campinas,SP,00000-000,1968-12-22,Solteiro(a),F,Brasileira,2018-01-26,2025-07-16,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,3500.0
+301,1397,00397,Fábio Costa Almeida,Campinas,SP,00000-000,1975-03-10,Divorciado(a),M,Brasileira,2017-03-03,2023-11-26,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,3070.0
+301,1398,00398,Isabela Carvalho Dias,Campinas,SP,00000-000,1978-11-07,Casado(a),F,Brasileira,2016-11-27,2024-02-08,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,2820.0
+301,1399,00399,Caio Martins Vieira,Campinas,SP,00000-000,1995-09-06,Casado(a),M,Brasileira,2017-09-04,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,3490.0
+301,1400,00400,Alex Souza Carvalho,Campinas,SP,00000-000,1983-03-19,Casado(a),M,Brasileira,2014-02-27,2025-02-26,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,4530.0
+301,1401,00401,João Costa Moreira,Campinas,SP,00000-000,1985-03-01,Casado(a),M,Brasileira,2018-10-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,4220.0
+301,1402,00402,Natália Martins Santos,Campinas,SP,00000-000,1984-09-03,Casado(a),F,Brasileira,2022-05-23,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3690.0
+301,1403,00403,Aline Carvalho Moreira,Campinas,SP,00000-000,1984-05-23,Solteiro(a),F,Brasileira,2015-11-13,2023-08-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3080.0
+301,1404,00404,Fábio Castro Castro,Campinas,SP,00000-000,1981-07-06,Divorciado(a),M,Brasileira,2016-03-18,2025-09-27,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,4110.0
+301,1405,00405,Fernanda Fernandes Ribeiro,Campinas,SP,00000-000,1992-08-26,Divorciado(a),F,Brasileira,2014-06-08,,,000.000.000-00,Empregado,Admissão,CLT,6,RH,2,Técnico de segurança do trabalho,4200.0
+301,1406,00406,Bruna Teixeira Moreira,Campinas,SP,00000-000,1990-08-10,Divorciado(a),F,Brasileira,2022-11-22,2024-03-13,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Auxiliar de logística,2310.0
+301,1407,00407,Débora Barbosa Almeida,Campinas,SP,00000-000,1980-04-23,Casado(a),F,Brasileira,2019-11-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,2660.0
+301,1408,00408,Rafael Moreira Araújo,Campinas,SP,00000-000,1979-10-18,Casado(a),M,Brasileira,2022-09-19,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Motorista,3050.0
+301,1409,00409,Nicolas Silva Dias,Campinas,SP,00000-000,1975-08-18,Solteiro(a),M,Brasileira,2020-03-26,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,6540.0
+301,1410,00410,Flávia Silva Fernandes,Campinas,SP,00000-000,1970-09-20,Casado(a),F,Brasileira,2022-04-12,2023-08-13,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Vendedor técnico,5410.0
+301,1411,00411,Elaine Barbosa Martins,Campinas,SP,00000-000,1965-08-28,Solteiro(a),F,Brasileira,2015-06-08,2024-03-24,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,4020.0
+301,1412,00412,Carla Rocha Santos,Campinas,SP,00000-000,2004-07-07,Divorciado(a),F,Brasileira,2020-09-25,2024-07-09,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,6390.0
+301,1413,00413,Vanessa Ferreira Vieira,Campinas,SP,00000-000,1987-05-24,Casado(a),F,Brasileira,2017-10-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,2960.0
+301,1414,00414,Marcelo Gomes Carvalho,Campinas,SP,00000-000,2002-07-07,Casado(a),M,Brasileira,2015-12-02,2025-02-19,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Motorista,3080.0
+301,1415,00415,Daniela Souza Fernandes,Campinas,SP,00000-000,1992-04-13,Solteiro(a),F,Brasileira,2012-10-14,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,3830.0
+301,1416,00416,Eduardo Fernandes Ferreira,Campinas,SP,00000-000,1973-07-28,Divorciado(a),M,Brasileira,2019-04-16,2024-05-23,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Vendedor técnico,5740.0
+301,1417,00417,Samuel Cardoso Nunes,Campinas,SP,00000-000,1969-09-27,Casado(a),M,Brasileira,2015-11-27,2023-08-06,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3060.0
+301,1418,00418,Helena Araújo Oliveira,Campinas,SP,00000-000,1978-02-03,Casado(a),F,Brasileira,2014-08-24,2023-12-05,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,2680.0
+301,1419,00419,Samuel Almeida Fernandes,Campinas,SP,00000-000,1991-05-18,Solteiro(a),M,Brasileira,2012-01-08,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,7730.0
+301,1420,00420,Ana Ribeiro Cardoso,Campinas,SP,00000-000,1993-01-05,Divorciado(a),F,Brasileira,2020-03-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3430.0
+301,1421,00421,Gustavo Souza Castro,Campinas,SP,00000-000,1966-05-07,Divorciado(a),M,Brasileira,2021-08-28,2024-04-10,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,5540.0
+301,1422,00422,Mariana Cardoso Barbosa,Campinas,SP,00000-000,1966-05-27,Solteiro(a),F,Brasileira,2016-05-05,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,3250.0
+301,1423,00423,Yasmin Gomes Castro,Campinas,SP,00000-000,1968-12-16,Casado(a),F,Brasileira,2013-04-11,2023-02-20,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3100.0
+301,1424,00424,Débora Ribeiro Nunes,Campinas,SP,00000-000,1996-07-16,Casado(a),F,Brasileira,2019-07-26,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,6490.0
+301,1425,00425,Wesley Nunes Silva,Campinas,SP,00000-000,1975-01-09,Casado(a),M,Brasileira,2020-02-18,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,7660.0
+301,1426,00426,Tatiane Cardoso Silva,Campinas,SP,00000-000,1994-12-08,Solteiro(a),F,Brasileira,2021-05-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,3120.0
+301,1427,00427,Elaine Castro Barbosa,Campinas,SP,00000-000,1988-05-27,Casado(a),F,Brasileira,2020-11-11,2023-04-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,2540.0
+301,1428,00428,Helena Pereira Lima,Campinas,SP,00000-000,1991-08-01,Solteiro(a),F,Brasileira,2022-10-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,2910.0
+301,1429,00429,Caio Martins Martins,Campinas,SP,00000-000,1987-12-11,Casado(a),M,Brasileira,2019-09-22,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3830.0
+301,1430,00430,Alex Teixeira Vieira,Campinas,SP,00000-000,1973-02-25,Solteiro(a),M,Brasileira,2020-09-18,2026-01-19,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,9270.0
+301,1431,00431,Daniela Almeida Teixeira,Campinas,SP,00000-000,1984-09-14,Solteiro(a),F,Brasileira,2022-08-18,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,3150.0
+301,1432,00432,Sabrina Cardoso Carvalho,Campinas,SP,00000-000,1966-02-17,Solteiro(a),F,Brasileira,2019-01-23,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3350.0
+301,1433,00433,Helena Castro Gomes,Campinas,SP,00000-000,1989-11-14,Divorciado(a),F,Brasileira,2016-04-26,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,3600.0
+301,1434,00434,Tatiane Carvalho Carvalho,Campinas,SP,00000-000,1977-01-03,Casado(a),F,Brasileira,2021-03-10,2026-02-08,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3240.0
+301,1435,00435,Daniela Pereira Carvalho,Campinas,SP,00000-000,1975-08-12,Divorciado(a),F,Brasileira,2016-06-23,2024-11-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3190.0
+301,1436,00436,Juliana Almeida Teixeira,Campinas,SP,00000-000,1986-04-13,Solteiro(a),F,Brasileira,2014-06-13,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,4630.0
+301,1437,00437,Vinícius Almeida Silva,Campinas,SP,00000-000,1973-01-13,Solteiro(a),M,Brasileira,2017-05-04,2023-04-14,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,2790.0
+301,1438,00438,Bruna Fernandes Vieira,Campinas,SP,00000-000,1988-04-18,Casado(a),F,Brasileira,2016-03-21,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,5290.0
+301,1439,00439,Isabela Vieira Castro,Campinas,SP,00000-000,1991-12-03,Casado(a),F,Brasileira,2018-02-22,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3450.0
+301,1440,00440,Igor Santos Rocha,Campinas,SP,00000-000,1984-01-06,Casado(a),M,Brasileira,2022-10-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,3910.0
+301,1441,00441,Bruna Costa Pereira,Campinas,SP,00000-000,1998-01-11,Divorciado(a),F,Brasileira,2015-11-24,,,000.000.000-00,Empregado,Admissão,CLT,6,RH,2,Analista de RH,4100.0
+301,1442,00442,Flávia Ferreira Rocha,Campinas,SP,00000-000,1989-05-26,Solteiro(a),F,Brasileira,2019-08-16,2024-12-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,3180.0
+301,1443,00443,Nicolas Gomes Ribeiro,Campinas,SP,00000-000,1992-03-24,Casado(a),M,Brasileira,2012-07-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3670.0
+301,1444,00444,Eduardo Carvalho Almeida,Campinas,SP,00000-000,1981-01-15,Casado(a),M,Brasileira,2016-11-26,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,2940.0
+301,1445,00445,Beatriz Rocha Santos,Campinas,SP,00000-000,1979-03-27,Casado(a),F,Brasileira,2021-07-02,2024-09-04,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,3240.0
+301,1446,00446,Marcelo Barbosa Silva,Campinas,SP,00000-000,1979-12-22,Casado(a),M,Brasileira,2022-07-25,2025-07-15,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,4290.0
+301,1447,00447,Otávio Cardoso Oliveira,Campinas,SP,00000-000,2002-05-19,Casado(a),M,Brasileira,2019-09-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3280.0
+301,1448,00448,Paulo Vieira Carvalho,Campinas,SP,00000-000,1998-04-05,Casado(a),M,Brasileira,2016-11-24,2023-03-04,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Vendedor técnico,6040.0
+301,1449,00449,Beatriz Ferreira Vieira,Campinas,SP,00000-000,1989-06-22,Solteiro(a),F,Brasileira,2016-12-01,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5290.0
+301,1450,00450,Carla Silva Lima,Campinas,SP,00000-000,2002-06-06,Casado(a),F,Brasileira,2014-01-16,2024-03-01,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Analista de custos,5740.0
+301,1451,00451,Alex Nunes Dias,Campinas,SP,00000-000,1973-12-15,Casado(a),M,Brasileira,2017-12-09,2023-01-23,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,2770.0
+301,1452,00452,Igor Dias Silva,Campinas,SP,00000-000,1981-12-17,Divorciado(a),M,Brasileira,2012-08-15,2025-08-10,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Auxiliar de logística,2960.0
+301,1453,00453,Marcelo Costa Almeida,Campinas,SP,00000-000,2000-10-18,Divorciado(a),M,Brasileira,2017-06-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3000.0
+301,1454,00454,Camila Vieira Gomes,Campinas,SP,00000-000,1998-06-02,Casado(a),F,Brasileira,2014-10-16,2023-09-19,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,8110.0
+301,1455,00455,Gabriel Carvalho Pereira,Campinas,SP,00000-000,2002-05-12,Casado(a),M,Brasileira,2022-11-16,2025-09-01,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,2820.0
+301,1456,00456,Mariana Carvalho Nunes,Campinas,SP,00000-000,1988-08-26,Casado(a),F,Brasileira,2015-02-27,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3600.0
+301,1457,00457,André Barbosa Nunes,Campinas,SP,00000-000,1997-11-18,Casado(a),M,Brasileira,2014-12-09,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,3290.0
+301,1458,00458,Paulo Costa Pereira,Campinas,SP,00000-000,1992-06-04,Solteiro(a),M,Brasileira,2018-10-10,2025-05-16,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Motorista,2950.0
+301,1459,00459,Beatriz Souza Teixeira,Campinas,SP,00000-000,1981-07-05,Divorciado(a),F,Brasileira,2016-04-21,2023-05-18,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,2300.0
+301,1460,00460,Yasmin Pereira Vieira,Campinas,SP,00000-000,1988-09-11,Solteiro(a),F,Brasileira,2019-09-22,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3330.0
+301,1461,00461,Igor Rocha Dias,Campinas,SP,00000-000,1972-07-24,Casado(a),M,Brasileira,2015-08-16,2024-08-01,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,2790.0
+301,1462,00462,Mariana Melo Rocha,Campinas,SP,00000-000,1976-07-23,Casado(a),F,Brasileira,2018-06-03,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,7340.0
+301,1463,00463,Renata Souza Pereira,Campinas,SP,00000-000,2001-06-26,Casado(a),F,Brasileira,2015-01-01,2023-03-05,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,2850.0
+301,1464,00464,Leonardo Oliveira Ribeiro,Campinas,SP,00000-000,1978-07-21,Casado(a),M,Brasileira,2012-01-19,2023-11-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3040.0
+301,1465,00465,Eduardo Rocha Pereira,Campinas,SP,00000-000,1985-07-24,Casado(a),M,Brasileira,2015-11-13,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,4310.0
+301,1466,00466,Juliana Gomes Dias,Campinas,SP,00000-000,1989-09-15,Divorciado(a),F,Brasileira,2012-05-24,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,3840.0
+301,1467,00467,Ana Vieira Lima,Campinas,SP,00000-000,1981-06-27,Divorciado(a),F,Brasileira,2013-06-16,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Motorista,3230.0
+301,1468,00468,Alex Cardoso Ferreira,Campinas,SP,00000-000,1971-12-24,Divorciado(a),M,Brasileira,2014-08-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,3570.0
+301,1469,00469,Gustavo Castro Souza,Campinas,SP,00000-000,1965-05-23,Casado(a),M,Brasileira,2012-01-15,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Operador de empilhadeira,3010.0
+301,1470,00470,João Lima Moreira,Campinas,SP,00000-000,2000-10-27,Solteiro(a),M,Brasileira,2019-11-23,2024-09-22,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,2740.0
+301,1471,00471,Eduarda Almeida Pereira,Campinas,SP,00000-000,1986-11-05,Casado(a),F,Brasileira,2016-08-13,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3530.0
+301,1472,00472,Tatiane Castro Rocha,Campinas,SP,00000-000,2000-09-16,Divorciado(a),F,Brasileira,2019-06-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,4710.0
+301,1473,00473,Otávio Santos Costa,Campinas,SP,00000-000,2003-09-15,Casado(a),M,Brasileira,2022-12-18,2023-06-23,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,3310.0
+301,1474,00474,Gabriela Rocha Barbosa,Campinas,SP,00000-000,1980-03-26,Casado(a),F,Brasileira,2018-08-05,2023-04-03,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3300.0
+301,1475,00475,Henrique Almeida Cardoso,Campinas,SP,00000-000,1971-02-26,Casado(a),M,Brasileira,2020-12-07,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,9360.0
+301,1476,00476,Eduarda Rocha Melo,Campinas,SP,00000-000,1971-06-03,Divorciado(a),F,Brasileira,2017-06-05,2023-04-15,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,2430.0
+301,1477,00477,Débora Cardoso Souza,Campinas,SP,00000-000,1980-06-12,Divorciado(a),F,Brasileira,2021-09-07,2023-12-17,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,3460.0
+301,1478,00478,Gabriel Vieira Moreira,Campinas,SP,00000-000,1973-05-28,Casado(a),M,Brasileira,2012-12-04,2023-11-01,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Eletricista industrial,3980.0
+301,1479,00479,Eduarda Moreira Pereira,Campinas,SP,00000-000,1988-02-16,Divorciado(a),F,Brasileira,2021-04-13,2023-07-16,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,6720.0
+301,1480,00480,Elaine Vieira Souza,Campinas,SP,00000-000,1973-01-07,Divorciado(a),F,Brasileira,2012-11-26,2026-04-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,7370.0
+301,1481,00481,Mariana Vieira Melo,Campinas,SP,00000-000,1975-05-27,Casado(a),F,Brasileira,2017-11-03,2023-05-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,5490.0
+301,1482,00482,Alex Fernandes Santos,Campinas,SP,00000-000,1978-11-12,Casado(a),M,Brasileira,2013-07-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,2660.0
+301,1483,00483,Igor Almeida Fernandes,Campinas,SP,00000-000,1968-11-16,Casado(a),M,Brasileira,2018-03-11,2023-02-15,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,2550.0
+301,1484,00484,Beatriz Oliveira Ferreira,Campinas,SP,00000-000,1988-01-25,Casado(a),F,Brasileira,2014-05-17,2023-01-13,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3550.0
+301,1485,00485,Ana Castro Ferreira,Campinas,SP,00000-000,1982-01-10,Casado(a),F,Brasileira,2021-11-19,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,6290.0
+301,1486,00486,Henrique Souza Lima,Campinas,SP,00000-000,1980-03-25,Divorciado(a),M,Brasileira,2019-08-04,2023-05-06,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Motorista,3050.0
+301,1487,00487,Sabrina Fernandes Lima,Campinas,SP,00000-000,1985-05-18,Casado(a),F,Brasileira,2018-02-15,2024-07-27,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,3850.0
+301,1488,00488,Wesley Ferreira Costa,Campinas,SP,00000-000,1994-12-02,Solteiro(a),M,Brasileira,2015-10-07,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,6940.0
+301,1489,00489,Vinícius Barbosa Moreira,Campinas,SP,00000-000,1975-08-20,Casado(a),M,Brasileira,2015-05-27,2023-03-21,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5690.0
+301,1490,00490,Henrique Nunes Carvalho,Campinas,SP,00000-000,2003-02-05,Casado(a),M,Brasileira,2014-10-28,2025-09-23,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,6450.0
+301,1491,00491,Bruno Teixeira Melo,Campinas,SP,00000-000,1985-10-03,Casado(a),M,Brasileira,2013-07-22,2026-11-16,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,2700.0
+301,1492,00492,Yasmin Cardoso Ferreira,Campinas,SP,00000-000,1974-03-23,Solteiro(a),F,Brasileira,2015-03-24,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,6590.0
+301,1493,00493,Leonardo Costa Nunes,Campinas,SP,00000-000,1997-01-28,Divorciado(a),M,Brasileira,2014-08-13,2025-02-23,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,3040.0
+301,1494,00494,Vinícius Barbosa Barbosa,Campinas,SP,00000-000,1992-04-21,Casado(a),M,Brasileira,2020-06-07,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,4500.0
+301,1495,00495,Renata Silva Almeida,Campinas,SP,00000-000,1980-05-09,Casado(a),F,Brasileira,2013-08-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3920.0
+301,1496,00496,Juliana Vieira Moreira,Campinas,SP,00000-000,1977-06-04,Divorciado(a),F,Brasileira,2020-05-27,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5570.0
+301,1497,00497,Ana Barbosa Silva,Campinas,SP,00000-000,1979-12-08,Casado(a),F,Brasileira,2021-06-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3330.0
+301,1498,00498,Eduardo Lima Cardoso,Campinas,SP,00000-000,1981-06-12,Casado(a),M,Brasileira,2014-02-01,2023-12-13,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,4080.0
+301,1499,00499,Camila Gomes Castro,Campinas,SP,00000-000,1992-05-07,Divorciado(a),F,Brasileira,2015-08-13,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,2740.0
+301,1500,00500,Bruna Araújo Castro,Campinas,SP,00000-000,1984-11-07,Casado(a),F,Brasileira,2013-01-20,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,6010.0
+301,1501,00501,Flávia Oliveira Melo,Campinas,SP,00000-000,1994-11-20,Divorciado(a),F,Brasileira,2020-08-18,,,000.000.000-00,Empregado,Admissão,CLT,6,RH,1,Técnico de segurança do trabalho,4080.0
+301,1502,00502,Caio Rocha Silva,Campinas,SP,00000-000,1984-04-17,Casado(a),M,Brasileira,2020-04-14,2025-07-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,5400.0
+301,1503,00503,Natália Rocha Araújo,Campinas,SP,00000-000,1974-04-26,Casado(a),F,Brasileira,2014-10-16,2025-10-25,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Analista de custos,7040.0
+301,1504,00504,Vanessa Teixeira Santos,Campinas,SP,00000-000,1975-08-02,Casado(a),F,Brasileira,2019-04-21,,,000.000.000-00,Empregado,Admissão,CLT,6,RH,2,Analista de RH,6150.0
+301,1505,00505,Tatiane Melo Costa,Campinas,SP,00000-000,1997-09-13,Divorciado(a),F,Brasileira,2018-02-18,2026-09-28,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,3840.0
+301,1506,00506,Henrique Souza Gomes,Campinas,SP,00000-000,1982-01-28,Casado(a),M,Brasileira,2021-12-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3490.0
+301,1507,00507,Igor Oliveira Moreira,Campinas,SP,00000-000,2002-02-26,Casado(a),M,Brasileira,2020-01-04,2023-03-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,2340.0
+301,1508,00508,Gabriel Souza Costa,Campinas,SP,00000-000,1975-01-03,Solteiro(a),M,Brasileira,2022-10-18,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,5340.0
+301,1509,00509,Eduarda Dias Cardoso,Campinas,SP,00000-000,1977-04-27,Casado(a),F,Brasileira,2022-03-08,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,5800.0
+301,1510,00510,Felipe Santos Martins,Campinas,SP,00000-000,2003-01-28,Solteiro(a),M,Brasileira,2021-07-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,4370.0
+301,1511,00511,Paulo Melo Lima,Campinas,SP,00000-000,1978-03-10,Casado(a),M,Brasileira,2013-11-19,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,5900.0
+301,1512,00512,Paulo Silva Barbosa,Campinas,SP,00000-000,2000-08-01,Casado(a),M,Brasileira,2019-05-14,2023-07-25,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,3420.0
+301,1513,00513,Thiago Vieira Dias,Campinas,SP,00000-000,1983-11-23,Solteiro(a),M,Brasileira,2012-10-08,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Auxiliar de logística,3320.0
+301,1514,00514,Aline Teixeira Dias,Campinas,SP,00000-000,1976-05-23,Casado(a),F,Brasileira,2018-11-22,2025-08-14,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,2630.0
+301,1515,00515,Felipe Melo Oliveira,Campinas,SP,00000-000,1966-02-24,Divorciado(a),M,Brasileira,2017-12-10,2023-08-08,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,3270.0
+301,1516,00516,Samuel Melo Ferreira,Campinas,SP,00000-000,1975-07-15,Solteiro(a),M,Brasileira,2012-03-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3060.0
+301,1517,00517,Wesley Pereira Ferreira,Campinas,SP,00000-000,1969-01-22,Divorciado(a),M,Brasileira,2022-01-12,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Analista de custos,5220.0
+301,1518,00518,Beatriz Vieira Almeida,Campinas,SP,00000-000,2000-11-24,Solteiro(a),F,Brasileira,2019-09-09,2026-10-18,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,3050.0
+301,1519,00519,Thiago Costa Rocha,Campinas,SP,00000-000,1966-02-28,Casado(a),M,Brasileira,2022-10-15,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3690.0
+301,1520,00520,Ana Moreira Dias,Campinas,SP,00000-000,1989-09-01,Solteiro(a),F,Brasileira,2013-03-03,2024-02-23,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,3700.0
+301,1521,00521,Sabrina Cardoso Vieira,Campinas,SP,00000-000,1970-08-02,Casado(a),F,Brasileira,2022-08-21,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,3440.0
+301,1522,00522,Sabrina Silva Gomes,Campinas,SP,00000-000,1975-02-21,Casado(a),F,Brasileira,2023-01-10,2024-04-12,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,6670.0
+301,1523,00523,Camila Costa Santos,Campinas,SP,00000-000,1972-02-14,Divorciado(a),F,Brasileira,2023-01-17,2026-06-03,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,3110.0
+301,1524,00524,Vinícius Souza Teixeira,Campinas,SP,00000-000,2002-05-27,Solteiro(a),M,Brasileira,2023-02-18,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Eletricista industrial,5100.0
+301,1525,00525,André Ferreira Cardoso,Campinas,SP,00000-000,1988-03-10,Divorciado(a),M,Brasileira,2023-02-11,2025-04-07,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,3690.0
+301,1526,00526,Sabrina Araújo Pereira,Campinas,SP,00000-000,1968-11-02,Solteiro(a),F,Brasileira,2023-03-14,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,3490.0
+301,1527,00527,Bruno Almeida Cardoso,Campinas,SP,00000-000,2002-11-02,Solteiro(a),M,Brasileira,2023-03-15,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,7890.0
+301,1528,00528,Flávia Rocha Fernandes,Campinas,SP,00000-000,2001-11-02,Casado(a),F,Brasileira,2023-03-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3470.0
+301,1529,00529,Caio Ribeiro Silva,Campinas,SP,00000-000,1981-11-26,Casado(a),M,Brasileira,2023-03-01,2024-07-04,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3370.0
+301,1530,00530,Leonardo Rocha Nunes,Campinas,SP,00000-000,2004-10-24,Solteiro(a),M,Brasileira,2023-03-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3990.0
+301,1531,00531,Daniel Castro Ferreira,Campinas,SP,00000-000,2003-02-08,Casado(a),M,Brasileira,2023-04-02,2023-12-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3530.0
+301,1532,00532,Beatriz Araújo Souza,Campinas,SP,00000-000,1979-08-21,Casado(a),F,Brasileira,2023-04-17,2023-06-16,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,6190.0
+301,1533,00533,Vinícius Silva Barbosa,Campinas,SP,00000-000,1997-06-26,Solteiro(a),M,Brasileira,2023-04-14,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Motorista,2630.0
+301,1534,00534,Gustavo Nunes Oliveira,Campinas,SP,00000-000,1975-02-02,Divorciado(a),M,Brasileira,2023-04-11,2025-06-19,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3400.0
+301,1535,00535,Isabela Teixeira Almeida,Campinas,SP,00000-000,1966-04-23,Divorciado(a),F,Brasileira,2023-04-03,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,3080.0
+301,1536,00536,Diego Dias Ferreira,Campinas,SP,00000-000,1991-02-13,Divorciado(a),M,Brasileira,2023-05-16,2026-01-21,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,2950.0
+301,1537,00537,Diego Ferreira Pereira,Campinas,SP,00000-000,1971-03-19,Solteiro(a),M,Brasileira,2023-05-04,2023-07-20,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,7260.0
+301,1538,00538,André Vieira Almeida,Campinas,SP,00000-000,1998-01-11,Solteiro(a),M,Brasileira,2023-05-04,2024-04-08,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,2910.0
+301,1539,00539,Isabela Melo Melo,Campinas,SP,00000-000,1991-10-25,Casado(a),F,Brasileira,2023-06-19,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,4580.0
+301,1540,00540,João Araújo Fernandes,Campinas,SP,00000-000,1988-07-14,Casado(a),M,Brasileira,2023-06-15,2025-08-13,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3060.0
+301,1541,00541,Vanessa Nunes Vieira,Campinas,SP,00000-000,1989-08-07,Solteiro(a),F,Brasileira,2023-06-05,2024-11-04,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,4640.0
+301,1542,00542,Vinícius Ribeiro Araújo,Campinas,SP,00000-000,1993-03-09,Casado(a),M,Brasileira,2023-07-15,2023-11-09,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3170.0
+301,1543,00543,Ana Oliveira Lima,Campinas,SP,00000-000,1985-04-23,Solteiro(a),F,Brasileira,2023-07-17,2023-08-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Auxiliar de logística,2660.0
+301,1544,00544,Beatriz Araújo Nunes,Campinas,SP,00000-000,1966-06-03,Solteiro(a),F,Brasileira,2023-07-07,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,6830.0
+301,1545,00545,Natália Barbosa Castro,Campinas,SP,00000-000,1991-11-06,Casado(a),F,Brasileira,2023-08-13,2025-01-01,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3370.0
+301,1546,00546,Eduarda Cardoso Barbosa,Campinas,SP,00000-000,1998-05-02,Divorciado(a),F,Brasileira,2023-08-08,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,2640.0
+301,1547,00547,Bruno Rocha Santos,Campinas,SP,00000-000,1995-11-12,Divorciado(a),M,Brasileira,2023-08-20,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,4770.0
+301,1548,00548,Gabriel Melo Ribeiro,Campinas,SP,00000-000,1975-02-10,Casado(a),M,Brasileira,2023-08-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,2550.0
+301,1549,00549,André Barbosa Lima,Campinas,SP,00000-000,1990-03-13,Divorciado(a),M,Brasileira,2023-08-20,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Vendedor técnico,6820.0
+301,1550,00550,Rafael Silva Teixeira,Campinas,SP,00000-000,1996-04-05,Divorciado(a),M,Brasileira,2023-09-03,2025-11-23,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,2700.0
+301,1551,00551,Elaine Castro Almeida,Campinas,SP,00000-000,2003-05-06,Casado(a),F,Brasileira,2023-09-04,2024-01-04,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Operador de empilhadeira,2150.0
+301,1552,00552,Tatiane Barbosa Lima,Campinas,SP,00000-000,1980-05-28,Solteiro(a),F,Brasileira,2023-10-16,2025-07-01,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Assistente comercial,4400.0
+301,1553,00553,Daniela Vieira Pereira,Campinas,SP,00000-000,1975-08-25,Solteiro(a),F,Brasileira,2023-11-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,3230.0
+301,1554,00554,Carlos Rocha Oliveira,Campinas,SP,00000-000,1986-06-16,Casado(a),M,Brasileira,2023-11-12,2024-12-07,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,5000.0
+301,1555,00555,Flávia Castro Vieira,Campinas,SP,00000-000,1990-08-26,Solteiro(a),F,Brasileira,2023-11-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,4900.0
+301,1556,00556,Otávio Pereira Ferreira,Campinas,SP,00000-000,2004-08-02,Casado(a),M,Brasileira,2023-11-14,2026-08-07,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,6600.0
+301,1557,00557,Bruno Moreira Ribeiro,Campinas,SP,00000-000,1969-05-08,Divorciado(a),M,Brasileira,2023-11-03,2024-04-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,2660.0
+301,1558,00558,Elaine Vieira Moreira,Campinas,SP,00000-000,1984-01-11,Divorciado(a),F,Brasileira,2023-12-01,2025-12-01,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3830.0
+301,1559,00559,Daniel Dias Nunes,Campinas,SP,00000-000,1998-03-21,Casado(a),M,Brasileira,2023-12-17,2025-03-26,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,3300.0
+301,1560,00560,Sabrina Ribeiro Silva,Campinas,SP,00000-000,1971-04-21,Casado(a),F,Brasileira,2023-12-11,2024-01-07,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5230.0
+301,1561,00561,Eduarda Ferreira Oliveira,Campinas,SP,00000-000,2003-10-09,Casado(a),F,Brasileira,2023-12-16,2024-04-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Auxiliar de logística,3270.0
+301,1562,00562,Felipe Vieira Ribeiro,Campinas,SP,00000-000,1994-11-19,Casado(a),M,Brasileira,2024-01-13,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,9130.0
+301,1563,00563,Carlos Cardoso Vieira,Campinas,SP,00000-000,1987-03-22,Casado(a),M,Brasileira,2024-01-20,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,2920.0
+301,1564,00564,Mariana Almeida Cardoso,Campinas,SP,00000-000,1970-06-07,Divorciado(a),F,Brasileira,2024-02-03,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,8750.0
+301,1565,00565,Sabrina Lima Araújo,Campinas,SP,00000-000,1989-12-18,Divorciado(a),F,Brasileira,2024-02-10,2024-04-16,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,6,RH,1,Técnico de segurança do trabalho,4450.0
+301,1566,00566,Ana Pereira Almeida,Campinas,SP,00000-000,1986-04-17,Solteiro(a),F,Brasileira,2024-02-15,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,6260.0
+301,1567,00567,André Araújo Araújo,Campinas,SP,00000-000,1999-03-26,Casado(a),M,Brasileira,2024-03-20,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Auxiliar de logística,3160.0
+301,1568,00568,Elaine Moreira Oliveira,Campinas,SP,00000-000,1989-05-15,Casado(a),F,Brasileira,2024-03-13,2026-04-19,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3120.0
+301,1569,00569,Beatriz Vieira Souza,Campinas,SP,00000-000,1969-11-28,Casado(a),F,Brasileira,2024-03-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,4500.0
+301,1570,00570,Bruna Lima Araújo,Campinas,SP,00000-000,1971-05-08,Casado(a),F,Brasileira,2024-03-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3260.0
+301,1571,00571,Caio Oliveira Martins,Campinas,SP,00000-000,2002-05-06,Solteiro(a),M,Brasileira,2024-04-20,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3040.0
+301,1572,00572,Thiago Cardoso Almeida,Campinas,SP,00000-000,1996-11-24,Casado(a),M,Brasileira,2024-04-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,3630.0
+301,1573,00573,Ana Araújo Almeida,Campinas,SP,00000-000,1992-07-27,Solteiro(a),F,Brasileira,2024-04-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,2710.0
+301,1574,00574,Natália Santos Nunes,Campinas,SP,00000-000,2002-02-17,Casado(a),F,Brasileira,2024-04-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,2650.0
+301,1575,00575,Vanessa Dias Ferreira,Campinas,SP,00000-000,1976-07-01,Casado(a),F,Brasileira,2024-04-13,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5030.0
+301,1576,00576,João Carvalho Gomes,Campinas,SP,00000-000,1966-04-14,Casado(a),M,Brasileira,2024-04-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,4310.0
+301,1577,00577,Bruna Silva Rocha,Campinas,SP,00000-000,1998-05-13,Solteiro(a),F,Brasileira,2024-05-20,2025-02-27,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Eletricista industrial,4730.0
+301,1578,00578,Felipe Nunes Carvalho,Campinas,SP,00000-000,1999-11-17,Divorciado(a),M,Brasileira,2024-05-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,3160.0
+301,1579,00579,Bruna Lima Costa,Campinas,SP,00000-000,1969-12-15,Solteiro(a),F,Brasileira,2024-07-07,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,3610.0
+301,1580,00580,Patrícia Rocha Lima,Campinas,SP,00000-000,1988-10-28,Casado(a),F,Brasileira,2024-07-18,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,6270.0
+301,1581,00581,Gabriela Carvalho Pereira,Campinas,SP,00000-000,1980-06-19,Solteiro(a),F,Brasileira,2024-07-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3820.0
+301,1582,00582,Helena Vieira Cardoso,Campinas,SP,00000-000,1976-03-12,Divorciado(a),F,Brasileira,2024-08-21,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,4450.0
+301,1583,00583,Juliana Gomes Costa,Campinas,SP,00000-000,1997-07-21,Casado(a),F,Brasileira,2024-08-21,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,5710.0
+301,1584,00584,Daniel Rocha Almeida,Campinas,SP,00000-000,1965-03-10,Casado(a),M,Brasileira,2024-09-07,2026-04-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,3340.0
+301,1585,00585,Diego Araújo Moreira,Campinas,SP,00000-000,1996-07-24,Divorciado(a),M,Brasileira,2024-09-03,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,2250.0
+301,1586,00586,Renata Costa Teixeira,Campinas,SP,00000-000,1993-12-13,Divorciado(a),F,Brasileira,2024-11-10,2026-02-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,3540.0
+301,1587,00587,Sabrina Lima Barbosa,Campinas,SP,00000-000,1987-11-06,Solteiro(a),F,Brasileira,2024-11-04,2026-11-07,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,3600.0
+301,1588,00588,Yasmin Vieira Fernandes,Campinas,SP,00000-000,1980-11-23,Casado(a),F,Brasileira,2024-11-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,3800.0
+301,1589,00589,Eduardo Araújo Gomes,Campinas,SP,00000-000,1966-11-16,Solteiro(a),M,Brasileira,2024-12-08,2026-04-23,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,6,RH,2,Analista de RH,4010.0
+301,1590,00590,Paulo Castro Ferreira,Campinas,SP,00000-000,1984-06-27,Divorciado(a),M,Brasileira,2024-12-07,2025-04-05,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,2330.0
+301,1591,00591,Igor Santos Oliveira,Campinas,SP,00000-000,1987-08-23,Casado(a),M,Brasileira,2025-01-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,3470.0
+301,1592,00592,Flávia Martins Rocha,Campinas,SP,00000-000,1988-09-06,Solteiro(a),F,Brasileira,2025-02-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3040.0
+301,1593,00593,Ana Pereira Silva,Campinas,SP,00000-000,1976-08-14,Solteiro(a),F,Brasileira,2025-02-09,2025-04-13,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,3220.0
+301,1594,00594,Mariana Rocha Teixeira,Campinas,SP,00000-000,1989-10-04,Divorciado(a),F,Brasileira,2025-02-05,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,2860.0
+301,1595,00595,Yasmin Pereira Teixeira,Campinas,SP,00000-000,1982-10-23,Divorciado(a),F,Brasileira,2025-02-07,2025-05-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,2260.0
+301,1596,00596,Carla Costa Dias,Campinas,SP,00000-000,1977-02-09,Casado(a),F,Brasileira,2025-02-08,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,4440.0
+301,1597,00597,Gustavo Souza Costa,Campinas,SP,00000-000,1976-12-02,Casado(a),M,Brasileira,2025-02-02,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,6220.0
+301,1598,00598,Gabriel Vieira Silva,Campinas,SP,00000-000,1985-05-26,Solteiro(a),M,Brasileira,2025-03-06,2025-06-15,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Assistente comercial,4280.0
+301,1599,00599,Nicolas Dias Costa,Campinas,SP,00000-000,1990-08-14,Solteiro(a),M,Brasileira,2025-04-01,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5830.0
+301,1600,00600,Wesley Pereira Oliveira,Campinas,SP,00000-000,1970-05-04,Casado(a),M,Brasileira,2025-04-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,2790.0
+301,1601,00601,Otávio Oliveira Gomes,Campinas,SP,00000-000,1973-12-18,Casado(a),M,Brasileira,2025-04-17,2025-10-09,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Auxiliar de logística,3000.0
+301,1602,00602,Gabriela Souza Vieira,Campinas,SP,00000-000,1973-01-07,Solteiro(a),F,Brasileira,2025-05-04,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,4110.0
+301,1603,00603,Débora Silva Santos,Campinas,SP,00000-000,1994-09-18,Casado(a),F,Brasileira,2025-05-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,3070.0
+301,1604,00604,Yasmin Teixeira Costa,Campinas,SP,00000-000,1979-11-23,Casado(a),F,Brasileira,2025-05-20,2026-04-13,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,2990.0
+301,1605,00605,Débora Rocha Fernandes,Campinas,SP,00000-000,1999-12-02,Solteiro(a),F,Brasileira,2025-06-16,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Analista de custos,6220.0
+301,1606,00606,André Melo Santos,Campinas,SP,00000-000,2004-11-03,Casado(a),M,Brasileira,2025-06-11,2025-07-01,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,6670.0
+301,1607,00607,Igor Martins Teixeira,Campinas,SP,00000-000,1972-11-20,Solteiro(a),M,Brasileira,2025-07-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3050.0
+301,1608,00608,Helena Teixeira Castro,Campinas,SP,00000-000,1994-03-06,Divorciado(a),F,Brasileira,2025-07-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,2570.0
+301,1609,00609,Yasmin Barbosa Ferreira,Campinas,SP,00000-000,1994-04-12,Casado(a),F,Brasileira,2025-07-13,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Assistente comercial,4360.0
+301,1610,00610,Gabriela Araújo Gomes,Campinas,SP,00000-000,1988-02-07,Casado(a),F,Brasileira,2025-07-07,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,7090.0
+301,1611,00611,Fernanda Nunes Ferreira,Campinas,SP,00000-000,1965-12-11,Casado(a),F,Brasileira,2025-07-20,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,3290.0
+301,1612,00612,Nicolas Gomes Moreira,Campinas,SP,00000-000,1977-06-03,Casado(a),M,Brasileira,2025-08-14,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3250.0
+301,1613,00613,Flávia Santos Rocha,Campinas,SP,00000-000,1978-12-09,Divorciado(a),F,Brasileira,2025-08-11,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Operador de empilhadeira,2850.0
+301,1614,00614,Ana Souza Melo,Campinas,SP,00000-000,1983-01-14,Casado(a),F,Brasileira,2025-08-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,2660.0
+301,1615,00615,Larissa Almeida Carvalho,Campinas,SP,00000-000,1990-04-05,Solteiro(a),F,Brasileira,2025-08-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,2890.0
+301,1616,00616,Caio Martins Castro,Campinas,SP,00000-000,1989-10-21,Divorciado(a),M,Brasileira,2025-08-09,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,2770.0
+301,1617,00617,Daniel Lima Silva,Campinas,SP,00000-000,1998-10-07,Divorciado(a),M,Brasileira,2025-09-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3280.0
+301,1618,00618,Eduarda Martins Nunes,Campinas,SP,00000-000,1991-02-12,Casado(a),F,Brasileira,2025-09-12,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Operador de empilhadeira,2260.0
+301,1619,00619,Felipe Rocha Santos,Campinas,SP,00000-000,1996-09-12,Solteiro(a),M,Brasileira,2025-09-09,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,2580.0
+301,1620,00620,Wesley Barbosa Melo,Campinas,SP,00000-000,1990-01-19,Casado(a),M,Brasileira,2025-10-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,2670.0
+301,1621,00621,Fernanda Ferreira Ferreira,Campinas,SP,00000-000,1984-07-08,Casado(a),F,Brasileira,2025-10-18,2025-11-26,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Vendedor técnico,3710.0
+301,1622,00622,Caio Rocha Barbosa,Campinas,SP,00000-000,2002-09-03,Casado(a),M,Brasileira,2025-10-15,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3140.0
+301,1623,00623,Natália Silva Fernandes,Campinas,SP,00000-000,1981-12-10,Solteiro(a),F,Brasileira,2025-11-18,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,5150.0
+301,1624,00624,Tatiane Dias Gomes,Campinas,SP,00000-000,1968-08-19,Casado(a),F,Brasileira,2025-11-15,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,5920.0
+301,1625,00625,Diego Melo Dias,Campinas,SP,00000-000,1989-03-20,Casado(a),M,Brasileira,2025-12-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,2880.0
+301,1626,00626,Juliana Silva Gomes,Campinas,SP,00000-000,1984-10-14,Casado(a),F,Brasileira,2026-01-19,,,000.000.000-00,Empregado,Admissão,CLT,6,RH,1,Analista de RH,4000.0
+301,1627,00627,Paulo Melo Melo,Campinas,SP,00000-000,1990-08-12,Casado(a),M,Brasileira,2026-01-19,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,7180.0
+301,1628,00628,Sabrina Rocha Rocha,Campinas,SP,00000-000,1996-01-13,Casado(a),F,Brasileira,2026-01-04,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,6370.0
+301,1629,00629,Mariana Lima Fernandes,Campinas,SP,00000-000,1975-02-13,Casado(a),F,Brasileira,2026-02-16,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3370.0
+301,1630,00630,Mariana Almeida Martins,Campinas,SP,00000-000,1998-04-24,Divorciado(a),F,Brasileira,2026-02-13,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,4560.0
+301,1631,00631,Carlos Souza Oliveira,Campinas,SP,00000-000,1984-09-21,Divorciado(a),M,Brasileira,2026-04-08,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,6240.0
+301,1632,00632,Carlos Nunes Costa,Campinas,SP,00000-000,1992-02-02,Casado(a),M,Brasileira,2026-04-04,2026-10-13,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,2940.0
+301,1633,00633,Larissa Pereira Lima,Campinas,SP,00000-000,1977-08-19,Divorciado(a),F,Brasileira,2026-04-20,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,4340.0
+301,1634,00634,Juliana Silva Gomes,Campinas,SP,00000-000,1995-04-26,Divorciado(a),F,Brasileira,2026-04-03,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,2530.0
+301,1635,00635,Elaine Lima Ribeiro,Campinas,SP,00000-000,1997-11-07,Casado(a),F,Brasileira,2026-04-01,2026-09-06,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,2690.0
+301,1636,00636,Juliana Cardoso Cardoso,Campinas,SP,00000-000,1985-07-12,Divorciado(a),F,Brasileira,2026-04-06,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,3980.0
+301,1637,00637,Samuel Cardoso Almeida,Campinas,SP,00000-000,2000-07-14,Solteiro(a),M,Brasileira,2026-06-04,2026-11-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Motorista,2560.0
+301,1638,00638,Samuel Carvalho Martins,Campinas,SP,00000-000,1997-06-08,Divorciado(a),M,Brasileira,2026-07-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,2580.0
+301,1639,00639,Yasmin Pereira Costa,Campinas,SP,00000-000,1978-12-07,Solteiro(a),F,Brasileira,2026-08-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,2920.0
+301,1640,00640,Juliana Martins Barbosa,Campinas,SP,00000-000,1997-06-11,Casado(a),F,Brasileira,2026-09-20,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,2500.0
+301,1641,00641,Tatiane Pereira Ribeiro,Campinas,SP,00000-000,2003-10-19,Casado(a),F,Brasileira,2026-09-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,2520.0
+301,1642,00642,Daniela Gomes Vieira,Campinas,SP,00000-000,1995-04-01,Solteiro(a),F,Brasileira,2026-10-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,2690.0
+301,1643,00643,Aline Rocha Gomes,Campinas,SP,00000-000,1990-06-26,Casado(a),F,Brasileira,2026-10-04,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5400.0
+301,1644,00644,Thiago Moreira Ribeiro,Campinas,SP,00000-000,1983-05-27,Solteiro(a),M,Brasileira,2026-10-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,2460.0
+301,1645,00645,Eduarda Martins Fernandes,Campinas,SP,00000-000,2002-10-03,Casado(a),F,Brasileira,2026-11-20,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,4070.0
+301,1646,00646,Isabela Ribeiro Souza,Campinas,SP,00000-000,1986-12-04,Casado(a),F,Brasileira,2026-11-15,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Eletricista industrial,4590.0
+301,1647,00647,Alex Carvalho Nunes,Campinas,SP,00000-000,1971-01-17,Casado(a),M,Brasileira,2026-11-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,2950.0
+302,1648,00648,Débora Martins Cardoso,Uberlândia,MG,00000-000,1981-04-12,Casado(a),F,Brasileira,2015-11-22,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,4440.0
+302,1649,00649,Alex Castro Melo,Uberlândia,MG,00000-000,1971-10-08,Solteiro(a),M,Brasileira,2021-01-19,2023-04-01,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,6,RH,2,Analista de RH,4180.0
+302,1650,00650,Beatriz Barbosa Gomes,Uberlândia,MG,00000-000,1997-10-26,Divorciado(a),F,Brasileira,2020-06-20,2023-09-26,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,4590.0
+302,1651,00651,Felipe Fernandes Gomes,Uberlândia,MG,00000-000,1966-01-03,Casado(a),M,Brasileira,2019-08-12,2024-06-27,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3440.0
+302,1652,00652,Rafael Moreira Costa,Uberlândia,MG,00000-000,2002-12-26,Solteiro(a),M,Brasileira,2016-01-21,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3110.0
+302,1653,00653,Helena Ferreira Costa,Uberlândia,MG,00000-000,1976-01-17,Casado(a),F,Brasileira,2019-03-25,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,4270.0
+302,1654,00654,Gustavo Barbosa Teixeira,Uberlândia,MG,00000-000,1994-04-11,Casado(a),M,Brasileira,2022-12-08,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,7620.0
+302,1655,00655,Fernanda Lima Ribeiro,Uberlândia,MG,00000-000,1985-04-26,Casado(a),F,Brasileira,2021-06-07,2024-05-14,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Operador de empilhadeira,2600.0
+302,1656,00656,Helena Ribeiro Oliveira,Uberlândia,MG,00000-000,1973-05-08,Casado(a),F,Brasileira,2016-04-14,2023-07-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,3290.0
+302,1657,00657,Vinícius Souza Melo,Uberlândia,MG,00000-000,2002-04-08,Casado(a),M,Brasileira,2014-06-24,2026-08-14,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,6690.0
+302,1658,00658,Larissa Ferreira Martins,Uberlândia,MG,00000-000,1965-11-11,Casado(a),F,Brasileira,2018-04-19,2025-02-23,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,3770.0
+302,1659,00659,Vanessa Fernandes Lima,Uberlândia,MG,00000-000,1968-06-04,Casado(a),F,Brasileira,2020-01-20,2026-01-04,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3790.0
+302,1660,00660,Carla Barbosa Carvalho,Uberlândia,MG,00000-000,1982-03-19,Casado(a),F,Brasileira,2019-06-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,3190.0
+302,1661,00661,Diego Carvalho Almeida,Uberlândia,MG,00000-000,1982-06-10,Solteiro(a),M,Brasileira,2018-09-08,2025-07-18,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,3630.0
+302,1662,00662,Gabriela Gomes Santos,Uberlândia,MG,00000-000,1972-07-13,Casado(a),F,Brasileira,2015-01-20,2026-11-19,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,4080.0
+302,1663,00663,Gabriela Moreira Costa,Uberlândia,MG,00000-000,1979-04-03,Casado(a),F,Brasileira,2021-01-09,2023-11-24,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3030.0
+302,1664,00664,Gustavo Ribeiro Oliveira,Uberlândia,MG,00000-000,1995-04-24,Solteiro(a),M,Brasileira,2012-09-04,2023-10-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3800.0
+302,1665,00665,Natália Moreira Pereira,Uberlândia,MG,00000-000,1997-05-07,Solteiro(a),F,Brasileira,2020-08-01,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Operador de empilhadeira,3670.0
+302,1666,00666,Beatriz Martins Gomes,Uberlândia,MG,00000-000,1977-10-08,Casado(a),F,Brasileira,2016-10-24,2023-05-09,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,2510.0
+302,1667,00667,Flávia Fernandes Souza,Uberlândia,MG,00000-000,1988-09-10,Casado(a),F,Brasileira,2017-12-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3500.0
+302,1668,00668,Nicolas Souza Ribeiro,Uberlândia,MG,00000-000,1990-01-28,Casado(a),M,Brasileira,2015-01-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,2860.0
+302,1669,00669,Carla Melo Cardoso,Uberlândia,MG,00000-000,1984-03-13,Casado(a),F,Brasileira,2022-09-03,2024-11-26,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Analista de custos,6050.0
+302,1670,00670,André Pereira Barbosa,Uberlândia,MG,00000-000,1968-11-06,Divorciado(a),M,Brasileira,2016-11-25,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Motorista,3410.0
+302,1671,00671,Natália Ferreira Castro,Uberlândia,MG,00000-000,1988-03-16,Casado(a),F,Brasileira,2017-11-19,2026-01-20,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3020.0
+302,1672,00672,Gabriela Gomes Ribeiro,Uberlândia,MG,00000-000,2000-10-03,Solteiro(a),F,Brasileira,2015-04-16,2026-07-14,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3590.0
+302,1673,00673,Eduarda Martins Souza,Uberlândia,MG,00000-000,2002-06-25,Divorciado(a),F,Brasileira,2019-07-26,2025-03-24,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3020.0
+302,1674,00674,Fernanda Cardoso Oliveira,Uberlândia,MG,00000-000,1976-08-09,Casado(a),F,Brasileira,2014-12-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,3860.0
+302,1675,00675,Alex Castro Melo,Uberlândia,MG,00000-000,1980-12-17,Casado(a),M,Brasileira,2020-05-25,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Eletricista industrial,5330.0
+302,1676,00676,Beatriz Fernandes Pereira,Uberlândia,MG,00000-000,1975-12-09,Casado(a),F,Brasileira,2015-04-07,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Assistente comercial,7440.0
+302,1677,00677,Gabriela Souza Gomes,Uberlândia,MG,00000-000,1989-05-16,Divorciado(a),F,Brasileira,2016-05-10,2026-09-23,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,6,RH,2,Analista de RH,4920.0
+302,1678,00678,Eduarda Costa Vieira,Uberlândia,MG,00000-000,1969-11-17,Casado(a),F,Brasileira,2013-01-03,,,000.000.000-00,Empregado,Admissão,CLT,6,RH,1,Analista de RH,4450.0
+302,1679,00679,Marcelo Carvalho Cardoso,Uberlândia,MG,00000-000,1980-11-19,Casado(a),M,Brasileira,2022-09-06,2026-07-21,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,3180.0
+302,1680,00680,Bruno Cardoso Araújo,Uberlândia,MG,00000-000,1978-03-09,Divorciado(a),M,Brasileira,2015-02-16,2023-02-26,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,2710.0
+302,1681,00681,Paulo Martins Nunes,Uberlândia,MG,00000-000,1982-12-11,Casado(a),M,Brasileira,2016-02-09,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3680.0
+302,1682,00682,Mariana Lima Silva,Uberlândia,MG,00000-000,1970-08-05,Divorciado(a),F,Brasileira,2017-12-19,2023-05-17,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3140.0
+302,1683,00683,João Oliveira Costa,Uberlândia,MG,00000-000,1976-11-05,Casado(a),M,Brasileira,2018-01-04,2026-04-05,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3390.0
+302,1684,00684,Elaine Fernandes Pereira,Uberlândia,MG,00000-000,1965-11-22,Casado(a),F,Brasileira,2017-05-28,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3580.0
+302,1685,00685,Larissa Vieira Rocha,Uberlândia,MG,00000-000,1970-04-04,Divorciado(a),F,Brasileira,2012-11-20,2024-07-07,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,2560.0
+302,1686,00686,Sabrina Ribeiro Ribeiro,Uberlândia,MG,00000-000,1986-02-24,Casado(a),F,Brasileira,2022-10-17,2024-08-08,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Vendedor técnico,5180.0
+302,1687,00687,Débora Cardoso Souza,Uberlândia,MG,00000-000,1988-01-13,Casado(a),F,Brasileira,2012-02-28,2024-04-16,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,1,Vendedor técnico,5150.0
+302,1688,00688,Daniela Teixeira Ferreira,Uberlândia,MG,00000-000,2004-07-28,Casado(a),F,Brasileira,2016-09-02,2023-01-06,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,2650.0
+302,1689,00689,Fernanda Souza Melo,Uberlândia,MG,00000-000,2000-04-20,Divorciado(a),F,Brasileira,2015-02-26,2023-11-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,7010.0
+302,1690,00690,Ana Barbosa Carvalho,Uberlândia,MG,00000-000,1992-09-10,Casado(a),F,Brasileira,2022-11-20,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,5240.0
+302,1691,00691,Bruno Dias Ribeiro,Uberlândia,MG,00000-000,1972-05-24,Solteiro(a),M,Brasileira,2014-04-17,2025-02-15,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,5000.0
+302,1692,00692,Gabriela Nunes Moreira,Uberlândia,MG,00000-000,1975-02-28,Casado(a),F,Brasileira,2021-03-05,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,2510.0
+302,1693,00693,Marcelo Rocha Oliveira,Uberlândia,MG,00000-000,1978-01-08,Casado(a),M,Brasileira,2018-08-12,2023-12-18,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,6370.0
+302,1694,00694,Paulo Vieira Santos,Uberlândia,MG,00000-000,1970-10-03,Casado(a),M,Brasileira,2018-08-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,4680.0
+302,1695,00695,Vinícius Nunes Rocha,Uberlândia,MG,00000-000,1996-01-25,Divorciado(a),M,Brasileira,2020-09-18,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Auxiliar de logística,3310.0
+302,1696,00696,Eduardo Santos Rocha,Uberlândia,MG,00000-000,1978-03-04,Casado(a),M,Brasileira,2014-05-10,2023-09-25,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,2230.0
+302,1697,00697,Ana Rocha Pereira,Uberlândia,MG,00000-000,1978-02-23,Solteiro(a),F,Brasileira,2017-11-24,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,4080.0
+302,1698,00698,Bruno Lima Vieira,Uberlândia,MG,00000-000,1984-06-01,Casado(a),M,Brasileira,2012-08-04,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,3890.0
+302,1699,00699,Isabela Ribeiro Castro,Uberlândia,MG,00000-000,1975-04-06,Divorciado(a),F,Brasileira,2022-12-26,2023-09-24,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Auxiliar de produção,3320.0
+302,1700,00700,Daniel Vieira Teixeira,Uberlândia,MG,00000-000,1996-05-05,Casado(a),M,Brasileira,2016-07-09,,,000.000.000-00,Empregado,Admissão,CLT,6,RH,1,Técnico de segurança do trabalho,5210.0
+302,1701,00701,Otávio Souza Barbosa,Uberlândia,MG,00000-000,1971-03-26,Solteiro(a),M,Brasileira,2014-05-12,2024-04-27,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3080.0
+302,1702,00702,Aline Silva Vieira,Uberlândia,MG,00000-000,1975-07-24,Divorciado(a),F,Brasileira,2013-01-19,2023-01-10,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,6,RH,2,Técnico de segurança do trabalho,3820.0
+302,1703,00703,Ana Souza Martins,Uberlândia,MG,00000-000,1992-09-23,Casado(a),F,Brasileira,2021-06-24,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Vendedor técnico,5640.0
+302,1704,00704,Beatriz Moreira Barbosa,Uberlândia,MG,00000-000,1984-05-13,Casado(a),F,Brasileira,2014-08-22,2025-07-07,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,2760.0
+302,1705,00705,Bruna Ribeiro Araújo,Uberlândia,MG,00000-000,1969-04-14,Casado(a),F,Brasileira,2014-02-04,2025-05-10,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,3280.0
+302,1706,00706,Fernanda Nunes Carvalho,Uberlândia,MG,00000-000,1979-12-09,Divorciado(a),F,Brasileira,2015-09-26,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,2910.0
+302,1707,00707,Beatriz Almeida Ferreira,Uberlândia,MG,00000-000,1997-12-19,Casado(a),F,Brasileira,2019-02-14,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Auxiliar de logística,3100.0
+302,1708,00708,Otávio Martins Cardoso,Uberlândia,MG,00000-000,1983-07-19,Solteiro(a),M,Brasileira,2023-01-17,2024-08-22,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,2460.0
+302,1709,00709,Gabriel Ferreira Cardoso,Uberlândia,MG,00000-000,1966-09-02,Solteiro(a),M,Brasileira,2023-01-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,3400.0
+302,1710,00710,Wesley Fernandes Rocha,Uberlândia,MG,00000-000,1981-03-15,Casado(a),M,Brasileira,2023-02-12,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Eletricista industrial,6790.0
+302,1711,00711,Nicolas Araújo Almeida,Uberlândia,MG,00000-000,1992-01-11,Solteiro(a),M,Brasileira,2023-04-01,2024-10-03,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Logística,3,Operador de empilhadeira,3150.0
+302,1712,00712,Henrique Nunes Oliveira,Uberlândia,MG,00000-000,1993-04-03,Casado(a),M,Brasileira,2023-05-03,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,3890.0
+302,1713,00713,Sabrina Castro Fernandes,Uberlândia,MG,00000-000,2002-08-25,Solteiro(a),F,Brasileira,2023-05-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3600.0
+302,1714,00714,Flávia Barbosa Ferreira,Uberlândia,MG,00000-000,1974-06-08,Divorciado(a),F,Brasileira,2023-05-21,2025-12-25,Pedido de demissão,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Motorista,3280.0
+302,1715,00715,Gabriel Lima Silva,Uberlândia,MG,00000-000,1998-07-06,Casado(a),M,Brasileira,2023-07-04,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,4340.0
+302,1716,00716,Bruna Melo Nunes,Uberlândia,MG,00000-000,1998-09-27,Solteiro(a),F,Brasileira,2023-09-11,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Líder de produção,3460.0
+302,1717,00717,Henrique Gomes Fernandes,Uberlândia,MG,00000-000,1993-02-10,Casado(a),M,Brasileira,2023-09-18,,,000.000.000-00,Empregado,Admissão,CLT,7,TI,1,Analista de suporte,8830.0
+302,1718,00718,Caio Ferreira Santos,Uberlândia,MG,00000-000,1975-09-18,Solteiro(a),M,Brasileira,2023-09-15,,,000.000.000-00,Empregado,Admissão,CLT,5,Comercial,2,Assistente comercial,7200.0
+302,1719,00719,Flávia Silva Rocha,Uberlândia,MG,00000-000,1994-01-15,Solteiro(a),F,Brasileira,2023-10-21,2025-11-11,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,3,Logística,2,Motorista,3090.0
+302,1720,00720,Renata Ferreira Teixeira,Uberlândia,MG,00000-000,1971-11-13,Divorciado(a),F,Brasileira,2023-11-05,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Supervisor de produção,2720.0
+302,1721,00721,Nicolas Martins Lima,Uberlândia,MG,00000-000,1997-07-04,Solteiro(a),M,Brasileira,2023-11-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3160.0
+302,1722,00722,Samuel Ribeiro Almeida,Uberlândia,MG,00000-000,1985-11-16,Divorciado(a),M,Brasileira,2023-12-10,2026-01-15,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Analista de custos,6550.0
+302,1723,00723,Samuel Nunes Cardoso,Uberlândia,MG,00000-000,1978-09-20,Casado(a),M,Brasileira,2023-12-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3380.0
+302,1724,00724,João Silva Silva,Uberlândia,MG,00000-000,1980-07-20,Solteiro(a),M,Brasileira,2024-04-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,2800.0
+302,1725,00725,Ana Pereira Rocha,Uberlândia,MG,00000-000,1987-04-17,Divorciado(a),F,Brasileira,2024-04-02,2024-11-17,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,4000.0
+302,1726,00726,Fábio Martins Teixeira,Uberlândia,MG,00000-000,1968-01-19,Solteiro(a),M,Brasileira,2024-05-09,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,4030.0
+302,1727,00727,Bruno Rocha Barbosa,Uberlândia,MG,00000-000,1993-08-05,Casado(a),M,Brasileira,2024-06-19,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3580.0
+302,1728,00728,Felipe Martins Vieira,Uberlândia,MG,00000-000,1988-12-06,Divorciado(a),M,Brasileira,2024-06-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Supervisor de produção,3660.0
+302,1729,00729,Leonardo Araújo Oliveira,Uberlândia,MG,00000-000,1971-09-05,Casado(a),M,Brasileira,2024-07-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,3470.0
+302,1730,00730,Leonardo Nunes Ribeiro,Uberlândia,MG,00000-000,1972-05-03,Divorciado(a),M,Brasileira,2024-08-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,2640.0
+302,1731,00731,Fábio Cardoso Silva,Uberlândia,MG,00000-000,2000-08-09,Solteiro(a),M,Brasileira,2024-08-08,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,3730.0
+302,1732,00732,André Castro Rocha,Uberlândia,MG,00000-000,1985-08-18,Casado(a),M,Brasileira,2024-10-17,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,4390.0
+302,1733,00733,Felipe Dias Lima,Uberlândia,MG,00000-000,1984-11-07,Casado(a),M,Brasileira,2024-11-07,2026-09-16,Dispensa sem justa causa,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Operador de máquinas,4030.0
+302,1734,00734,Beatriz Castro Silva,Uberlândia,MG,00000-000,1967-11-16,Casado(a),F,Brasileira,2024-11-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,2380.0
+302,1735,00735,Felipe Santos Rocha,Uberlândia,MG,00000-000,1998-03-24,Divorciado(a),M,Brasileira,2025-01-02,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3570.0
+302,1736,00736,Diego Dias Costa,Uberlândia,MG,00000-000,1999-02-28,Divorciado(a),M,Brasileira,2025-02-10,2026-08-22,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,3430.0
+302,1737,00737,Natália Souza Souza,Uberlândia,MG,00000-000,1993-05-02,Casado(a),F,Brasileira,2025-02-01,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Assistente administrativo,5010.0
+302,1738,00738,Natália Melo Araújo,Uberlândia,MG,00000-000,1967-12-05,Divorciado(a),F,Brasileira,2025-03-03,,,000.000.000-00,Empregado,Admissão,CLT,3,Logística,1,Motorista,3030.0
+302,1739,00739,Alex Gomes Rocha,Uberlândia,MG,00000-000,1982-04-21,Divorciado(a),M,Brasileira,2025-05-18,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,3,Operador de máquinas,3040.0
+302,1740,00740,Nicolas Gomes Gomes,Uberlândia,MG,00000-000,1969-05-18,Divorciado(a),M,Brasileira,2025-07-05,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Eletricista industrial,5040.0
+302,1741,00741,Vinícius Araújo Dias,Uberlândia,MG,00000-000,1975-01-15,Casado(a),M,Brasileira,2025-07-18,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,4330.0
+302,1742,00742,Gabriel Vieira Dias,Uberlândia,MG,00000-000,1970-12-16,Solteiro(a),M,Brasileira,2025-08-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,3140.0
+302,1743,00743,Diego Almeida Souza,Uberlândia,MG,00000-000,1994-05-14,Solteiro(a),M,Brasileira,2025-11-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Líder de produção,2730.0
+302,1744,00744,Sabrina Souza Silva,Uberlândia,MG,00000-000,1994-06-07,Casado(a),F,Brasileira,2025-12-13,2026-11-09,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,2,Assistente administrativo,6200.0
+302,1745,00745,Igor Martins Santos,Uberlândia,MG,00000-000,1996-08-25,Casado(a),M,Brasileira,2026-01-14,2026-08-22,Término de contrato,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Líder de produção,2800.0
+302,1746,00746,Carlos Martins Souza,Uberlândia,MG,00000-000,1988-07-11,Casado(a),M,Brasileira,2026-01-12,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,6760.0
+302,1747,00747,Gustavo Ribeiro Fernandes,Uberlândia,MG,00000-000,2002-06-26,Casado(a),M,Brasileira,2026-01-14,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Supervisor de produção,3220.0
+302,1748,00748,Caio Vieira Melo,Uberlândia,MG,00000-000,1984-02-24,Casado(a),M,Brasileira,2026-02-10,,,000.000.000-00,Empregado,Admissão,CLT,4,Administrativo,1,Analista de custos,3230.0
+302,1749,00749,Paulo Rocha Vieira,Uberlândia,MG,00000-000,1985-05-20,Divorciado(a),M,Brasileira,2026-04-10,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3220.0
+302,1750,00750,Beatriz Ferreira Souza,Uberlândia,MG,00000-000,2001-10-03,Casado(a),F,Brasileira,2026-07-04,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,4,Auxiliar de produção,2370.0
+302,1751,00751,Wesley Nunes Santos,Uberlândia,MG,00000-000,1997-01-26,Solteiro(a),M,Brasileira,2026-07-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Líder de produção,3510.0
+302,1752,00752,Leonardo Oliveira Souza,Uberlândia,MG,00000-000,1967-01-20,Divorciado(a),M,Brasileira,2026-08-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Supervisor de produção,2440.0
+302,1753,00753,Larissa Souza Martins,Uberlândia,MG,00000-000,1965-11-04,Divorciado(a),F,Brasileira,2026-08-01,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Operador de máquinas,3080.0
+302,1754,00754,Gabriela Silva Dias,Uberlândia,MG,00000-000,1981-10-06,Casado(a),F,Brasileira,2026-08-12,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Operador de máquinas,2990.0
+302,1755,00755,Ana Ribeiro Teixeira,Uberlândia,MG,00000-000,1999-09-12,Casado(a),F,Brasileira,2026-09-06,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,2650.0
+302,1756,00756,Débora Cardoso Martins,Uberlândia,MG,00000-000,1987-10-28,Divorciado(a),F,Brasileira,2026-09-03,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,1,Auxiliar de produção,2640.0
+302,1757,00757,Wesley Martins Vieira,Uberlândia,MG,00000-000,1967-12-22,Casado(a),M,Brasileira,2026-09-17,,,000.000.000-00,Empregado,Admissão,CLT,1,Produção,2,Auxiliar de produção,2800.0
+302,1758,00758,Igor Santos Vieira,Uberlândia,MG,00000-000,1998-10-05,Divorciado(a),M,Brasileira,2026-11-02,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,2,Mecânico de manutenção,3200.0
+302,1759,00759,Bruna Carvalho Almeida,Uberlândia,MG,00000-000,2004-07-02,Casado(a),F,Brasileira,2026-11-13,,,000.000.000-00,Empregado,Admissão,CLT,2,Manutenção,1,Mecânico de manutenção,3420.0

@@ -1,0 +1,290 @@
+///$tab Main
+// ============================================================================
+// Gestão Contábil Multiempresa · camada 2 (Transform)
+// Lê a planilha de classificação e os balancetes (camada 1) e grava QVDs.
+// Dados 100% fictícios (gerados por gerar_dados.py).
+// Conexões de pasta esperadas no Qlik Sense:
+//   1 - Extract   -> dados\1-Extract
+//   2 - Transform -> dados\2-Transform
+// ============================================================================
+SET ThousandSep='.';
+SET DecimalSep=',';
+SET MoneyThousandSep='.';
+SET MoneyDecimalSep=',';
+SET MoneyFormat='R$#.##0,00;-R$#.##0,00';
+SET TimeFormat='hh:mm:ss';
+SET DateFormat='DD/MM/YYYY';
+SET TimestampFormat='DD/MM/YYYY hh:mm:ss[.fff]';
+SET FirstWeekDay=6;
+SET BrokenWeeks=1;
+SET ReferenceDay=0;
+SET FirstMonthOfYear=1;
+SET CollationLocale='pt-BR';
+SET MonthNames='jan;fev;mar;abr;mai;jun;jul;ago;set;out;nov;dez';
+SET LongMonthNames='janeiro;fevereiro;março;abril;maio;junho;julho;agosto;setembro;outubro;novembro;dezembro';
+SET DayNames='seg;ter;qua;qui;sex;sáb;dom';
+SET LongDayNames='segunda-feira;terça-feira;quarta-feira;quinta-feira;sexta-feira;sábado;domingo';
+
+///$tab Subrotinas
+SET vExtract   = 'lib://1 - Extract';
+SET vTransform = 'lib://2 - Transform';
+SET vClassif   = 'lib://1 - Extract/Arquivos/ClassificacaoDRE_Exemplo.xlsx';
+
+// Grava a tabela em QVD e (opcional) remove da memória
+SUB GeraQVD(pTabela, pPasta, pDropa)
+    STORE [$(pTabela)] INTO [$(vTransform)/$(pPasta)/$(pTabela).qvd] (qvd);
+    IF $(pDropa) = 1 THEN
+        DROP TABLE [$(pTabela)];
+    END IF
+END SUB
+
+// Lista de empresas gerada pela sub Empresas (usada nos laços)
+SUB CarregaEmpresas
+    TabEmpresas:
+    LOAD MatrizCod, Matriz, EmpresaCod, Empresa, Segmento, Origem
+    FROM [$(vTransform)/TabEmpresas.qvd] (qvd);
+END SUB
+
+///$tab Empresas
+SUB Empresas
+    Temp:
+    LOAD MatrizCod, Matriz
+    FROM [$(vClassif)] (ooxml, embedded labels, table is Matriz);
+
+    LEFT JOIN (Temp)
+    LOAD MatrizCod,
+         EmpresaCod,
+         Empresa,
+         Segmento,
+         If(Len(Trim(Segmento)) = 0, 'Planilha', 'ERP') AS Origem   // Segmento preenchido = empresa vinda de ERP
+    FROM [$(vClassif)] (ooxml, embedded labels, table is Empresa);
+
+    TabEmpresas:
+    NoConcatenate
+    LOAD * RESIDENT Temp WHERE Len(MatrizCod) > 0;
+    DROP TABLE Temp;
+
+    STORE TabEmpresas INTO [$(vTransform)/TabEmpresas.qvd] (qvd);
+    DROP TABLE TabEmpresas;
+    TRACE '>> Empresas: ok';
+END SUB
+
+///$tab Balanço (classificação)
+// Classificação das contas patrimoniais (Ativo / Passivo / PL), por empresa
+SUB Demonstrativo
+    CALL CarregaEmpresas;
+    FOR i = 0 TO NoOfRows('TabEmpresas') - 1
+        LET vMatrizCod  = Peek('MatrizCod', $(i), 'TabEmpresas');
+        LET vEmpresaCod = Peek('EmpresaCod', $(i), 'TabEmpresas');
+        LET vTab        = 'TabDemonstracao_M$(vMatrizCod)_E$(vEmpresaCod)';
+
+        [$(vTab)]:
+        LOAD EmpresaCod,
+             MatrizCod,
+             [Cód. Contabil]        AS CodContabil,
+             Nivel1,
+             Nivel2,
+             Nivel3,
+             FlagContasCompensacao,
+             Demonstrativo_Formato  AS DemonstrativoFormato,
+             Demonstrativo_Sinal    AS DemonstrativoSinal,
+             Classificação          AS Ordem
+        FROM [$(vClassif)] (ooxml, embedded labels, table is [Demonstrativo_Classificação])
+        WHERE MatrizCod = $(vMatrizCod) AND EmpresaCod = $(vEmpresaCod);
+
+        CALL GeraQVD('$(vTab)', '_Demonstrativo', 1);
+    NEXT i
+
+    TabDemonstracao:
+    LOAD * FROM [$(vTransform)/_Demonstrativo/TabDemonstracao_*.qvd] (qvd);
+    CALL GeraQVD('TabDemonstracao', '_Demonstrativo', 1);
+    DROP TABLE TabEmpresas;
+    TRACE '>> Balanço (classificação): ok';
+END SUB
+
+///$tab DRE (plano de contas)
+// Plano de contas de resultado com os níveis da DRE, por empresa
+SUB DRE
+    CALL CarregaEmpresas;
+    FOR i = 0 TO NoOfRows('TabEmpresas') - 1
+        LET vMatrizCod  = Peek('MatrizCod', $(i), 'TabEmpresas');
+        LET vEmpresaCod = Peek('EmpresaCod', $(i), 'TabEmpresas');
+        LET vTab        = 'TabDRE_M$(vMatrizCod)_E$(vEmpresaCod)';
+
+        [$(vTab)]:
+        LOAD EmpresaCod,
+             MatrizCod,
+             NumeroConta     AS CodContabil,
+             Nivel1,
+             Nivel2,
+             Nivel3,
+             Nivel4,
+             Classificação   AS Ordem,
+             Origem,
+             DRE_Formato     AS DREFormato,
+             DRE_Cor         AS DRECor,
+             DRE_Visivel     AS DREVisivel,
+             DRE_Nvisivel    AS DRENVisivel
+        FROM [$(vClassif)] (ooxml, embedded labels, table is DRE_PlanoContas)
+        WHERE MatrizCod = $(vMatrizCod) AND EmpresaCod = $(vEmpresaCod);
+
+        CALL GeraQVD('$(vTab)', '_DRE', 1);
+    NEXT i
+
+    TabDRE:
+    LOAD * FROM [$(vTransform)/_DRE/TabDRE_*.qvd] (qvd);
+    CALL GeraQVD('TabDRE', '_DRE', 1);
+    DROP TABLE TabEmpresas;
+    TRACE '>> DRE (plano de contas): ok';
+END SUB
+
+///$tab Balancetes
+// Balancetes mensais: um arquivo por grupo (BaseDados_Matriz<N>.xlsx), aba BD_Balancete.
+// Dentro do arquivo, a coluna Empresa traz "Matriz", "Filial 1", "Filial 2"...
+SUB Balancetes
+    CALL CarregaEmpresas;
+    FOR i = 0 TO NoOfRows('TabEmpresas') - 1
+        LET vMatrizCod  = Peek('MatrizCod', $(i), 'TabEmpresas');
+        LET vEmpresaCod = Peek('EmpresaCod', $(i), 'TabEmpresas');
+        LET vOrigem     = Peek('Origem', $(i), 'TabEmpresas');
+        LET vNomePlan   = If($(vEmpresaCod) = 1, 'Matriz', 'Filial ' & ($(vEmpresaCod) - 1));
+        LET vTab        = 'TabBasePlanilha_M$(vMatrizCod)_E$(vEmpresaCod)';
+
+        IF '$(vOrigem)' = 'Planilha' THEN
+            [$(vTab)]:
+            LOAD '$(vMatrizCod)'      AS MatrizCod,
+                 '$(vEmpresaCod)'     AS EmpresaCod,
+                 [Cód. Contábil]      AS CodContabil,
+                 Descrição            AS Descricao,
+                 [Total - SI]         AS TotalSI,
+                 [Total - Débito]     AS TotalDebito,
+                 [Total - Crédito]    AS TotalCredito,
+                 [Total - Saldo]      AS TotalSaldo,
+                 Mês                  AS Data,
+                 BD,
+                 Validação            AS Validacao
+            FROM [$(vExtract)/BasePlanilha/BaseDados_Matriz$(vMatrizCod).xlsx] (ooxml, embedded labels, table is BD_Balancete)
+            WHERE Empresa = '$(vNomePlan)';
+
+            CALL GeraQVD('$(vTab)', '_BasePlanilha', 1);
+        END IF
+    NEXT i
+
+    TabBasePlanilha:
+    LOAD * FROM [$(vTransform)/_BasePlanilha/TabBasePlanilha_*.qvd] (qvd);
+    CALL GeraQVD('TabBasePlanilha', '_BasePlanilha', 1);
+    DROP TABLE TabEmpresas;
+    TRACE '>> Balancetes: ok';
+END SUB
+
+///$tab RH (folha)
+// Folha de pagamento no formato do sistema de departamento pessoal (CSV fictícios)
+SUB RH
+    SET vRH = 'lib://1 - Extract/RH';
+
+    TabEmpresaRH:
+    LOAD cdempresa                 AS CodEmpresa,
+         Num(cdempresa, '00000')   AS IdEmpresa,
+         nmempresa                 AS NomeEmpresa,
+         nmfantasia                AS NomeFantasia,
+         dsatividade               AS Atividade,
+         nmcidade                  AS Municipio,
+         cduf                      AS UF
+    FROM [$(vRH)/Empresas.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+    CALL GeraQVD('TabEmpresaRH', 'RH', 1);
+
+    TabCadEventos:
+    LOAD idevento      AS IdEvento,
+         nmevento      AS NomeEvento,
+         cdchamada     AS CodEvento,
+         sttipo        AS StTipoEvento,
+         stunidade     AS StUnidadeEvento
+    FROM [$(vRH)/CadEventos.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+    CALL GeraQVD('TabCadEventos', 'RH', 1);
+
+    TabFuncionario:
+    LOAD ID_EMP & '|' & cdchamada                               AS Funcionario_ID,
+         ID_EMP                                                 AS IdEmp,
+         idfuncionario                                          AS IdFuncionario,
+         cdchamada                                              AS CodFuncionario,
+         nmfuncionario                                          AS Funcionario,
+         nmcidade                                               AS Municipio,
+         cduf                                                   AS UF,
+         Date(Date#(dtnascimento, 'YYYY-MM-DD'))                AS DataNascimento,
+         Age(Today(), Date#(dtnascimento, 'YYYY-MM-DD'))        AS Idade,
+         tpestadocivil                                          AS EstadoCivil,
+         tpsexo                                                 AS Sexo,
+         nmnacionalidade                                        AS Nacionalidade,
+         Date(Date#(dtadmissao, 'YYYY-MM-DD'))                  AS DataAdmissao,
+         Month(Date#(dtadmissao, 'YYYY-MM-DD'))                 AS MesAdmissao,
+         Year(Date#(dtadmissao, 'YYYY-MM-DD'))                  AS AnoAdmissao,
+         If(Len(dtdemissao) > 0, Date(Date#(dtdemissao, 'YYYY-MM-DD')))  AS DataDemissao,
+         If(Len(dtdemissao) > 0, Month(Date#(dtdemissao, 'YYYY-MM-DD'))) AS MesDemissao,
+         If(Len(dtdemissao) > 0, Year(Date#(dtdemissao, 'YYYY-MM-DD')))  AS AnoDemissao,
+         tpcausademissao                                        AS TipoCausaDemissao,
+         If(Len(dtdemissao) > 0, 'Desligado', 'Ativo')          AS StatusFuncionario,
+         tpcategoria                                            AS TipoCategoria,
+         tpadmissao                                             AS TipoAdmissao,
+         tpvinculo                                              AS TipoVinculo,
+         iddepartamento                                         AS IdDepartamento,
+         nmdepartamento                                         AS Departamento,
+         idfuncao                                               AS IdFuncao,
+         nmfuncao                                               AS Funcao,
+         vlsalariobase                                          AS ValorSalarioBase
+    FROM [$(vRH)/Funcionarios.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+    CALL GeraQVD('TabFuncionario', 'RH', 1);
+
+    TabDependente:
+    LOAD ID_EMP                                             AS IdEmp,
+         idfuncionario                                      AS IdFuncionario,
+         iddependente                                       AS IdDependente,
+         nmdependente                                       AS NomeDependente,
+         tprelacao                                          AS TipoRelacao,
+         Date(Date#(dtnascimento, 'YYYY-MM-DD'))            AS DataNascDependente,
+         Age(Today(), Date#(dtnascimento, 'YYYY-MM-DD'))    AS IdadeDependente
+    FROM [$(vRH)/Dependentes.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+    CALL GeraQVD('TabDependente', 'RH', 1);
+
+    TabMovEvento:
+    LOAD ID_EMP                                                     AS IdEmp,
+         idfuncionario                                              AS IdFuncionario,
+         idhistorico                                                AS IdHistorico,
+         idevento                                                   AS IdEvento,
+         Date(Date#(dtinicial, 'YYYY-MM-DD'))                       AS DataInicialMov,
+         Date(MonthStart(Date#(dtinicial, 'YYYY-MM-DD')), 'MMM/YYYY') AS MesAnoFolha,
+         Date(Date#(dtpagamento, 'YYYY-MM-DD'))                     AS DataPagamento,
+         iddepartamento                                             AS IdDepartamentoMov,
+         vlsalariofuncionario                                       AS ValorSalarioFuncionario,
+         tpevento                                                   AS TipoEvento,
+         nrdependentes                                              AS NumeroDependentes,
+         vlremuneracao                                              AS ValorRemuneracao,
+         vlevento                                                   AS ValorEvento,
+         vlbaseevento                                               AS ValorBaseEvento,
+         nmdepartamento                                             AS NomeDepartamento,
+         nmevento                                                   AS NomeEventoMov
+    FROM [$(vRH)/MovEventos.csv] (txt, utf8, embedded labels, delimiter is ',', msq);
+    CALL GeraQVD('TabMovEvento', 'RH', 1);
+    TRACE '>> RH: ok';
+END SUB
+
+///$tab Executar
+// 1 = tudo · 2 = empresas · 3 = balanço · 4 = DRE · 5 = balancetes · 6 = RH
+LET vRodar = 1;
+SWITCH $(vRodar)
+    CASE 1
+        CALL Empresas;
+        CALL Demonstrativo;
+        CALL DRE;
+        CALL Balancetes;
+        CALL RH;
+    CASE 2
+        CALL Empresas;
+    CASE 3
+        CALL Demonstrativo;
+    CASE 4
+        CALL DRE;
+    CASE 5
+        CALL Balancetes;
+    CASE 6
+        CALL RH;
+END SWITCH
